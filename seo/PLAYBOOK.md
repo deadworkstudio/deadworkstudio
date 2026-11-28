@@ -131,7 +131,7 @@ Publish order matters: sell-stock-footage links to the archive and best-sites pa
 | P4 | "Keep reading" block at the end of every guide: up to 3 related LIVE guides, set by the "related" meta field, then by shared keywords. Build refuses a live guide whose body links to a draft. (Hub + footer link added later, 11-24, #141) | seo/build.py | LIVE 11-23 (main 8ef5b92) |
 | P5 | how to keyword stock footage | keyword-stock-footage | Merged 11-24: the live free title and keyword checker (stock-footage-title-keyword-checker) answers this search |
 | P6 | stock footage rejected | stock-footage-rejection-reasons | LIVE 11-27 (main a1d3fbc, indexing requested) |
-| P7 | what stock footage sells best | what-stock-footage-sells | Draft ready, offered 11-28 |
+| P7 | what stock footage sells best | what-stock-footage-sells | LIVE 11-28 (main 1ded621, indexing requested) |
 | P8 | stock footage workflow | stock-footage-workflow | Draft ready (11-27) |
 | P9 | batch export video clips | batch-process-stock-footage | Merged 11-28: prepare-stock-footage-faster and premiere-pro-batch-export-stock answer this search |
 | P10 | stock footage csv upload | stock-footage-metadata-csv | Merged 11-27: the live free upload sheet converter (stock-upload-sheet-converter, keyword "stock footage csv metadata") answers this search |
@@ -228,7 +228,7 @@ Handoff is not out yet (site status PROCESSING). Guides use the "Notify me at la
 | H1 | how to offload camera cards / when to format | offload-camera-cards | LIVE 11-27 (main bcded2e, indexing requested) |
 | H2 | checksum verification footage / verify footage copy | verify-footage-checksum | Merged 11-28: offload-camera-cards covers checksums (section + FAQ) |
 | H3 | what is an MHL file / ASC MHL | mhl-file-explained | To draft |
-| H4 | DIT checklist / data wrangler checklist | dit-checklist | Draft ready, offered 11-28 |
+| H4 | DIT checklist / data wrangler checklist | dit-checklist | LIVE 11-28 (main 1ded621, indexing requested) |
 | H5 | how many backups of footage on set / 3-2-1 footage backup | footage-backup-rule | To draft |
 | H6 | ShotPut Pro alternative | shotput-pro-alternative | To draft (competitor facts from their own site that day) |
 | H7 | OffShoot alternative | offshoot-alternative | To draft (same) |
