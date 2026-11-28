@@ -135,7 +135,7 @@ Publish order matters: sell-stock-footage links to the archive and best-sites pa
 | P8 | stock footage workflow | stock-footage-workflow | Draft ready (11-27) |
 | P9 | batch export video clips | batch-process-stock-footage | Merged 11-28: prepare-stock-footage-faster and premiere-pro-batch-export-stock answer this search |
 | P10 | stock footage csv upload | stock-footage-metadata-csv | Merged 11-27: the live free upload sheet converter (stock-upload-sheet-converter, keyword "stock footage csv metadata") answers this search |
-| P11 | log footage stock | log-raw-footage-for-stock | To draft |
+| P11 | log footage stock | log-raw-footage-for-stock | Draft ready (11-28) |
 | P12 | how much money stock footage (needs Daniel OK on money claims) | stock-footage-income | To draft |
 | P13 | stock footage software | best-stock-footage-software | To draft |
 
@@ -241,3 +241,5 @@ Handoff is not out yet (site status PROCESSING). Guides use the "Notify me at la
 ## Freelance articles (Daniel 11-27: one a week)
 
 Built from Daniel's own topics, words or voice memo. Never invent his stories. Waiting on his list.
+
+**Fact check note (11-28):** Adobe's video technical requirements page (helpx .../technical-requirements-for-video-submissions.html) did not mention log or color grading when read on 11-28. The live requirements guide says Adobe "asks contributors not to send uncorrected log". Find Adobe's source for that (possibly another Adobe help page) or soften the line before the guide's next update.
