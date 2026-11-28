@@ -133,7 +133,7 @@ Publish order matters: sell-stock-footage links to the archive and best-sites pa
 | P6 | stock footage rejected | stock-footage-rejection-reasons | LIVE 11-27 (main a1d3fbc, indexing requested) |
 | P7 | what stock footage sells best | what-stock-footage-sells | Draft ready (11-26) |
 | P8 | stock footage workflow | stock-footage-workflow | Draft ready (11-27) |
-| P9 | batch export video clips | batch-process-stock-footage | To draft |
+| P9 | batch export video clips | batch-process-stock-footage | Merged 11-28: prepare-stock-footage-faster and premiere-pro-batch-export-stock answer this search |
 | P10 | stock footage csv upload | stock-footage-metadata-csv | Merged 11-27: the live free upload sheet converter (stock-upload-sheet-converter, keyword "stock footage csv metadata") answers this search |
 | P11 | log footage stock | log-raw-footage-for-stock | To draft |
 | P12 | how much money stock footage (needs Daniel OK on money claims) | stock-footage-income | To draft |
@@ -170,7 +170,7 @@ Daily: the next ready draft is offered to Daniel; one new row is drafted so abou
 | 8 | storyblocks video contributor | storyblocks-video-contributor | LIVE Nov 23 |
 | 9 | xpiks alternative | xpiks-alternative | Draft ready |
 | 10 | automatic stock footage clipping software | automatic-stock-footage-clipping | LIVE Nov 23 |
-| 11 | batch process stock footage / hundreds of clips at once | batch-process-stock-footage | To draft |
+| 11 | batch process stock footage / hundreds of clips at once | batch-process-stock-footage | Merged 11-28: prepare-stock-footage-faster and premiere-pro-batch-export-stock answer this search |
 | 12 | how to keyword stock footage (and how many keywords) | keyword-stock-footage | To draft |
 | 13 | why stock footage gets rejected | stock-footage-rejection-reasons | To draft |
 | 14 | sell old footage archive | sell-old-footage-archive | To draft |
@@ -226,9 +226,9 @@ Handoff is not out yet (site status PROCESSING). Guides use the "Notify me at la
 | # | Target search | Slug | Status |
 |---|---|---|---|
 | H1 | how to offload camera cards / when to format | offload-camera-cards | LIVE 11-27 (main bcded2e, indexing requested) |
-| H2 | checksum verification footage / verify footage copy | verify-footage-checksum | To draft |
+| H2 | checksum verification footage / verify footage copy | verify-footage-checksum | Merged 11-28: offload-camera-cards covers checksums (section + FAQ) |
 | H3 | what is an MHL file / ASC MHL | mhl-file-explained | To draft |
-| H4 | DIT checklist / data wrangler checklist | dit-checklist | To draft |
+| H4 | DIT checklist / data wrangler checklist | dit-checklist | Draft ready (11-28) |
 | H5 | how many backups of footage on set / 3-2-1 footage backup | footage-backup-rule | To draft |
 | H6 | ShotPut Pro alternative | shotput-pro-alternative | To draft (competitor facts from their own site that day) |
 | H7 | OffShoot alternative | offshoot-alternative | To draft (same) |
