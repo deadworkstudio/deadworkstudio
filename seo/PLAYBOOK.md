@@ -238,6 +238,14 @@ Handoff is not out yet (site status PROCESSING). Guides use the "Notify me at la
 | H11 | camera card naming and reel numbers | camera-card-naming | To draft |
 | H12 | Silverstack alternative | silverstack-alternative | To draft (same) |
 
+## Filmmaker articles (Daniel 11-28: "make note for us to do filmmaker articles")
+
+General filmmaker and editor problems, where a DEADWORK tool fits naturally. Real problems only (from Daniel, or public threads he shares). Feature a product only where it truly helps.
+
+| # | Target search | Slug | Product | Status |
+|---|---|---|---|---|
+| F1 | how to sort hours of raw footage fast / organize client footage for editing (Reddit post Daniel shared: an editor with 26 hours of unsorted client footage from main cam, side cams and drone, and one week to cut a vlog) | sort-raw-footage-fast | Stock Shredder (finding usable moments) + Handoff (offload and organize) | To draft |
+
 ## Freelance articles (Daniel 11-27: one a week)
 
 Built from Daniel's own topics, words or voice memo. Never invent his stories. Waiting on his list.
