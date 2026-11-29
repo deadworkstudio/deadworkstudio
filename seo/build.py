@@ -155,6 +155,7 @@ COVER_ALT = {
     "tool-gamma-shift": "The free video gamma shift checker reading a clip's color tags and showing why it looks washed out on a Mac",
     "hf-safe": "Handoff on a Mac: card A004 is safe, every clip verified on 2 hard drives",
     "hf-copying": "Handoff on a Mac copying card A004 to 2 hard drives, with clips verified so far",
+    "hf-history": "Handoff History on a Mac: card A004 verified, 100 of 100 clips matched on 2 hard drives",
     "ss-review-dark": "Stock Shredder review screen in dark mode, with a list of trimmed clips",
     "ss-review-forest": "Stock Shredder reviewing a forest clip, with grade and export settings",
     "ss-review-mac": "Stock Shredder on a Mac, reviewing a tape deck clip",
