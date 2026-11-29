@@ -1,0 +1,111 @@
+<!--meta
+{
+  "slug": "footage-custody-report",
+  "status": "live",
+  "product": "handoff",
+  "keyword": "footage chain of custody",
+  "secondary": ["footage custody report", "media chain of custody film", "footage delivery report", "proof footage was backed up", "data management report for insurance"],
+  "related": ["offload-camera-cards", "dit-checklist", "film-production-wrap-checklist"],
+  "cover": "hf-history",
+  "title": "Footage Chain of Custody: How to Prove Every Card Was Backed Up",
+  "seo_title": "Footage Chain of Custody: The Report That Proves Every Card Was Backed Up",
+  "description": "What a footage custody report should hold, who asks for one, and how to keep a record of every card from set to post without writing it up at midnight.",
+  "eyebrow": "Handoff · Offload and verify",
+  "dek": "Saying the footage is safe is easy. Showing it, card by card, a week later, is the part most shoots can't do.",
+  "published": "2026-11-29",
+  "updated": "2026-11-29",
+  "read_minutes": 7,
+  "faq": [
+    ["What is a chain of custody for footage?", "A record of where each camera card's footage went after it left the camera: which drives it was copied to, when, by whom, and whether every file was checked against the card. It lets anyone trace a clip back to the card it came from."],
+    ["What should a footage custody report include?", "For each card: its name, the day and time it was copied, the drives it went to, the number of files and total size, the result of the check, and a checksum for every file. A clear line saying whether the card was safe to format."],
+    ["Who asks for a custody report?", "Producers who want proof the day is safe, post houses checking what arrived, clients paying for the shoot, and sometimes insurers or completion people after something goes wrong. Ask each production what it needs before the shoot."],
+    ["Is a copy log the same as a custody report?", "Not quite. A copy log says a copy finished. A custody report says every file was read back and matched on each drive, and keeps the checksums so anyone can check again later."],
+    ["How long should I keep custody reports?", "At least until post confirms the footage and the job is paid, and longer if the contract asks. They're small files, so keeping them with the project is easy."]
+  ]
+}
+-->
+
+<div class="g-answer">
+  <p class="mono">The short version</p>
+  <ol>
+    <li>Record every card: name, day, time, drives, files, size and result.</li>
+    <li>Keep a checksum for every file, so anyone can check a copy again later.</li>
+    <li>Save the record on every drive, next to the footage.</li>
+    <li>Say plainly which cards were safe to format, and only those.</li>
+    <li>Send the day's record to the producer and post before you leave.</li>
+  </ol>
+  <p>Handoff writes this record for every card on a Mac, and the report only says safe when the card was green.</p>
+</div>
+
+<h2 id="problem">The question always comes later.</h2>
+<p>Nobody asks for proof on the day. They ask a week later, when an editor can't find a clip, a drive won't mount, or a client wants to know what happened to the second camera on day three. By then the person who copied the cards is on another job, and the only record is a memory and a folder of files.</p>
+<p>A chain of custody is the answer you write down while it's still easy: this card, these drives, this time, every file checked.</p>
+
+<h2 id="what">What a custody report holds.</h2>
+<ul class="g-list">
+  <li><strong>The card.</strong> Its name or reel number, and which camera it came from.</li>
+  <li><strong>The time.</strong> Day and time it was copied.</li>
+  <li><strong>The drives.</strong> Every drive it went to, by label.</li>
+  <li><strong>The count.</strong> Number of files and total size, matched to the card.</li>
+  <li><strong>The check.</strong> Whether every file was read back and matched, on every drive.</li>
+  <li><strong>The checksums.</strong> One per file, so the copy can be checked again by anyone.</li>
+  <li><strong>The answer.</strong> Safe to format, or not, and why.</li>
+</ul>
+<p>The checksums usually travel as an MHL file next to the footage. Our guide to <a href="../offload-camera-cards/">offloading camera cards safely</a> explains checksums and MHL files in plain words.</p>
+
+<h2 id="who">Who asks for it.</h2>
+<ul class="g-list">
+  <li><strong>The producer</strong> wants to know today is safe before the cards go back to camera.</li>
+  <li><strong>Post</strong> wants to check that what arrived is what left set.</li>
+  <li><strong>The client</strong> wants proof the shoot they paid for is backed up.</li>
+  <li><strong>An insurer</strong> may ask what was verified if footage goes missing.</li>
+</ul>
+<p>Every production is different, so ask before the shoot what each of them needs, and in what form.</p>
+
+<h2 id="by-hand">Keeping custody by hand.</h2>
+<ol class="g-steps">
+  <li><strong>Start a log</strong> for the shoot: a sheet with one row per card.</li>
+  <li><strong>Fill a row</strong> as each card comes in: name, camera, time.</li>
+  <li><strong>Copy and check</strong> the card with a checksum tool, and save its checksum file on each drive.</li>
+  <li><strong>Add the result</strong> to the row: drives, files, size, matched or not.</li>
+  <li><strong>Mark the card</strong> safe to format only when every copy matched.</li>
+  <li><strong>Export the sheet</strong> at wrap and send it to the producer and post.</li>
+</ol>
+<p>It works, but it's one more job for the busiest person on set, and the row you skip at 9 PM is the one somebody asks about. Our <a href="../dit-checklist/">DIT checklist</a> covers the rest of the routine around it.</p>
+
+<h2 id="handoff">The Handoff way.</h2>
+<p><a href="../../products/handoff/?ref=guide&amp;utm_campaign=footage-custody-report" data-cta="body">Handoff</a> keeps the chain of custody as it copies, so there's no log to fill in. Put in a card, tick the drives, start.</p>
+<figure class="g-figure g-figure--narrow">
+  <img src="../../assets/img/products/handoff/tour/mac-share-dialog.jpg" alt="Handoff on a Mac making a read-only share link for card A004, with a choice of 1, 7 or 30 days" width="720" height="1016" loading="lazy" decoding="async" />
+  <figcaption>From History, share one card's result with someone who wasn't there. Sample card.</figcaption>
+</figure>
+<ul class="g-list">
+  <li><strong>A report on every drive.</strong> Each card leaves a PDF custody report with every file's xxHash64, MHL checksum files (legacy and ASC MHL) and a CSV on every hard drive.</li>
+  <li><strong>Safe means safe.</strong> The report only says "safe" for a green card: every file read back and matched on every copy your rule asks for.</li>
+  <li><strong>History you can search.</strong> Every card is kept with its day, drives and result. Export a wrap report as PDF or CSV, or a footage catalog as CSV.</li>
+  <li><strong>A link for people who weren't there.</strong> Send a producer, client or insurer a read-only link to one card's result.</li>
+</ul>
+<figure class="g-figure g-figure--narrow">
+  <img src="../../assets/img/products/handoff/tour/share-page.jpg" alt="A Handoff share page on a phone showing one card's verified result, clips matched on each hard drive, size, copies and time" width="780" height="1624" loading="lazy" decoding="async" />
+  <figcaption>A share link shows the result as it was when you made it. Sample card.</figcaption>
+</figure>
+<p>A share link is a snapshot, not a live feed. It never contains footage, file names or folders, it expires after 1, 7 or 30 days, and you can revoke it at any time. Handoff isn't out yet. It launches with 14 days free and no card needed.</p>
+
+<h2 id="wrap">Make it part of wrap.</h2>
+<p>The record is only useful if it leaves set with the footage. Before anyone goes home, every card should be in History or in the log, and the day's report should be with the producer. Add it to your <a href="../film-production-wrap-checklist/">film production wrap checklist</a> so it gets checked like any other piece of gear.</p>
+
+<h2 id="limits">What to know before you start.</h2>
+<p>Handoff handles the copying and checking. A few things stay with you.</p>
+<ul class="g-list">
+  <li><strong>You bring the drives.</strong> Separate physical drives, with room for the day.</li>
+  <li><strong>You set the rule.</strong> How many copies count as safe, two unless the production asks for more.</li>
+  <li><strong>You decide who sees it.</strong> Reports go where you send them, and share links only to the people you choose.</li>
+  <li><strong>The paperwork writes itself.</strong> Every card leaves its own report, so wrap is sending, not writing.</li>
+</ul>
+
+<h2 id="when-other">When by hand still makes sense.</h2>
+<ul class="g-list">
+  <li>A one-card shoot where a single line in a notebook is enough.</li>
+  <li>You already run a checksum tool that saves its own reports, and the production is happy with them.</li>
+</ul>
+<p>Once it's several cameras, several days and people who will ask questions later, the record is worth more than the copy. That's when having it written for you, card by card, pays off.</p>

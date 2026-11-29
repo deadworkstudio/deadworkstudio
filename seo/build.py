@@ -155,6 +155,7 @@ COVER_ALT = {
     "tool-gamma-shift": "The free video gamma shift checker reading a clip's color tags and showing why it looks washed out on a Mac",
     "hf-safe": "Handoff on a Mac: card A004 is safe, every clip verified on 2 hard drives",
     "hf-copying": "Handoff on a Mac copying card A004 to 2 hard drives, with clips verified so far",
+    "hf-history": "Handoff History on a Mac: card A004 verified, 100 of 100 clips matched on 2 hard drives",
     "ss-review-dark": "Stock Shredder review screen in dark mode, with a list of trimmed clips",
     "ss-review-forest": "Stock Shredder reviewing a forest clip, with grade and export settings",
     "ss-review-mac": "Stock Shredder on a Mac, reviewing a tape deck clip",
@@ -437,14 +438,14 @@ HUB = [
         "product": "handoff", "name": "Handoff", "href": "../products/handoff/",
         "line": "Copying camera cards, checking every file, and knowing when a card is safe to format. Handoff turns green when it is.",
         "topics": [
-            ("Offload and verify", ["offload-camera-cards", "dit-checklist"]),
+            ("Offload and verify", ["offload-camera-cards", "dit-checklist", "footage-custody-report"]),
         ],
     },
     {
         "product": "stock-shredder", "name": "Stock Shredder", "href": "../products/stock-shredder/",
         "line": "Turning raw footage into stock clips that sell, and getting them onto each site. Stock Shredder does the finding, trimming and naming.",
         "topics": [
-            ("Getting started", ["prepare-stock-footage-faster", "raw-footage-to-stock-clips", "stock-footage-requirements-adobe-pond5-shutterstock", "automatic-stock-footage-clipping"]),
+            ("Getting started", ["prepare-stock-footage-faster", "raw-footage-to-stock-clips", "stock-footage-requirements-adobe-pond5-shutterstock", "automatic-stock-footage-clipping", "stock-footage-workflow"]),
             ("Selling on each site", ["stock-footage-rejection-reasons", "adobe-stock-video-workflow", "shutterstock-video-contributor", "pond5-video-upload", "storyblocks-video-contributor"]),
             ("Cameras and formats", ["blackmagic-raw-stock-footage", "red-r3d-stock-footage", "sony-slog3-stock-footage", "drone-footage-for-stock"]),
             ("Editing", ["premiere-pro-batch-export-stock"]),
