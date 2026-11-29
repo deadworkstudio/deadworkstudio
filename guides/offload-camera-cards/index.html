@@ -26,7 +26,7 @@
 <link rel="stylesheet" href="../../assets/css/buttons.css?v=20261027a" />
 <link rel="stylesheet" href="../../assets/css/ss-page.css?v=20261126pb" />
 <link rel="stylesheet" href="../../assets/css/nav-v2.css?v=20261126a" />
-<link rel="stylesheet" href="../../assets/css/guide.css?v=20261127a" />
+<link rel="stylesheet" href="../../assets/css/guide.css?v=20261129a" />
 <!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "d02ee5ff4dd84531b48aa1da2c7b63a9"}'></script><!-- End Cloudflare Web Analytics -->
 <script type="application/ld+json">[{"@context": "https://schema.org", "@type": "Article", "headline": "How to Offload Camera Cards Safely, and Know When to Format", "description": "A plain guide to offloading camera cards on set: how many copies, why a finished copy isn't a checked copy, what checksums and MHL files do, and the one rule for when a card is safe to format.", "datePublished": "2026-11-27", "dateModified": "2026-11-27", "author": {"@type": "Organization", "name": "DEADWORK STUDIO", "url": "https://deadworkstudio.com"}, "publisher": {"@type": "Organization", "name": "DEADWORK STUDIO", "url": "https://deadworkstudio.com"}, "mainEntityOfPage": "https://deadworkstudio.com/guides/offload-camera-cards/", "image": "https://deadworkstudio.com/assets/img/brand/share-handoff.jpg"}, {"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "How many copies should I make of camera footage?", "acceptedAnswer": {"@type": "Answer", "text": "At least two, on two separate physical drives, before you format the card. Two folders on the same drive are one copy: if that drive dies, both go with it. Many productions add a third copy that leaves the location."}}, {"@type": "Question", "name": "Is drag and drop safe for copying camera cards?", "acceptedAnswer": {"@type": "Answer", "text": "Drag and drop tells you the copy finished. It doesn't read the files back and compare them to the card, so a file that arrived damaged can look exactly like a good one. Check every file before you format."}}, {"@type": "Question", "name": "What is checksum verification?", "acceptedAnswer": {"@type": "Answer", "text": "A checksum is a short fingerprint calculated from a file's contents. Calculate it on the card and again on each copy. If they match, the copy is identical. If one byte changed, the fingerprints differ."}}, {"@type": "Question", "name": "What is an MHL file?", "acceptedAnswer": {"@type": "Answer", "text": "A Media Hash List: a file saved next to the footage that lists each file and its checksum. Post can use it to check that what arrived is what left set. ASC MHL is the current open standard from the American Society of Cinematographers."}}, {"@type": "Question", "name": "When is it safe to format a camera card?", "acceptedAnswer": {"@type": "Answer", "text": "When every file on the card has been read back and matched on the number of separate drives your production asks for, two unless told otherwise. If a copy failed, stopped halfway or hasn't been checked, keep the card."}}, {"@type": "Question", "name": "Should I format in camera or on the computer?", "acceptedAnswer": {"@type": "Answer", "text": "Format in the camera that will shoot on the card next. Do it only after the copies are verified, and never in the middle of a busy moment on set."}}]}]</script>
 </head>
@@ -134,6 +134,7 @@
   <li><strong>Three is common on paid work.</strong> The third copy leaves the location, so one bad night can't take everything.</li>
   <li><strong>Label the drives.</strong> Shuttle, master, backup. Everyone should know which drive is which without asking.</li>
 </ul>
+<p>Planning where the footage lives after the job? The <a href="../footage-archive-cost-calculator/">footage archive cost calculator</a> compares hard drives, LTO tape and cloud over the years.</p>
 
 <h2 id="by-hand">Step 2: copy and check, by hand.</h2>
 <ol class="g-steps">
@@ -149,6 +150,8 @@
 <p>A checksum is a fingerprint of a file's contents. Change one byte and the fingerprint changes. Offload tools calculate it on the card, then again on each copy, and compare. xxHash is a common choice on set because it's built for speed.</p>
 <p>An MHL (Media Hash List) is a file saved with the footage that lists every file and its checksum. Post can run it to check that what arrived is exactly what left set. ASC MHL is the current open standard, developed by the American Society of Cinematographers' Motion Imaging Technology Council.</p>
 <p class="g-source">Sources: <a href="https://github.com/ascmitc/mhl-specification" rel="noopener">ASC MHL specification</a>, <a href="https://xxhash.com/" rel="noopener">xxHash</a>. Checked November 2026.</p>
+
+<p>Need to show someone else that every card was checked? See <a href="../footage-custody-report/">footage chain of custody: how to prove every card was backed up</a>.</p>
 
 <h2 id="format">Step 3: the one rule for formatting.</h2>
 <p>Format a card only when every file on it has been read back and matched on every copy your rule asks for. Anything less means keep the card:</p>
@@ -183,6 +186,8 @@
 <p>Cards are gear too. Before anyone leaves, every card should be in one of two places: verified and formatted, or set aside and labelled not safe. Add it to the <a href="../film-production-wrap-checklist/">film production wrap checklist</a> and the <a href="../check-gear-before-leaving-set/">two-minute gear check before you leave set</a>.</p>
 <p>Shooting for stock? Once the cards are safe, the next step is <a href="../raw-footage-to-stock-clips/">turning raw footage into stock clips</a>.</p>
 
+<p>Handling the footage for the whole shoot? Use <a href="../dit-checklist/">the DIT checklist: before, during and after the shoot</a>.</p>
+
 <h2 id="limits">What to know before you start.</h2>
 <p>Handoff handles the copying and checking. A few things stay with you.</p>
 <ul class="g-list">
@@ -213,6 +218,13 @@
       <p class="g-cta-note">Not out yet. Leave your email and we'll tell you the day it launches, with 14 days free and no card.</p>
     </aside>
 
+    <nav class="g-more" aria-labelledby="keep-reading">
+      <h2 id="keep-reading">Keep reading</h2>
+      <ul>
+        <li><a href="../footage-custody-report/" data-related="footage-custody-report"><img src="../../assets/img/guides/hf-history-card.webp" alt="" width="640" height="401" loading="lazy" decoding="async" /><span class="mono">Offload and verify <i aria-hidden="true">&middot;</i> <em>7 min</em></span><strong>Footage Chain of Custody: How to Prove Every Card Was Backed Up</strong><span class="g-more-dek">Saying the footage is safe is easy. Showing it, card by card, a week later, is the part most shoots can&#x27;t do.</span><span class="g-more-go mono">Read <i aria-hidden="true">&rarr;</i></span></a></li>
+        <li><a href="../dit-checklist/" data-related="dit-checklist"><img src="../../assets/img/guides/hf-copying-card.webp" alt="" width="640" height="401" loading="lazy" decoding="async" /><span class="mono">Offload and verify <i aria-hidden="true">&middot;</i> <em>7 min</em></span><strong>The DIT Checklist: Before, During and After the Shoot</strong><span class="g-more-dek">Whoever handles the cards holds the whole day&#x27;s work. A checklist turns that weight into a routine.</span><span class="g-more-go mono">Read <i aria-hidden="true">&rarr;</i></span></a></li>
+      </ul>
+    </nav>
 
     <section class="g-faq" aria-labelledby="faq">
       <h2 id="faq">FAQ</h2>
