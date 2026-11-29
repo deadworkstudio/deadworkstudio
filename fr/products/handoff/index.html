@@ -138,8 +138,8 @@
       <div class="hf-duo-box">
       <div class="hf-duo-mac">
         <!-- Real Mac app, captured at 3840 x 2400 at every value of the verified percentage, 0 to 100, then the green
-             result. hf-page.js picks the file for the screen: 3840 (large retina), 1920, or 1080 (phones). -->
-        <video class="hf-video" muted loop playsinline preload="none" poster="../../assets/img/products/handoff/hero/mac-poster-1920.jpg?v=10" data-poster-still="../../assets/img/products/handoff/hero/mac-safe-1920.jpg?v=10" width="1440" height="900" data-hf-sync="mac" data-src-4k="../../assets/img/products/handoff/hero/mac-3840.mp4?v=11" data-src-2k="../../assets/img/products/handoff/hero/mac-1920.mp4?v=11" data-src-1k="../../assets/img/products/handoff/hero/mac-1080.mp4?v=11" aria-label="L'app Mac Handoff copie la carte A004 sur deux disques durs. Un grand nombre compte le pourcentage vérifié de 0 à 100 pendant que les clips de la carte défilent derrière, une image par clip dans l'ordre de tournage. Puis toute la fenêtre passe au vert : A004 IS SAFE. Chaque clip vérifié sur 2 disques durs."></video>
+             result. hf-page.js picks the file for the screen: 1920 or 1080. Not 3840 x 2400: Mac video chips can't decode it. -->
+        <video class="hf-video" muted loop playsinline preload="none" poster="../../assets/img/products/handoff/hero/mac-poster-1920.jpg?v=10" data-poster-still="../../assets/img/products/handoff/hero/mac-safe-1920.jpg?v=10" width="1440" height="900" data-hf-sync="mac" data-src-2k="../../assets/img/products/handoff/hero/mac-1920.mp4?v=11" data-src-1k="../../assets/img/products/handoff/hero/mac-1080.mp4?v=11" aria-label="L'app Mac Handoff copie la carte A004 sur deux disques durs. Un grand nombre compte le pourcentage vérifié de 0 à 100 pendant que les clips de la carte défilent derrière, une image par clip dans l'ordre de tournage. Puis toute la fenêtre passe au vert : A004 IS SAFE. Chaque clip vérifié sur 2 disques durs."></video>
       </div>
       <div class="hf-duo-phone hf-ph">
         <video muted loop playsinline preload="none" poster="../../assets/img/products/handoff/hero/phone-poster.jpg?v=10" data-poster-still="../../assets/img/products/handoff/hero/phone-safe.jpg?v=10" width="900" height="1956" data-hf-sync="phone" data-src-2k="../../assets/img/products/handoff/hero/phone-900.mp4?v=11" data-src-1k="../../assets/img/products/handoff/hero/phone-600.mp4?v=11" aria-label="L'app iPhone gratuite Handoff suit la même copie : le même nombre et le même clip derrière, de 0 à 100, puis l'écran passe au vert : A004 IS SAFE, 2 copies vérifiées sur 2."></video>
@@ -165,7 +165,7 @@ var draw=function(){outs.forEach(function(o){try{o.ctx.drawImage(v,o.r[0],o.r[1]
 place();
 if(v.requestVideoFrameCallback){var f=function(){draw();v.requestVideoFrameCallback(f);};v.requestVideoFrameCallback(f);}else{var lp=function(){if(v.paused||v.ended)return;if(v.readyState>=2)draw();requestAnimationFrame(lp);};v.addEventListener('playing',function(){requestAnimationFrame(lp);});}
 v.addEventListener('playing',place);pl(v);window.__hfAtlasRun={src:v,place:place};
-}else{var r=window.devicePixelRatio||1;vs.forEach(function(x){var px=(x.getBoundingClientRect().width||300)*r,mac=x===m,s=(px>(mac?1700:99999)&&x.getAttribute('data-src-4k'))||(px>(mac?1100:400)&&x.getAttribute('data-src-2k'))||x.getAttribute('data-src-1k')||x.getAttribute('data-src-2k');if(!s)return;var e=document.createElement('source');e.src=s;e.type='video/mp4';x.appendChild(e);x.preload='auto';x.load();});
+}else{var r=window.devicePixelRatio||1;vs.forEach(function(x){var px=(x.getBoundingClientRect().width||300)*r,mac=x===m,s=(px>(mac?1100:400)&&x.getAttribute('data-src-2k'))||x.getAttribute('data-src-1k')||x.getAttribute('data-src-2k');if(!s)return;var e=document.createElement('source');e.src=s;e.type='video/mp4';x.appendChild(e);x.preload='auto';x.load();});
 var go=function(){if(window.__hfStarted||!vs.every(function(x){return x.readyState>=3;}))return;window.__hfStarted=true;vs.forEach(pl);};vs.forEach(function(x){x.addEventListener('canplay',go);x.addEventListener('loadeddata',go);});go();}
 }catch(e){}})();</script>
   </section>
@@ -205,11 +205,11 @@ var go=function(){if(window.__hfStarted||!vs.every(function(x){return x.readySta
     <p class="section-title">Chaque doute, réglé à l’écran.</p>
     <div class="hf-before-grid">
       <figure class="hf-before-item">
-        <img src="../../assets/img/products/handoff/before/missing-clip.jpg?v=10" alt="Handoff détecte la carte A008 et prévient : le clip A008C003 n'est pas sur la carte, mais les numéros avant et après y sont. Vérifiez la caméra avant de formater." width="2000" height="672" loading="lazy" decoding="async" />
+        <img src="../../assets/img/products/handoff/before/missing-clip.jpg?v=11" alt="Handoff détecte la carte A008 et prévient : le clip A008C003 n'est pas sur la carte, mais les numéros avant et après y sont. Vérifiez la caméra avant de formater." width="2000" height="672" loading="lazy" decoding="async" />
         <figcaption><h3 class="hf-before-h">Un clip manquant, avant la copie</h3><p>S'il manque un numéro de clip entre deux autres, Handoff le signale avant que la copie commence.</p></figcaption>
       </figure>
       <figure class="hf-before-item">
-        <img src="../../assets/img/products/handoff/before/already-copied.jpg?v=10" alt="Handoff détecte à nouveau la carte A004 et prévient : A004 a déjà été copiée aujourd'hui, à l'abri. Mêmes clips, mêmes tailles, mêmes dates. Boutons : Copier quand même, Ouvrir dans l'historique." width="2000" height="672" loading="lazy" decoding="async" />
+        <img src="../../assets/img/products/handoff/before/already-copied.jpg?v=11" alt="Handoff détecte à nouveau la carte A004 et prévient : A004 a déjà été copiée aujourd'hui, à l'abri. Mêmes clips, mêmes tailles, mêmes dates. Boutons : Copier quand même, Ouvrir dans l'historique." width="2000" height="672" loading="lazy" decoding="async" />
         <figcaption><h3 class="hf-before-h">Une carte déjà copiée</h3><p>Insérez deux fois la même carte et Handoff vous dit quand elle a été copiée et comment cette copie s'est terminée.</p></figcaption>
       </figure>
       <figure class="hf-before-item">
@@ -414,7 +414,7 @@ var go=function(){if(window.__hfStarted||!vs.every(function(x){return x.readySta
       <article class="hf-way">
         <p class="mono hf-way-k"><span class="hf-dot is-live" aria-hidden="true"></span>En direct &middot; pendant la copie</p>
         <h3 class="hf-way-h">Sur les téléphones et les montres de l'équipe</h3>
-        <div class="hf-ways-media hf-media-phones has-watch" data-hf-atlas="../../assets/img/products/handoff/crew/team-atlas.mp4?v=1">
+        <div class="hf-ways-media hf-media-phones has-watch" data-hf-atlas="../../assets/img/products/handoff/crew/team-atlas-2x.mp4?v=1">
           <figure class="hf-ph"><video muted loop playsinline preload="none" data-poster="../../assets/img/products/handoff/crew/ph-lock-poster.jpg?v=10" data-poster-still="../../assets/img/products/handoff/crew/ph-lock-end.jpg?v=11" data-hf-tile="0,0,480,1044" width="600" height="1304" aria-label="Écran verrouillé d'iPhone avec le suivi en direct de Handoff pour la carte A004, copie sur 2 disques durs. Le chiffre vérifié compte de 0 à 100, pas à pas, les clips passent de 0 à 200 sur 200, puis le suivi passe au vert. A004 est à l'abri. 200 clips copiés et vérifiés sur 2 disques durs."></video></figure>
           <figure class="hf-ph"><video muted playsinline preload="none" data-poster="../../assets/img/products/handoff/hero/phone-poster.jpg?v=10" data-poster-still="../../assets/img/products/handoff/hero/phone-safe.jpg?v=10" data-hf-tile="480,0,480,1044" width="900" height="1956" aria-label="L'app iPhone gratuite Handoff suit la même copie : le même nombre et le même clip derrière, de 0 à 100, puis l'écran passe au vert : A004 IS SAFE, 2 copies vérifiées sur 2."></video></figure>
           <figure class="hf-wa"><video muted playsinline preload="none" data-poster="../../assets/img/products/handoff/hero/watch-poster.jpg?v=10" data-poster-still="../../assets/img/products/handoff/crew/watch-safe.jpg?v=10" data-hf-tile="960,0,396,484" width="396" height="484" aria-label="L'app Handoff pour Apple Watch sur la même copie : le nombre vérifié compte de 0 à 100, puis l'écran passe au vert : SAFE, A004, 2 disques durs."></video></figure>
@@ -648,7 +648,7 @@ var go=function(){if(window.__hfStarted||!vs.every(function(x){return x.readySta
 <script src="../../assets/js/nav-dropdown.js?v=20261025b"></script>
 <script src="../../assets/js/ss-page.js?v=20261126sh"></script>
 <script src="../../assets/js/notify.js?v=20261115a" defer></script>
-<script src="../../assets/js/hf-page.js?v=20261127a" defer></script>
+<script src="../../assets/js/hf-page.js?v=20261129a" defer></script>
 <script src="../../assets/js/hf-analytics.js?v=20261115a" defer></script>
 <script src="/assets/js/ss-funnel.js?v=20261119a" defer></script>
 <script src="/assets/js/meta-pixel.js?v=20261122a" defer></script>

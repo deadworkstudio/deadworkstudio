@@ -107,8 +107,10 @@
     [mac].concat(followers).forEach(function (v) {
       if (v.querySelector('source')) return; // already started by the inline script in the page
       var px = (v.getBoundingClientRect().width || 300) * dpr;
-      var big = v === mac ? 1700 : 99999, mid = v === mac ? 1100 : 400;
-      var src = (px > big && v.getAttribute('data-src-4k')) || (px > mid && v.getAttribute('data-src-2k')) || v.getAttribute('data-src-1k') || v.getAttribute('data-src-2k');
+      // 1920 is the largest file: the Mac picture is never wider than about 1730 device pixels on a 2x screen, and
+      // Mac video chips refuse H.264 taller than 2304 pixels (a 3840 x 2400 file froze the hero at 2 in Chrome).
+      var mid = v === mac ? 1100 : 400;
+      var src = (px > mid && v.getAttribute('data-src-2k')) || v.getAttribute('data-src-1k') || v.getAttribute('data-src-2k');
       if (!src) return;
       var s = document.createElement('source'); s.src = src; s.type = 'video/mp4'; v.appendChild(s);
       // reduced motion: nothing plays, so show the end result (green) instead of the 0 it starts on
@@ -147,7 +149,40 @@
     var all = [mac].concat(followers), started = !!window.__hfStarted; // the inline script may have started them
     if (started && !mac.paused) startTick();
     inView = true;
-    all.forEach(function (v) { v.preload = 'auto'; try { v.load(); } catch (e) {} });
+    // load() restarts and pauses a video, so only call it on one the inline script has not already started loading
+    all.forEach(function (v) { v.preload = 'auto'; if (v.networkState === 0 || v.networkState === 3) { try { v.load(); } catch (e) {} } });
+    // If a file can't be played here (a decode error, or it can't be fetched), switch that screen to its smaller
+    // file and carry on from the same moment, instead of leaving all three frozen. If no file works on the Mac
+    // screen, show the finished green pictures on all three.
+    function resume() { if (inView && started && !document.hidden) { play(mac); followers.forEach(play); } }
+    function showStills() {
+      all.forEach(function (v) {
+        var st = v.getAttribute('data-poster-still');
+        pause(v); v.textContent = ''; v.removeAttribute('src');
+        if (st) v.setAttribute('poster', st);
+        try { v.load(); } catch (e) {}
+      });
+    }
+    function recover(v) {
+      var small = v.getAttribute('data-src-1k'), at = v === mac ? v.currentTime || 0 : mac.currentTime || 0;
+      if (v.__hfSmall || !small || (v.currentSrc || '').indexOf(small.split('/').pop()) > -1) { if (v === mac) showStills(); return; }
+      v.__hfSmall = true;
+      v.textContent = '';
+      v.src = small;
+      v.addEventListener('loadedmetadata', function once() {
+        v.removeEventListener('loadedmetadata', once);
+        try { v.currentTime = at; } catch (e) {}
+        resume();
+      });
+      try { v.load(); } catch (e) {}
+    }
+    all.forEach(function (v) {
+      v.addEventListener('error', function () { if (v.error || v.networkState === 3) recover(v); }, true); // capture: also a failed <source>
+      if (v.error) recover(v);
+    });
+    // coming back to the tab (or back to the page with the Back button): carry on playing
+    document.addEventListener('visibilitychange', resume);
+    window.addEventListener('pageshow', resume);
     function startAll() {
       if (started || !all.every(function (v) { return v.readyState >= 3; })) return;
       started = true;

@@ -138,8 +138,8 @@
       <div class="hf-duo-box">
       <div class="hf-duo-mac">
         <!-- Real Mac app, captured at 3840 x 2400 at every value of the verified percentage, 0 to 100, then the green
-             result. hf-page.js picks the file for the screen: 3840 (large retina), 1920, or 1080 (phones). -->
-        <video class="hf-video" muted loop playsinline preload="none" poster="../../assets/img/products/handoff/hero/mac-poster-1920.jpg?v=10" data-poster-still="../../assets/img/products/handoff/hero/mac-safe-1920.jpg?v=10" width="1440" height="900" data-hf-sync="mac" data-src-4k="../../assets/img/products/handoff/hero/mac-3840.mp4?v=11" data-src-2k="../../assets/img/products/handoff/hero/mac-1920.mp4?v=11" data-src-1k="../../assets/img/products/handoff/hero/mac-1080.mp4?v=11" aria-label="Handoff Mac app 正在把 A004 卡拷到两块硬盘。巨大的数字把已校验百分比从 0 数到 100，背后按拍摄顺序逐个闪过卡里的片段，每个片段一张画面。然后整个窗口变绿：A004 IS SAFE。每个片段都在 2 块硬盘上校验过。"></video>
+             result. hf-page.js picks the file for the screen: 1920 or 1080. Not 3840 x 2400: Mac video chips can't decode it. -->
+        <video class="hf-video" muted loop playsinline preload="none" poster="../../assets/img/products/handoff/hero/mac-poster-1920.jpg?v=10" data-poster-still="../../assets/img/products/handoff/hero/mac-safe-1920.jpg?v=10" width="1440" height="900" data-hf-sync="mac" data-src-2k="../../assets/img/products/handoff/hero/mac-1920.mp4?v=11" data-src-1k="../../assets/img/products/handoff/hero/mac-1080.mp4?v=11" aria-label="Handoff Mac app 正在把 A004 卡拷到两块硬盘。巨大的数字把已校验百分比从 0 数到 100，背后按拍摄顺序逐个闪过卡里的片段，每个片段一张画面。然后整个窗口变绿：A004 IS SAFE。每个片段都在 2 块硬盘上校验过。"></video>
       </div>
       <div class="hf-duo-phone hf-ph">
         <video muted loop playsinline preload="none" poster="../../assets/img/products/handoff/hero/phone-poster.jpg?v=10" data-poster-still="../../assets/img/products/handoff/hero/phone-safe.jpg?v=10" width="900" height="1956" data-hf-sync="phone" data-src-2k="../../assets/img/products/handoff/hero/phone-900.mp4?v=11" data-src-1k="../../assets/img/products/handoff/hero/phone-600.mp4?v=11" aria-label="免费的 Handoff iPhone app 同步跟进同一次拷贝：同样的数字，背后是同一个片段，从 0 到 100，然后屏幕变绿：A004 IS SAFE，2 份拷贝中 2 份已校验。"></video>
@@ -165,7 +165,7 @@ var draw=function(){outs.forEach(function(o){try{o.ctx.drawImage(v,o.r[0],o.r[1]
 place();
 if(v.requestVideoFrameCallback){var f=function(){draw();v.requestVideoFrameCallback(f);};v.requestVideoFrameCallback(f);}else{var lp=function(){if(v.paused||v.ended)return;if(v.readyState>=2)draw();requestAnimationFrame(lp);};v.addEventListener('playing',function(){requestAnimationFrame(lp);});}
 v.addEventListener('playing',place);pl(v);window.__hfAtlasRun={src:v,place:place};
-}else{var r=window.devicePixelRatio||1;vs.forEach(function(x){var px=(x.getBoundingClientRect().width||300)*r,mac=x===m,s=(px>(mac?1700:99999)&&x.getAttribute('data-src-4k'))||(px>(mac?1100:400)&&x.getAttribute('data-src-2k'))||x.getAttribute('data-src-1k')||x.getAttribute('data-src-2k');if(!s)return;var e=document.createElement('source');e.src=s;e.type='video/mp4';x.appendChild(e);x.preload='auto';x.load();});
+}else{var r=window.devicePixelRatio||1;vs.forEach(function(x){var px=(x.getBoundingClientRect().width||300)*r,mac=x===m,s=(px>(mac?1100:400)&&x.getAttribute('data-src-2k'))||x.getAttribute('data-src-1k')||x.getAttribute('data-src-2k');if(!s)return;var e=document.createElement('source');e.src=s;e.type='video/mp4';x.appendChild(e);x.preload='auto';x.load();});
 var go=function(){if(window.__hfStarted||!vs.every(function(x){return x.readyState>=3;}))return;window.__hfStarted=true;vs.forEach(pl);};vs.forEach(function(x){x.addEventListener('canplay',go);x.addEventListener('loadeddata',go);});go();}
 }catch(e){}})();</script>
   </section>
@@ -205,11 +205,11 @@ var go=function(){if(window.__hfStarted||!vs.every(function(x){return x.readySta
     <p class="section-title">每个疑问，都在屏幕上得到回答。</p>
     <div class="hf-before-grid">
       <figure class="hf-before-item">
-        <img src="../../assets/img/products/handoff/before/missing-clip.jpg?v=10" alt="Handoff 识别出 A008 卡并提醒：片段 A008C003 不在卡上，但它前后的编号都在。格式化之前先检查相机。" width="2000" height="672" loading="lazy" decoding="async" />
+        <img src="../../assets/img/products/handoff/before/missing-clip.jpg?v=11" alt="Handoff 识别出 A008 卡并提醒：片段 A008C003 不在卡上，但它前后的编号都在。格式化之前先检查相机。" width="2000" height="672" loading="lazy" decoding="async" />
         <figcaption><h3 class="hf-before-h">缺了片段，拷贝前就知道</h3><p>如果两个片段编号之间少了一个，Handoff 会在拷贝开始前告诉你。</p></figcaption>
       </figure>
       <figure class="hf-before-item">
-        <img src="../../assets/img/products/handoff/before/already-copied.jpg?v=10" alt="Handoff 再次识别出 A004 卡并提醒：A004 今天已经拷过，安全。片段相同、大小相同、日期相同。按钮：仍然再拷一次、在历史记录中打开。" width="2000" height="672" loading="lazy" decoding="async" />
+        <img src="../../assets/img/products/handoff/before/already-copied.jpg?v=11" alt="Handoff 再次识别出 A004 卡并提醒：A004 今天已经拷过，安全。片段相同、大小相同、日期相同。按钮：仍然再拷一次、在历史记录中打开。" width="2000" height="672" loading="lazy" decoding="async" />
         <figcaption><h3 class="hf-before-h">已经拷过的卡</h3><p>同一张卡插两次，Handoff 会告诉你它什么时候拷过，以及那次拷贝的结果。</p></figcaption>
       </figure>
       <figure class="hf-before-item">
@@ -414,7 +414,7 @@ var go=function(){if(window.__hfStarted||!vs.every(function(x){return x.readySta
       <article class="hf-way">
         <p class="mono hf-way-k"><span class="hf-dot is-live" aria-hidden="true"></span>实时 &middot; 拷贝进行中</p>
         <h3 class="hf-way-h">在团队的手机和手表上</h3>
-        <div class="hf-ways-media hf-media-phones has-watch" data-hf-atlas="../../assets/img/products/handoff/crew/team-atlas.mp4?v=1">
+        <div class="hf-ways-media hf-media-phones has-watch" data-hf-atlas="../../assets/img/products/handoff/crew/team-atlas-2x.mp4?v=1">
           <figure class="hf-ph"><video muted loop playsinline preload="none" data-poster="../../assets/img/products/handoff/crew/ph-lock-poster.jpg?v=10" data-poster-still="../../assets/img/products/handoff/crew/ph-lock-end.jpg?v=11" data-hf-tile="0,0,480,1044" width="600" height="1304" aria-label="iPhone 锁屏上存储卡 A004 的 Handoff 实时卡片，正在拷到 2 块硬盘。已校验的数字从 0 逐步数到 100，片段从 0 到 200/200，然后卡片变绿。A004 安全。200 个片段已在 2 块硬盘上拷贝并校验。"></video></figure>
           <figure class="hf-ph"><video muted playsinline preload="none" data-poster="../../assets/img/products/handoff/hero/phone-poster.jpg?v=10" data-poster-still="../../assets/img/products/handoff/hero/phone-safe.jpg?v=10" data-hf-tile="480,0,480,1044" width="900" height="1956" aria-label="免费的 Handoff iPhone app 同步跟进同一次拷贝：同样的数字，背后是同一个片段，从 0 到 100，然后屏幕变绿：A004 IS SAFE，2 份拷贝中 2 份已校验。"></video></figure>
           <figure class="hf-wa"><video muted playsinline preload="none" data-poster="../../assets/img/products/handoff/hero/watch-poster.jpg?v=10" data-poster-still="../../assets/img/products/handoff/crew/watch-safe.jpg?v=10" data-hf-tile="960,0,396,484" width="396" height="484" aria-label="Handoff Apple Watch app 显示同一次拷贝：已校验数字从 0 数到 100，然后屏幕变绿：SAFE，A004，2 块硬盘。"></video></figure>
@@ -648,7 +648,7 @@ var go=function(){if(window.__hfStarted||!vs.every(function(x){return x.readySta
 <script src="../../assets/js/nav-dropdown.js?v=20261025b"></script>
 <script src="../../assets/js/ss-page.js?v=20261126sh"></script>
 <script src="../../assets/js/notify.js?v=20261115a" defer></script>
-<script src="../../assets/js/hf-page.js?v=20261127a" defer></script>
+<script src="../../assets/js/hf-page.js?v=20261129a" defer></script>
 <script src="../../assets/js/hf-analytics.js?v=20261115a" defer></script>
 <script src="/assets/js/ss-funnel.js?v=20261119a" defer></script>
 <script src="/assets/js/meta-pixel.js?v=20261122a" defer></script>
