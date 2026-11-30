@@ -52,7 +52,7 @@
 <link rel="preconnect" href="https://api.github.com" />
 <link rel="preconnect" href="https://stock-shredder-payments.stockshredder.workers.dev" />
 <link rel="stylesheet" href="../../assets/css/buttons.css?v=20261027a" />
-<link rel="stylesheet" href="../../assets/css/ss-page.css?v=20261126pb" /><link rel="stylesheet" href="../../assets/css/ss-hero.css?v=20261105a" />
+<link rel="stylesheet" href="../../assets/css/ss-page.css?v=20261130q" /><link rel="stylesheet" href="../../assets/css/ss-hero.css?v=20261105a" />
 <link rel="stylesheet" href="../../assets/css/nav-v2.css?v=20261126n" />
 <link rel="stylesheet" href="../../assets/css/motion.css?v=20261103b" />
 <!-- defer: checkout.js only calls Stripe(...) lazily, inside a click handler on "Get started" -->
@@ -361,6 +361,10 @@
       <img src="../../assets/img/products/stock-shredder/world-dots.svg" alt="" width="1000" height="372" />
       <div class="world-map-dots" data-world-map-dots></div>
     </div>
+    <figure class="world-quote">
+      <blockquote><p>&ldquo;As someone managing a large catalog of video clips, this tool has sped up my workflow by 10x. It truly feels revolutionary. Beyond the software itself, the support from the creators is unmatched. They genuinely listen and respond faster than 99% of companies out there. I&rsquo;ve been thoroughly impressed from day one and can&rsquo;t recommend it enough!&rdquo;</p></blockquote>
+      <figcaption class="mono"><span class="wq-line"><span class="wq-stars" role="img" aria-label="5つ星中5つ星">&#9733;&#9733;&#9733;&#9733;&#9733;</span><span>Chuck</span></span><span class="wq-line"><span class="wq-pin" aria-hidden="true"></span><span>NY, NY</span></span></figcaption>
+    </figure>
   </section>
 
   <section class="reviews" id="reviews" data-reviews-section hidden aria-labelledby="reviews-title">
@@ -944,7 +948,9 @@ var MAP_LAT_TOP = 78, MAP_LAT_BOT = -56; // must match world-dots.svg
     { city: 'Belleville', country: 'US', latitude: 38.52, longitude: -89.98, count: 1 },
     { city: 'Moab', country: 'US', latitude: 38.57, longitude: -109.55, count: 1 },
     { city: 'Dallas', country: 'US', latitude: 32.78, longitude: -96.8, count: 1 },
-    { city: 'Berlin', country: 'DE', latitude: 52.52, longitude: 13.41, count: 1 }
+    { city: 'Berlin', country: 'DE', latitude: 52.52, longitude: 13.41, count: 1 },
+    // Chuck's review (Daniel 2026-11-30): his pin is marked to match the quote under the map.
+    { city: 'New York', country: 'US', latitude: 40.71, longitude: -74.01, count: 1, quote: true }
   ];
   var near = function (a, b) { return Math.abs(a.latitude - b.latitude) < 0.5 && Math.abs(a.longitude - b.longitude) < 0.5; };
   var drawMap = function (extra) {
@@ -955,7 +961,7 @@ var MAP_LAT_TOP = 78, MAP_LAT_BOT = -56; // must match world-dots.svg
     locations.forEach(function (loc) {
       if (loc.latitude > MAP_LAT_TOP || loc.latitude < MAP_LAT_BOT) return;
       var dot = document.createElement('span');
-      dot.className = 'world-map-dot';
+      dot.className = 'world-map-dot' + (loc.quote ? ' is-quote' : '');
       dot.style.left = ((loc.longitude + 180) / 360 * 100) + '%';
       dot.style.top = ((MAP_LAT_TOP - loc.latitude) / (MAP_LAT_TOP - MAP_LAT_BOT) * 100) + '%';
       var size = 5 + (loc.count / maxCount) * 9;
