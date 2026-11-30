@@ -6,6 +6,9 @@
   var hasIO = 'IntersectionObserver' in window;
   function play(v) { if (!v || reduce) return; try { var p = v.play(); if (p && p.catch) p.catch(function () {}); } catch (e) {} }
   function pause(v) { if (v) try { v.pause(); } catch (e) {} }
+  // When the browser is busy it can hand over several updates at once, oldest first. Only the last one is true now:
+  // acting on the first could leave a video paused while it is on screen.
+  function newest(es) { return es[es.length - 1]; }
   // tell hf-analytics.js (if present) about a moment, without it knowing about the markup
   function emit(name, detail) { try { document.dispatchEvent(new CustomEvent('hf:' + name, { detail: detail || {} })); } catch (e) {} }
 
@@ -72,8 +75,10 @@
           outs.forEach(function (o) {
             var v = o.v, w = v.offsetWidth, h = v.offsetHeight;
             o.c.style.cssText = 'position:absolute;left:' + v.offsetLeft + 'px;top:' + v.offsetTop + 'px;width:' + w + 'px;height:' + h + 'px;border-radius:' + getComputedStyle(v).borderRadius + ';pointer-events:none;opacity:' + (shown ? 1 : 0);
-            o.c.width = Math.max(1, Math.min(o.r[2], Math.round(w * d)));
-            o.c.height = Math.max(1, Math.round(o.c.width * h / Math.max(w, 1)));
+            var cw = Math.max(1, Math.min(o.r[2], Math.round(w * d))), ch = Math.max(1, Math.round(cw * h / Math.max(w, 1)));
+            if (o.c.width === cw && o.c.height === ch) return; // setting the size clears the canvas, and the 0 poster would flash
+            o.c.width = cw; o.c.height = ch;
+            if (shown) { try { o.ctx.drawImage(src, o.r[0], o.r[1], o.r[2], o.r[3], 0, 0, cw, ch); } catch (e) {} }
           });
         }
         function draw() {
@@ -98,7 +103,7 @@
       choreograph(src);
       play(src);
       if (!hasIO) return;
-      new IntersectionObserver(function (es) { if (es[0].isIntersecting) play(src); else pause(src); }, { threshold: 0 }).observe(duo);
+      new IntersectionObserver(function (es) { if (newest(es).isIntersecting) play(src); else pause(src); }, { threshold: 0 }).observe(duo);
       return;
     }
 
@@ -196,7 +201,7 @@
     choreograph(mac);
     if (!hasIO) return;
     new IntersectionObserver(function (es) {
-      inView = es[0].isIntersecting;
+      inView = newest(es).isIntersecting;
       if (!started) return;
       if (inView) { play(mac); followers.forEach(play); } else { pause(mac); followers.forEach(pause); }
     }, { threshold: 0 }).observe(duo);
@@ -216,8 +221,10 @@
       outs.forEach(function (o) {
         var v = o.v, w = v.offsetWidth, h = v.offsetHeight;
         o.c.style.cssText = 'position:absolute;left:' + v.offsetLeft + 'px;top:' + v.offsetTop + 'px;width:' + w + 'px;height:' + h + 'px;border-radius:' + getComputedStyle(v).borderRadius + ';pointer-events:none;opacity:' + (shown ? 1 : 0);
-        o.c.width = Math.max(1, Math.min(o.r[2], Math.round(w * d)));
-        o.c.height = Math.max(1, Math.round(o.c.width * h / Math.max(w, 1)));
+        var cw = Math.max(1, Math.min(o.r[2], Math.round(w * d))), ch = Math.max(1, Math.round(cw * h / Math.max(w, 1)));
+        if (o.c.width === cw && o.c.height === ch) return; // setting the size clears the canvas, and the 0 poster would flash
+        o.c.width = cw; o.c.height = ch;
+        if (shown) { try { o.ctx.drawImage(src, o.r[0], o.r[1], o.r[2], o.r[3], 0, 0, cw, ch); } catch (e) {} }
       });
     }
     function draw() {
@@ -253,8 +260,8 @@
     }
     // fetch it once the page itself has loaded, so it is ready by the time anyone scrolls down to it
     if (document.readyState === 'complete') setTimeout(load, 300); else window.addEventListener('load', function () { setTimeout(load, 300); });
-    new IntersectionObserver(function (es) { if (es[0].isIntersecting) load(); }, { rootMargin: '1200px 0px' }).observe(group);
-    new IntersectionObserver(function (es) { if (es[0].isIntersecting) { load(); play(src); } else pause(src); }, { threshold: 0 }).observe(group);
+    new IntersectionObserver(function (es) { if (es.some(function (e) { return e.isIntersecting; })) load(); }, { rootMargin: '1200px 0px' }).observe(group);
+    new IntersectionObserver(function (es) { if (newest(es).isIntersecting) { load(); play(src); } else pause(src); }, { threshold: 0 }).observe(group);
   });
 
   // ---- team section: real iPhone recordings. The file loads only when the phone comes into view, plays
@@ -389,7 +396,7 @@
     if (hasIO) {
       new IntersectionObserver(function (es) {
         var was = inView;
-        inView = es[0].isIntersecting;
+        inView = newest(es).isIntersecting;
         if (inView) { wake(cur); if (!was) schedule(); }
         else { sleepAll(-1); clearAuto(); autoUi(); }
       }, { threshold: 0.45 }).observe(tour);
