@@ -49,6 +49,7 @@
   <li><strong>Three is common on paid work.</strong> The third copy leaves the location, so one bad night can't take everything.</li>
   <li><strong>Label the drives.</strong> Shuttle, master, backup. Everyone should know which drive is which without asking.</li>
 </ul>
+<p>Planning where the footage lives after the job? The <a href="../footage-archive-cost-calculator/">footage archive cost calculator</a> compares hard drives, LTO tape and cloud over the years.</p>
 
 <h2 id="by-hand">Step 2: copy and check, by hand.</h2>
 <ol class="g-steps">
@@ -64,6 +65,8 @@
 <p>A checksum is a fingerprint of a file's contents. Change one byte and the fingerprint changes. Offload tools calculate it on the card, then again on each copy, and compare. xxHash is a common choice on set because it's built for speed.</p>
 <p>An MHL (Media Hash List) is a file saved with the footage that lists every file and its checksum. Post can run it to check that what arrived is exactly what left set. ASC MHL is the current open standard, developed by the American Society of Cinematographers' Motion Imaging Technology Council.</p>
 <p class="g-source">Sources: <a href="https://github.com/ascmitc/mhl-specification" rel="noopener">ASC MHL specification</a>, <a href="https://xxhash.com/" rel="noopener">xxHash</a>. Checked November 2026.</p>
+
+<p>Need to show someone else that every card was checked? See <a href="../footage-custody-report/">footage chain of custody: how to prove every card was backed up</a>.</p>
 
 <h2 id="format">Step 3: the one rule for formatting.</h2>
 <p>Format a card only when every file on it has been read back and matched on every copy your rule asks for. Anything less means keep the card:</p>

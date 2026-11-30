@@ -6,6 +6,9 @@
   var hasIO = 'IntersectionObserver' in window;
   function play(v) { if (!v || reduce) return; try { var p = v.play(); if (p && p.catch) p.catch(function () {}); } catch (e) {} }
   function pause(v) { if (v) try { v.pause(); } catch (e) {} }
+  // When the browser is busy it can hand over several updates at once, oldest first. Only the last one is true now:
+  // acting on the first could leave a video paused while it is on screen.
+  function newest(es) { return es[es.length - 1]; }
   // tell hf-analytics.js (if present) about a moment, without it knowing about the markup
   function emit(name, detail) { try { document.dispatchEvent(new CustomEvent('hf:' + name, { detail: detail || {} })); } catch (e) {} }
 
@@ -36,7 +39,7 @@
     // Phones: one video holds all three screens (Mac, iPhone, Watch tiled), drawn into a canvas over each
     // device every frame. One file to download and one clock, so the three can never drift apart; WebKit on
     // iPhone could not keep three separate videos in step. Desktop keeps the three sharper files below.
-    var atlasSrc = (mac.getAttribute('data-src-1k') || '').replace(/mac-1080\.mp4(\?v=\d+)?/, 'hero-phone-atlas.mp4?v=1');
+    var atlasSrc = (mac.getAttribute('data-src-1k') || '').replace(/mac-1080-v12\.mp4/, 'hero-phone-atlas-v2.mp4');
     if (window.matchMedia && window.matchMedia('(max-width: 699px)').matches && atlasSrc.indexOf('hero-phone-atlas') > -1) {
       var screens = [mac].concat(followers);
       if (reduce) { screens.forEach(function (v) { if (v.getAttribute('data-poster-still')) v.setAttribute('poster', v.getAttribute('data-poster-still')); }); return; }
@@ -72,8 +75,10 @@
           outs.forEach(function (o) {
             var v = o.v, w = v.offsetWidth, h = v.offsetHeight;
             o.c.style.cssText = 'position:absolute;left:' + v.offsetLeft + 'px;top:' + v.offsetTop + 'px;width:' + w + 'px;height:' + h + 'px;border-radius:' + getComputedStyle(v).borderRadius + ';pointer-events:none;opacity:' + (shown ? 1 : 0);
-            o.c.width = Math.max(1, Math.min(o.r[2], Math.round(w * d)));
-            o.c.height = Math.max(1, Math.round(o.c.width * h / Math.max(w, 1)));
+            var cw = Math.max(1, Math.min(o.r[2], Math.round(w * d))), ch = Math.max(1, Math.round(cw * h / Math.max(w, 1)));
+            if (o.c.width === cw && o.c.height === ch) return; // setting the size clears the canvas, and the 0 poster would flash
+            o.c.width = cw; o.c.height = ch;
+            if (shown) { try { o.ctx.drawImage(src, o.r[0], o.r[1], o.r[2], o.r[3], 0, 0, cw, ch); } catch (e) {} }
           });
         }
         function draw() {
@@ -98,7 +103,7 @@
       choreograph(src);
       play(src);
       if (!hasIO) return;
-      new IntersectionObserver(function (es) { if (es[0].isIntersecting) play(src); else pause(src); }, { threshold: 0 }).observe(duo);
+      new IntersectionObserver(function (es) { if (newest(es).isIntersecting) play(src); else pause(src); }, { threshold: 0 }).observe(duo);
       return;
     }
 
@@ -107,8 +112,10 @@
     [mac].concat(followers).forEach(function (v) {
       if (v.querySelector('source')) return; // already started by the inline script in the page
       var px = (v.getBoundingClientRect().width || 300) * dpr;
-      var big = v === mac ? 1700 : 99999, mid = v === mac ? 1100 : 400;
-      var src = (px > big && v.getAttribute('data-src-4k')) || (px > mid && v.getAttribute('data-src-2k')) || v.getAttribute('data-src-1k') || v.getAttribute('data-src-2k');
+      // 1920 is the largest file: the Mac picture is never wider than about 1730 device pixels on a 2x screen, and
+      // Mac video chips refuse H.264 taller than 2304 pixels (a 3840 x 2400 file froze the hero at 2 in Chrome).
+      var mid = v === mac ? 1100 : 400;
+      var src = (px > mid && v.getAttribute('data-src-2k')) || v.getAttribute('data-src-1k') || v.getAttribute('data-src-2k');
       if (!src) return;
       var s = document.createElement('source'); s.src = src; s.type = 'video/mp4'; v.appendChild(s);
       // reduced motion: nothing plays, so show the end result (green) instead of the 0 it starts on
@@ -141,13 +148,49 @@
     mac.addEventListener('playing', function () { if (inView) followers.forEach(play); sync(); startTick(); });
     followers.forEach(function (f) { f.addEventListener('playing', function () { syncOne(f); }); });
     mac.addEventListener('pause', function () { followers.forEach(pause); });
+    // the Mac has to wait for more of its file (slow connection): the others wait with it; 'playing' starts them again
+    mac.addEventListener('waiting', function () { followers.forEach(pause); });
     if (reduce) return;
     // Start at once: the hero is the first thing on screen, so its files load with the page (no waiting to be
     // scrolled to), and all three start on the same frame as soon as each can play.
     var all = [mac].concat(followers), started = !!window.__hfStarted; // the inline script may have started them
     if (started && !mac.paused) startTick();
     inView = true;
-    all.forEach(function (v) { v.preload = 'auto'; try { v.load(); } catch (e) {} });
+    // load() restarts and pauses a video, so only call it on one the inline script has not already started loading
+    all.forEach(function (v) { v.preload = 'auto'; if (v.networkState === 0 || v.networkState === 3) { try { v.load(); } catch (e) {} } });
+    // If a file can't be played here (a decode error, or it can't be fetched), switch that screen to its smaller
+    // file and carry on from the same moment, instead of leaving all three frozen. If no file works on the Mac
+    // screen, show the finished green pictures on all three.
+    function resume() { if (inView && started && !document.hidden) { play(mac); followers.forEach(play); } }
+    function showStills() {
+      duo.classList.add('is-still'); // hf-clock.js: show the green screens' clocks
+      all.forEach(function (v) {
+        var st = v.getAttribute('data-poster-still');
+        pause(v); v.textContent = ''; v.removeAttribute('src');
+        if (st) v.setAttribute('poster', st);
+        try { v.load(); } catch (e) {}
+      });
+    }
+    function recover(v) {
+      var small = v.getAttribute('data-src-1k'), at = v === mac ? v.currentTime || 0 : mac.currentTime || 0;
+      if (v.__hfSmall || !small || (v.currentSrc || '').indexOf(small.split('/').pop()) > -1) { if (v === mac) showStills(); return; }
+      v.__hfSmall = true;
+      v.textContent = '';
+      v.src = small;
+      v.addEventListener('loadedmetadata', function once() {
+        v.removeEventListener('loadedmetadata', once);
+        try { v.currentTime = at; } catch (e) {}
+        resume();
+      });
+      try { v.load(); } catch (e) {}
+    }
+    all.forEach(function (v) {
+      v.addEventListener('error', function () { if (v.error || v.networkState === 3) recover(v); }, true); // capture: also a failed <source>
+      if (v.error) recover(v);
+    });
+    // coming back to the tab (or back to the page with the Back button): carry on playing
+    document.addEventListener('visibilitychange', resume);
+    window.addEventListener('pageshow', resume);
     function startAll() {
       if (started || !all.every(function (v) { return v.readyState >= 3; })) return;
       started = true;
@@ -158,7 +201,7 @@
     choreograph(mac);
     if (!hasIO) return;
     new IntersectionObserver(function (es) {
-      inView = es[0].isIntersecting;
+      inView = newest(es).isIntersecting;
       if (!started) return;
       if (inView) { play(mac); followers.forEach(play); } else { pause(mac); followers.forEach(pause); }
     }, { threshold: 0 }).observe(duo);
@@ -178,8 +221,10 @@
       outs.forEach(function (o) {
         var v = o.v, w = v.offsetWidth, h = v.offsetHeight;
         o.c.style.cssText = 'position:absolute;left:' + v.offsetLeft + 'px;top:' + v.offsetTop + 'px;width:' + w + 'px;height:' + h + 'px;border-radius:' + getComputedStyle(v).borderRadius + ';pointer-events:none;opacity:' + (shown ? 1 : 0);
-        o.c.width = Math.max(1, Math.min(o.r[2], Math.round(w * d)));
-        o.c.height = Math.max(1, Math.round(o.c.width * h / Math.max(w, 1)));
+        var cw = Math.max(1, Math.min(o.r[2], Math.round(w * d))), ch = Math.max(1, Math.round(cw * h / Math.max(w, 1)));
+        if (o.c.width === cw && o.c.height === ch) return; // setting the size clears the canvas, and the 0 poster would flash
+        o.c.width = cw; o.c.height = ch;
+        if (shown) { try { o.ctx.drawImage(src, o.r[0], o.r[1], o.r[2], o.r[3], 0, 0, cw, ch); } catch (e) {} }
       });
     }
     function draw() {
@@ -215,8 +260,8 @@
     }
     // fetch it once the page itself has loaded, so it is ready by the time anyone scrolls down to it
     if (document.readyState === 'complete') setTimeout(load, 300); else window.addEventListener('load', function () { setTimeout(load, 300); });
-    new IntersectionObserver(function (es) { if (es[0].isIntersecting) load(); }, { rootMargin: '1200px 0px' }).observe(group);
-    new IntersectionObserver(function (es) { if (es[0].isIntersecting) { load(); play(src); } else pause(src); }, { threshold: 0 }).observe(group);
+    new IntersectionObserver(function (es) { if (es.some(function (e) { return e.isIntersecting; })) load(); }, { rootMargin: '1200px 0px' }).observe(group);
+    new IntersectionObserver(function (es) { if (newest(es).isIntersecting) { load(); play(src); } else pause(src); }, { threshold: 0 }).observe(group);
   });
 
   // ---- team section: real iPhone recordings. The file loads only when the phone comes into view, plays
@@ -351,7 +396,7 @@
     if (hasIO) {
       new IntersectionObserver(function (es) {
         var was = inView;
-        inView = es[0].isIntersecting;
+        inView = newest(es).isIntersecting;
         if (inView) { wake(cur); if (!was) schedule(); }
         else { sleepAll(-1); clearAuto(); autoUi(); }
       }, { threshold: 0.45 }).observe(tour);

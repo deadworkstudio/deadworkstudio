@@ -29,7 +29,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
 SITE = "https://deadworkstudio.com"
-CSS_V = "20261127l"
+CSS_V = "20261129a"
 
 # One CTA per product. Waitlist products must never link to a checkout.
 CTAS = {
@@ -153,6 +153,7 @@ COVER_ALT = {
     "tool-clip-spec": "The free stock clip spec checker showing one clip checked against Adobe Stock, Pond5, Shutterstock and Storyblocks",
     "tool-upload-sheet": "The free stock upload sheet converter turning one metadata sheet into Adobe Stock, Shutterstock and Pond5 CSV files",
     "tool-gamma-shift": "The free video gamma shift checker reading a clip's color tags and showing why it looks washed out on a Mac",
+    "tool-archive-cost": "The free footage archive cost calculator comparing hard drives, LTO tape and cloud storage over the years",
     "hf-safe": "Handoff on a Mac: card A004 is safe, every clip verified on 2 hard drives",
     "hf-copying": "Handoff on a Mac copying card A004 to 2 hard drives, with clips verified so far",
     "hf-history": "Handoff History on a Mac: card A004 verified, 100 of 100 clips matched on 2 hard drives",
@@ -173,6 +174,7 @@ COVERS = {
     "stock-clip-spec-checker": "tool-clip-spec",
     "stock-upload-sheet-converter": "tool-upload-sheet",
     "video-gamma-shift-checker": "tool-gamma-shift",
+    "footage-archive-cost-calculator": "tool-archive-cost",
     "adobe-stock-video-workflow": "ss-share",
     "automatic-stock-footage-clipping": "ss-review-dark",
     "blackmagic-raw-stock-footage": "ss-review-forest",
@@ -430,7 +432,7 @@ HUB = [
         "tools_first": True,
         "topics": [
             ("Checklists", ["camera-gear-checklist", "film-production-wrap-checklist", "check-gear-before-leaving-set"]),
-            ("Tracking your gear", ["keep-track-of-camera-equipment", "check-camera-gear-with-iphone"]),
+            ("Tracking your gear", ["keep-track-of-camera-equipment", "check-camera-gear-with-iphone", "track-camera-gear-without-barcodes"]),
         ],
     },
     {
@@ -438,14 +440,14 @@ HUB = [
         "product": "handoff", "name": "Handoff", "href": "../products/handoff/",
         "line": "Copying camera cards, checking every file, and knowing when a card is safe to format. Handoff turns green when it is.",
         "topics": [
-            ("Offload and verify", ["offload-camera-cards", "dit-checklist"]),
+            ("Offload and verify", ["offload-camera-cards", "dit-checklist", "footage-custody-report"]),
         ],
     },
     {
         "product": "stock-shredder", "name": "Stock Shredder", "href": "../products/stock-shredder/",
         "line": "Turning raw footage into stock clips that sell, and getting them onto each site. Stock Shredder does the finding, trimming and naming.",
         "topics": [
-            ("Getting started", ["prepare-stock-footage-faster", "raw-footage-to-stock-clips", "stock-footage-requirements-adobe-pond5-shutterstock", "automatic-stock-footage-clipping"]),
+            ("Getting started", ["prepare-stock-footage-faster", "raw-footage-to-stock-clips", "stock-footage-requirements-adobe-pond5-shutterstock", "automatic-stock-footage-clipping", "stock-footage-workflow"]),
             ("Selling on each site", ["stock-footage-rejection-reasons", "adobe-stock-video-workflow", "shutterstock-video-contributor", "pond5-video-upload", "storyblocks-video-contributor"]),
             ("Cameras and formats", ["blackmagic-raw-stock-footage", "red-r3d-stock-footage", "sony-slog3-stock-footage", "drone-footage-for-stock"]),
             ("Editing", ["premiere-pro-batch-export-stock"]),

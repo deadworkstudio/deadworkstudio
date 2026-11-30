@@ -132,7 +132,7 @@ Publish order matters: sell-stock-footage links to the archive and best-sites pa
 | P5 | how to keyword stock footage | keyword-stock-footage | Merged 11-24: the live free title and keyword checker (stock-footage-title-keyword-checker) answers this search |
 | P6 | stock footage rejected | stock-footage-rejection-reasons | LIVE 11-27 (main a1d3fbc, indexing requested) |
 | P7 | what stock footage sells best | what-stock-footage-sells | LIVE 11-28 (main 1ded621, indexing requested) |
-| P8 | stock footage workflow | stock-footage-workflow | Draft ready (11-27), offered 11-29 |
+| P8 | stock footage workflow | stock-footage-workflow | LIVE 11-29 (main 17b2ebf, indexing pending) |
 | P9 | batch export video clips | batch-process-stock-footage | Merged 11-28: prepare-stock-footage-faster and premiere-pro-batch-export-stock answer this search |
 | P10 | stock footage csv upload | stock-footage-metadata-csv | Merged 11-27: the live free upload sheet converter (stock-upload-sheet-converter, keyword "stock footage csv metadata") answers this search |
 | P11 | log footage stock | log-raw-footage-for-stock | Draft ready (11-28) |
@@ -234,7 +234,7 @@ Handoff is not out yet (site status PROCESSING). Guides use the "Notify me at la
 | H7 | OffShoot alternative | offshoot-alternative | To draft (same) |
 | H8 | drag and drop footage safe? / copy vs verify | drag-and-drop-footage | To draft |
 | H9 | camera card got corrupted / recover footage before formatting | corrupted-camera-card | To draft (no recovery promises) |
-| H10 | chain of custody footage / footage delivery report for insurers | footage-custody-report | Draft ready 11-29 (cover hf-history), offered 11-29 |
+| H10 | chain of custody footage / footage delivery report for insurers | footage-custody-report | LIVE 11-29 (main 17b2ebf, indexing pending) |
 | H11 | camera card naming and reel numbers | camera-card-naming | To draft |
 | H12 | Silverstack alternative | silverstack-alternative | To draft (same) |
 
