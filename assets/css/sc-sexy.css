@@ -56,3 +56,31 @@
   .sx-over *, .sx-over *::after { animation: none !important; }
   .sx-strip img { transition: none; }
 }
+
+/* The pain, struck out. */
+.sx-pain { background: #0b0b0a; color: #ece5d8; padding: clamp(56px, 8vh, 110px) 4vw; text-align: center; font-family: 'Anton', Impact, 'Arial Narrow', sans-serif; text-transform: uppercase; }
+.sx-pain p { margin: 0; }
+.sx-pain-kicker, .sx-pain .sx-pain-line { font: 500 12px/1.7 var(--mono); letter-spacing: .2em; color: #8a857b; }
+.sx-pain ul { margin: 26px 0 6px; padding: 0; list-style: none; font-size: min(5.8vw, 8.2vh); line-height: 1.14; }
+.sx-pain li span { position: relative; display: inline-block; color: #6a665e; }
+.sx-pain li span::after { content: ""; position: absolute; left: -2%; right: -2%; top: 54%; height: .075em; background: #c8201a; transform-origin: left; }
+.sx-handled { font-size: min(11vw, 17vh); line-height: 1.02; color: #8fd687; }
+.sx-pain .sx-pain-line { max-width: 62ch; margin: 34px auto 0; color: #bdb7aa; text-transform: none; letter-spacing: .04em; font-size: 14px; }
+.sx-pain.is-on li span::after { animation: sx-cross 7s cubic-bezier(.2, .7, .2, 1) infinite both; }
+.sx-pain.is-on li:nth-child(2) span::after { animation-name: sx-cross2; }
+.sx-pain.is-on li:nth-child(3) span::after { animation-name: sx-cross3; }
+.sx-pain.is-on li:nth-child(4) span::after { animation-name: sx-cross4; }
+.sx-pain.is-on .sx-handled { animation: sx-done 7s cubic-bezier(.2, .7, .2, 1) infinite both; }
+@keyframes sx-cross { 0%, 8% { transform: scaleX(0); } 14%, 96% { transform: scaleX(1); } 100% { transform: scaleX(0); } }
+@keyframes sx-cross2 { 0%, 18% { transform: scaleX(0); } 24%, 96% { transform: scaleX(1); } 100% { transform: scaleX(0); } }
+@keyframes sx-cross3 { 0%, 28% { transform: scaleX(0); } 34%, 96% { transform: scaleX(1); } 100% { transform: scaleX(0); } }
+@keyframes sx-cross4 { 0%, 38% { transform: scaleX(0); } 44%, 96% { transform: scaleX(1); } 100% { transform: scaleX(0); } }
+@keyframes sx-done { 0%, 48% { opacity: 0; transform: translateY(14%); } 56%, 96% { opacity: 1; transform: none; } 100% { opacity: 0; } }
+@media (max-width: 699px) {
+  .sx-pain { padding-left: 20px; padding-right: 20px; }
+  .sx-pain ul { font-size: 11.6vw; }
+  .sx-handled { font-size: 22vw; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .sx-pain *, .sx-pain *::after { animation: none !important; }
+}
