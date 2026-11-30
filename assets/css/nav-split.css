@@ -1,0 +1,44 @@
+/* Nav menu product cards: "Split" (dark frame right, small words above one big word).
+   The big word is sized from its own measured width (--w, in em) so it is never cropped. */
+.mega-menu-card-img.mm-split {
+  height: 150px; container-type: size; overflow: hidden;
+  background: #050505 !important;
+  --mms-bone: #dcd8cf;
+}
+.mm-split .mms-img { position: absolute; top: 0; right: 0; bottom: 0; width: 62%; overflow: hidden; }
+.mm-split .mms-img img {
+  position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover;
+  filter: grayscale(1) contrast(1.45) brightness(.5);
+  transition: transform 600ms cubic-bezier(.2,.7,.2,1), filter 400ms ease;
+}
+.mm-split .mms-tag {
+  position: absolute; z-index: 3; left: 5%; top: 10%;
+  font: 400 max(7px, 6.2cqh)/1 'JetBrains Mono', ui-monospace, monospace;
+  letter-spacing: .26em; text-transform: uppercase; color: #a9a49a; white-space: nowrap;
+}
+.mm-split .mms-txt {
+  position: absolute; z-index: 3; left: 5%; right: 5%; bottom: 9cqh;
+  display: flex; flex-direction: column; align-items: flex-start;
+}
+.mm-split .mms-sm {
+  font: 400 15cqh/1 'Anton', 'Archivo', sans-serif; letter-spacing: .02em;
+  text-transform: uppercase; color: var(--mms-bone); margin-bottom: 3cqh; white-space: nowrap;
+}
+.mm-split .mms-big {
+  display: block; max-width: 100%; white-space: nowrap; color: var(--mms-bone);
+  font-family: 'Archivo', 'Anton', sans-serif; font-weight: 900; font-stretch: 62%;
+  font-size: min(52cqh, calc(88cqw / var(--w, 4.4)));
+  line-height: .9; letter-spacing: -.04em; text-transform: uppercase; padding-top: .04em;
+}
+@media (hover: hover) {
+  .mm-plate:hover .mm-split .mms-img img { transform: scale(1.04); filter: grayscale(1) contrast(1.45) brightness(.62); }
+}
+.mega-menu:not(.was-open) .mega-menu-group.is-active .mms-big { animation: mms-up 520ms cubic-bezier(.2,.7,.2,1) 80ms both; }
+.mega-menu:not(.was-open) .mega-menu-group.is-active .mms-sm { animation: mms-in 400ms ease both; }
+@keyframes mms-up { from { opacity: 0; transform: translateY(30%); } to { opacity: 1; transform: none; } }
+@keyframes mms-in { from { opacity: 0; } to { opacity: 1; } }
+@media (max-width: 719px) { .mega-menu-card-img.mm-split { height: 124px; } }
+@media (prefers-reduced-motion: reduce) {
+  .mm-split .mms-big, .mm-split .mms-sm { animation: none !important; }
+  .mm-split .mms-img img { transition: none; }
+}
