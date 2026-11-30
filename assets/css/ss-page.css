@@ -1254,13 +1254,13 @@ html:lang(ja) #trial .trial-offer-title, html:lang(zh-Hans) #trial .trial-offer-
 .checkout-phone-demo-cap { margin: 0 0 8px; font-size: 14px; }
 .checkout-phone-demo video { display: block; width: 100%; max-width: 560px; border-radius: 10px; background: #000; }
 /* Customer quote under the world map (Chuck, 5-star review 2026-11-25, his exact sentence; Daniel
-   2026-11-30 "add this to this part"). His New York pin is red to match the marker in the caption. */
-.world-quote { max-width: 620px; margin: clamp(22px, 3.2vh, 36px) auto 0; text-align: center; }
+   2026-11-30 "add this to this part"). His New York pin is green to match the marker in the caption. */
+.world-quote { max-width: 720px; margin: clamp(22px, 3.2vh, 36px) auto 0; text-align: center; }
 .world-quote blockquote { margin: 0; }
-.world-quote blockquote p { margin: 0; font: 450 clamp(16px, 1.25vw, 19px)/1.5 var(--sans); letter-spacing: -.005em; color: inherit; text-wrap: balance; }
+.world-quote blockquote p { margin: 0; font: 450 clamp(15px, 1.1vw, 17px)/1.55 var(--sans); letter-spacing: -.005em; color: inherit; text-wrap: balance; }
 .world-quote figcaption { display: flex; flex-wrap: wrap; justify-content: center; align-items: center; gap: 6px 12px; margin-top: 12px; }
 .tone-dark .world-quote figcaption { color: rgba(241,236,226,.62); }
-.wq-pin { width: 8px; height: 8px; border-radius: 50%; background: #C8201A; box-shadow: 0 0 0 4px rgba(200,32,26,.22); }
-.wq-stars { letter-spacing: .12em; }
-.world-map-dot.is-quote { background: #C8201A !important; box-shadow: 0 0 0 5px rgba(200,32,26,.25); z-index: 1; }
+.wq-pin { width: 8px; height: 8px; border-radius: 50%; background: #8FD687; box-shadow: 0 0 0 4px rgba(143,214,135,.22); }
+.wq-stars { font-size: 14px; letter-spacing: .14em; color: #F1ECE2; }
+.world-map-dot.is-quote { background: #8FD687 !important; box-shadow: 0 0 0 5px rgba(143,214,135,.25); z-index: 1; }
 @media (max-width: 640px) { .world-quote { max-width: 340px; } .world-quote blockquote p { font-size: 15.5px; } }
