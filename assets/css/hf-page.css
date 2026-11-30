@@ -278,3 +278,9 @@ main > section.hf-dread { padding-top: clamp(24px, 4vh, 48px); padding-bottom: c
   .hf .hf-duo.is-choreo.is-out .hf-duo-phone, .hf .hf-duo.is-choreo.is-out .hf-duo-watch { opacity: 1; transform: none; }
   .hf .hf-duo.is-choreo.is-out .hf-duo-watch { transition-delay: 100ms; }
 }
+
+/* live date and time over the app screens (hf-clock.js): a layer exactly over each picture, never part of the layout */
+.hf .hf-duo-mac { position: relative; isolation: isolate; }
+.hf .hf-before-item, .hf .hf-record-shot, .hf .hf-share-mac { position: relative; }
+.hf .hf-live { position: absolute; z-index: 1; display: block; overflow: hidden; pointer-events: none; }
+.hf .hf-live text { white-space: pre; text-rendering: geometricPrecision; font-variant-numeric: tabular-nums; user-select: none; -webkit-user-select: none; }

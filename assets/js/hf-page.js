@@ -36,7 +36,7 @@
     // Phones: one video holds all three screens (Mac, iPhone, Watch tiled), drawn into a canvas over each
     // device every frame. One file to download and one clock, so the three can never drift apart; WebKit on
     // iPhone could not keep three separate videos in step. Desktop keeps the three sharper files below.
-    var atlasSrc = (mac.getAttribute('data-src-1k') || '').replace(/mac-1080\.mp4(\?v=\d+)?/, 'hero-phone-atlas.mp4?v=1');
+    var atlasSrc = (mac.getAttribute('data-src-1k') || '').replace(/mac-1080-v12\.mp4/, 'hero-phone-atlas-v2.mp4');
     if (window.matchMedia && window.matchMedia('(max-width: 699px)').matches && atlasSrc.indexOf('hero-phone-atlas') > -1) {
       var screens = [mac].concat(followers);
       if (reduce) { screens.forEach(function (v) { if (v.getAttribute('data-poster-still')) v.setAttribute('poster', v.getAttribute('data-poster-still')); }); return; }
@@ -143,6 +143,8 @@
     mac.addEventListener('playing', function () { if (inView) followers.forEach(play); sync(); startTick(); });
     followers.forEach(function (f) { f.addEventListener('playing', function () { syncOne(f); }); });
     mac.addEventListener('pause', function () { followers.forEach(pause); });
+    // the Mac has to wait for more of its file (slow connection): the others wait with it; 'playing' starts them again
+    mac.addEventListener('waiting', function () { followers.forEach(pause); });
     if (reduce) return;
     // Start at once: the hero is the first thing on screen, so its files load with the page (no waiting to be
     // scrolled to), and all three start on the same frame as soon as each can play.
@@ -156,6 +158,7 @@
     // screen, show the finished green pictures on all three.
     function resume() { if (inView && started && !document.hidden) { play(mac); followers.forEach(play); } }
     function showStills() {
+      duo.classList.add('is-still'); // hf-clock.js: show the green screens' clocks
       all.forEach(function (v) {
         var st = v.getAttribute('data-poster-still');
         pause(v); v.textContent = ''; v.removeAttribute('src');

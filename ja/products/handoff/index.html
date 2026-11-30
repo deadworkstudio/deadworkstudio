@@ -45,7 +45,7 @@
 <link rel="stylesheet" href="../../assets/css/motion.css?v=20261103b" />
 <link rel="preload" href="../../assets/fonts/anton.woff2" as="font" type="font/woff2" crossorigin />
 <link rel="stylesheet" href="../../assets/css/handoff-v2.css?v=20261115a" />
-<link rel="stylesheet" href="../../assets/css/hf-page.css?v=20261127a" />
+<link rel="stylesheet" href="../../assets/css/hf-page.css?v=20261129b" />
 <!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "d02ee5ff4dd84531b48aa1da2c7b63a9"}'></script><!-- End Cloudflare Web Analytics -->
 <link rel="stylesheet" href="../../assets/css/badges.css?v=20261123a" />
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"SoftwareApplication","name":"Handoff","applicationCategory":"BusinessApplication","operatingSystem":"macOS, iOS","description":"Handoff copies camera cards and hard drives, reads every file back to verify it with xxHash64, and shows one result: green when the card is safe to format. The team follows along on a free iPhone app, and a read-only link shares the result.","publisher":{"@type":"Organization","name":"DEADWORK STUDIO","url":"https://deadworkstudio.com/"},"url":"https://deadworkstudio.com/ja/products/handoff/","inLanguage":"ja"}</script>
@@ -139,16 +139,16 @@
       <div class="hf-duo-mac">
         <!-- Real Mac app, captured at 3840 x 2400 at every value of the verified percentage, 0 to 100, then the green
              result. hf-page.js picks the file for the screen: 1920 or 1080. Not 3840 x 2400: Mac video chips can't decode it. -->
-        <video class="hf-video" muted loop playsinline preload="none" poster="../../assets/img/products/handoff/hero/mac-poster-1920.jpg?v=10" data-poster-still="../../assets/img/products/handoff/hero/mac-safe-1920.jpg?v=10" width="1440" height="900" data-hf-sync="mac" data-src-2k="../../assets/img/products/handoff/hero/mac-1920.mp4?v=11" data-src-1k="../../assets/img/products/handoff/hero/mac-1080.mp4?v=11" aria-label="HandoffのMacアプリがカードA004を2台のハードドライブにコピーしている様子。大きな数字が検証済みの割合を0から100まで数え、その後ろでカードのクリップが撮影順に1枚ずつ切り替わります。最後にウィンドウ全体が緑に変わります。A004 IS SAFE。すべてのクリップを2台のハードドライブで検証済み。"></video>
+        <video data-hf-live="mac-run|mac-safe" class="hf-video" muted loop playsinline preload="none" poster="../../assets/img/products/handoff/live/mac-poster-1920.jpg" data-poster-still="../../assets/img/products/handoff/live/mac-safe-1920.jpg" width="1440" height="900" data-hf-sync="mac" data-src-2k="../../assets/img/products/handoff/hero/mac-1920-v12.mp4" data-src-1k="../../assets/img/products/handoff/hero/mac-1080-v12.mp4" aria-label="HandoffのMacアプリがカードA004を2台のハードドライブにコピーしている様子。大きな数字が検証済みの割合を0から100まで数え、その後ろでカードのクリップが撮影順に1枚ずつ切り替わります。最後にウィンドウ全体が緑に変わります。A004 IS SAFE。すべてのクリップを2台のハードドライブで検証済み。"></video>
       </div>
       <div class="hf-duo-phone hf-ph">
-        <video muted loop playsinline preload="none" poster="../../assets/img/products/handoff/hero/phone-poster.jpg?v=10" data-poster-still="../../assets/img/products/handoff/hero/phone-safe.jpg?v=10" width="900" height="1956" data-hf-sync="phone" data-src-2k="../../assets/img/products/handoff/hero/phone-900.mp4?v=11" data-src-1k="../../assets/img/products/handoff/hero/phone-600.mp4?v=11" aria-label="無料のHandoff iPhoneアプリが同じコピーを追っている様子。同じ数字と、その後ろに同じクリップが0から100まで表示され、画面が緑に変わります。A004 IS SAFE、2コピー中2コピーを検証済み。"></video>
+        <video data-hf-live="ph-run|ph-safe" muted loop playsinline preload="none" poster="../../assets/img/products/handoff/live/phone-poster.jpg" data-poster-still="../../assets/img/products/handoff/live/phone-safe.jpg" width="900" height="1956" data-hf-sync="phone" data-src-2k="../../assets/img/products/handoff/hero/phone-900-v12.mp4" data-src-1k="../../assets/img/products/handoff/hero/phone-600-v12.mp4" aria-label="無料のHandoff iPhoneアプリが同じコピーを追っている様子。同じ数字と、その後ろに同じクリップが0から100まで表示され、画面が緑に変わります。A004 IS SAFE、2コピー中2コピーを検証済み。"></video>
       </div>
       <div class="hf-duo-watch hf-wa">
-        <video muted loop playsinline preload="none" poster="../../assets/img/products/handoff/hero/watch-poster.jpg?v=10" data-poster-still="../../assets/img/products/handoff/hero/watch-safe.jpg?v=10" width="396" height="484" data-hf-sync="watch" data-src-1k="../../assets/img/products/handoff/hero/watch-396.mp4?v=11" aria-label="同じコピーを表示しているHandoffのApple Watchアプリ。検証済みの数字が0から100まで進み、画面が緑に変わります。SAFE、A004、ハードドライブ2台。"></video>
+        <video muted loop playsinline preload="none" poster="../../assets/img/products/handoff/hero/watch-poster.jpg?v=10" data-poster-still="../../assets/img/products/handoff/hero/watch-safe.jpg?v=10" width="396" height="484" data-hf-sync="watch" data-src-1k="../../assets/img/products/handoff/hero/watch-396-v12.mp4" aria-label="同じコピーを表示しているHandoffのApple Watchアプリ。検証済みの数字が0から100まで進み、画面が緑に変わります。SAFE、A004、ハードドライブ2台。"></video>
       </div>
       </div>
-      <figcaption class="mono hf-cap">MacとiPhoneはアプリで収録 &middot; Watchの画面はWatchアプリから &middot; サンプルカード &middot; コピーは早送り</figcaption>
+      <figcaption class="mono hf-cap">MacとiPhoneはアプリから描画 &middot; Watchの画面はWatchアプリから &middot; サンプルカード &middot; コピーは早送り</figcaption>
     </figure>
     <script>/* Hero quick start: runs as soon as the hero is parsed, so the top video does not wait for the rest of the page.
    Phones: one combined video drawn into a canvas over each device. Computers: the three files start loading now and
@@ -157,7 +157,7 @@
 var vs=[].slice.call(d.querySelectorAll('[data-hf-sync]'));
 function pl(v){try{var p=v.play();if(p&&p.catch)p.catch(function(){});}catch(e){}}
 if(matchMedia('(max-width: 699px)').matches){
-var v=document.createElement('video');v.muted=true;v.defaultMuted=true;v.loop=true;v.playsInline=true;v.setAttribute('muted','');v.setAttribute('playsinline','');v.setAttribute('aria-hidden','true');v.preload='auto';v.style.cssText='position:absolute;left:0;top:0;width:4px;height:4px;opacity:.01;pointer-events:none';v.src=(m.getAttribute('data-src-1k')||'').replace(/mac-1080\.mp4(\?v=\d+)?/,'hero-phone-atlas.mp4?v=1');d.appendChild(v);
+var v=document.createElement('video');v.muted=true;v.defaultMuted=true;v.loop=true;v.playsInline=true;v.setAttribute('muted','');v.setAttribute('playsinline','');v.setAttribute('aria-hidden','true');v.preload='auto';v.style.cssText='position:absolute;left:0;top:0;width:4px;height:4px;opacity:.01;pointer-events:none';v.src=(m.getAttribute('data-src-1k')||'').replace(/mac-1080-v12\.mp4/,'hero-phone-atlas-v2.mp4');d.appendChild(v);
 var MAP={mac:[0,0,960,600],phone:[0,600,480,1044],watch:[480,600,396,484]},shown=false;
 var outs=vs.map(function(x){var c=document.createElement('canvas');c.setAttribute('aria-hidden','true');x.insertAdjacentElement('afterend',c);return{v:x,c:c,ctx:c.getContext('2d'),r:MAP[x.getAttribute('data-hf-sync')]};}).filter(function(o){return o.r&&o.ctx;});
 var place=function(){var q=Math.min(window.devicePixelRatio||1,3);outs.forEach(function(o){var x=o.v,w=x.offsetWidth,h=x.offsetHeight;o.c.style.cssText='position:absolute;left:'+x.offsetLeft+'px;top:'+x.offsetTop+'px;width:'+w+'px;height:'+h+'px;border-radius:'+getComputedStyle(x).borderRadius+';pointer-events:none;opacity:'+(shown?1:0);o.c.width=Math.max(1,Math.min(o.r[2],Math.round(w*q)));o.c.height=Math.max(1,Math.round(o.c.width*h/Math.max(w,1)));});};
@@ -209,15 +209,15 @@ var go=function(){if(window.__hfStarted||!vs.every(function(x){return x.readySta
         <figcaption><h3 class="hf-before-h">欠けたクリップを、コピーの前に</h3><p>2つのクリップ番号の間が抜けていれば、コピーを始める前にHandoffが知らせます。</p></figcaption>
       </figure>
       <figure class="hf-before-item">
-        <img src="../../assets/img/products/handoff/before/already-copied.jpg?v=11" alt="HandoffがカードA004を再び検出して警告。A004は今日すでにコピー済みで安全。同じクリップ、同じサイズ、同じ日付。ボタン：それでも再コピー、履歴で開く。" width="2000" height="672" loading="lazy" decoding="async" />
+        <img data-hf-live="copied" src="../../assets/img/products/handoff/live/already-copied.jpg" alt="HandoffがカードA004を再び検出して警告。A004は今日すでにコピー済みで安全。同じクリップ、同じサイズ、同じ日付。ボタン：それでも再コピー、履歴で開く。" width="2000" height="672" loading="lazy" decoding="async" />
         <figcaption><h3 class="hf-before-h">コピー済みのカード</h3><p>同じカードを2回入れると、いつコピーしたか、そのコピーがどう終わったかをHandoffが伝えます。</p></figcaption>
       </figure>
       <figure class="hf-before-item">
-        <img src="../../assets/img/products/handoff/before/proven.jpg?v=10" alt="カードA004をコピー中のHandoff。検証済み66パーセント。背景はカードのクリップの1枚。100クリップ中66クリップをARCHIVE 1とARCHIVE 2で検証済み。" width="2000" height="672" loading="lazy" decoding="async" />
+        <img src="../../assets/img/products/handoff/live/proven.jpg" alt="カードA004をコピー中のHandoff。検証済み66パーセント。背景はカードのクリップの1枚。100クリップ中66クリップをARCHIVE 1とARCHIVE 2で検証済み。" width="2000" height="672" loading="lazy" decoding="async" />
         <figcaption><h3 class="hf-before-h">証明できたものだけを数える数字</h3><p>大きな数字は、読み戻してカードと照合できたファイルだけを数えます。緑になるのは検証済みのコピーが2つそろったときだけです。</p></figcaption>
       </figure>
       <figure class="hf-before-item">
-        <img src="../../assets/img/products/handoff/before/ok-to-format.jpg?v=10" alt="Handoff のウィンドウ全体が緑：A004 IS SAFE。検証済み、必要なコピー 2/2。フォーマット可能、100 クリップ、800 MB、xxHash64 で検証済み。" width="2000" height="672" loading="lazy" decoding="async" />
+        <img data-hf-live="format" src="../../assets/img/products/handoff/live/ok-to-format.jpg" alt="Handoff のウィンドウ全体が緑：A004 IS SAFE。検証済み、必要なコピー 2/2。フォーマット可能、100 クリップ、800 MB、xxHash64 で検証済み。" width="2000" height="672" loading="lazy" decoding="async" />
         <figcaption><h3 class="hf-before-h">フォーマットしてOK</h3><p>緑は、すべてのクリップが2台のハードドライブで一致したという意味です。カードをフォーマットしていい合図です。</p></figcaption>
       </figure>
     </div>
@@ -263,26 +263,26 @@ var go=function(){if(window.__hfStarted||!vs.every(function(x){return x.readySta
       <div class="hf-stage" data-hf-stage>
         <!-- 01 CONNECT -->
         <div class="hf-pane is-on" id="hf-p0" role="tabpanel" aria-labelledby="hf-t0" data-hf-pane="0">
-          <div class="hf-media"><video muted loop playsinline preload="none" data-poster="../../assets/img/products/handoff/rec/hf-found-poster.jpg?v=10" width="1440" height="900" aria-label="カードA004を挿すと、Handoffが自動でそのカードを開きます。100クリップ、803 MB、読み取り専用、カード自身のクリップの画像付き。その下に自動で見つかった2台のハードディスク、ARCHIVE 1とARCHIVE 2、そして「検証付きコピーを開始」ボタン。"><source src="../../assets/img/products/handoff/rec/hf-found.mp4?v=10" type="video/mp4" /></video></div>
+          <div class="hf-media"><video data-hf-live="found" muted loop playsinline preload="none" data-poster="../../assets/img/products/handoff/live/hf-found-poster.jpg" width="1440" height="900" aria-label="カードA004を挿すと、Handoffが自動でそのカードを開きます。100クリップ、803 MB、読み取り専用、カード自身のクリップの画像付き。その下に自動で見つかった2台のハードディスク、ARCHIVE 1とARCHIVE 2、そして「検証付きコピーを開始」ボタン。"><source src="../../assets/img/products/handoff/rec/hf-found-v2.mp4" type="video/mp4" /></video></div>
           <div class="hf-say"><h3 class="hf-say-h">挿すだけ。Handoffが見つけます。</h3><p>カードを挿すとHandoffが自動で開きます。中身、コピー先のハードディスク、それがコピールールを満たすかどうか。カードとハードディスクは自動で見分けます。</p><p class="mono hf-src">Macアプリ &middot; 収録 &middot; サンプルカード</p></div>
         </div>
         <!-- 02 TRANSFER -->
         <div class="hf-pane" id="hf-p1" role="tabpanel" aria-labelledby="hf-t1" data-hf-pane="1" hidden>
-          <div class="hf-media"><picture><source media="(max-width: 699px)" srcset="../../assets/img/products/handoff/tour/mac-modes-phone.jpg?v=10" /><img src="../../assets/img/products/handoff/tour/mac-modes.jpg?v=10" alt="Handoffの変更画面。COPY A004 TO 2 HARD DRIVES。選べる作業は3つ。コピー：カードからハードディスクへ、検証付き。バックアップ：ハードディスクから別のドライブへ。転送：ハードディスクから編集やポスプロへ。ARCHIVE 1とARCHIVE 2にチェックが入り、どちらも容量に余裕あり。チェック項目：2コピールールを満たす、物理的に別のディスク、すべてのハードディスクに収まる、全クリップを読み戻して確認。" width="1440" height="900" loading="lazy" decoding="async" /></picture></div>
+          <div class="hf-media"><picture><source media="(max-width: 699px)" srcset="../../assets/img/products/handoff/live/mac-modes-phone.jpg" /><img data-hf-live="modes" src="../../assets/img/products/handoff/live/mac-modes.jpg" alt="Handoffの変更画面。COPY A004 TO 2 HARD DRIVES。選べる作業は3つ。コピー：カードからハードディスクへ、検証付き。バックアップ：ハードディスクから別のドライブへ。転送：ハードディスクから編集やポスプロへ。ARCHIVE 1とARCHIVE 2にチェックが入り、どちらも容量に余裕あり。チェック項目：2コピールールを満たす、物理的に別のディスク、すべてのハードディスクに収まる、全クリップを読み戻して確認。" width="1440" height="900" loading="lazy" decoding="async" /></picture></div>
           <div class="hf-say"><h3 class="hf-say-h">コピー、バックアップ、転送。</h3><p>カードをハードディスクにコピー、ハードディスクを別のドライブにバックアップ、または編集やポスプロに転送。ハードディスクにチェックを入れ、必要ならラベルを付けて開始するだけです。</p><p class="mono hf-src">Macアプリ &middot; スクリーンショット &middot; サンプルカード</p></div>
         </div>
         <!-- 03 VERIFY -->
         <div class="hf-pane" id="hf-p2" role="tabpanel" aria-labelledby="hf-t2" data-hf-pane="2" hidden>
-          <div class="hf-media"><img src="../../assets/img/products/handoff/rec/still-copying.jpg?v=10" alt="カードA004をコピー中のHandoff。カードのクリップの1枚の上に大きく66の数字。ARCHIVE 1は100中66を検証済み、ARCHIVE 2も100中66を検証済み。" width="1440" height="900" loading="lazy" decoding="async" /></div>
-          <div class="hf-say"><h3 class="hf-say-h">コピーだけでなく、検証まで。</h3><p>すべてのハードディスクから全ファイルを読み戻し、xxHash64でカードと照合します。大きな数字が数えるのは証明できた分だけ。書き込んだだけの分は数えません。</p><p class="mono hf-src">Macアプリ &middot; 収録 &middot; サンプルカード</p></div>
+          <div class="hf-media"><img data-hf-live="run" src="../../assets/img/products/handoff/live/still-copying.jpg" alt="カードA004をコピー中のHandoff。カードのクリップの1枚の上に大きく66の数字。ARCHIVE 1は100中66を検証済み、ARCHIVE 2も100中66を検証済み。" width="1440" height="900" loading="lazy" decoding="async" /></div>
+          <div class="hf-say"><h3 class="hf-say-h">コピーだけでなく、検証まで。</h3><p>すべてのハードディスクから全ファイルを読み戻し、xxHash64でカードと照合します。大きな数字が数えるのは証明できた分だけ。書き込んだだけの分は数えません。</p><p class="mono hf-src">Macアプリ &middot; アプリから描画 &middot; サンプルカード</p></div>
         </div>
         <!-- 04 CONFIRM: four results, one at a time -->
         <div class="hf-pane hf-pane-states" id="hf-p3" role="tabpanel" aria-labelledby="hf-t3" data-hf-pane="3" hidden>
           <div class="hf-media" data-hf-states>
-            <img data-hf-state-media="ok" class="is-on" src="../../assets/img/products/handoff/rec/still-green-night.jpg?v=10" alt="ウインドウ全体が緑に。A004 IS SAFE。検証済み、必要なコピー2つのうち2つ。ARCHIVE 1とARCHIVE 2がどちらも100中100一致。" width="1440" height="900" loading="lazy" decoding="async" />
-            <img data-hf-state-media="warn" src="../../assets/img/products/handoff/rec/hf-amber-poster.jpg?v=10" alt="ウインドウが黄色に。A005 IS NOT SAFE YET。必要なコピー2つのうち検証済みは1つだけ。ボタン：2つ目のコピーを追加。" width="1440" height="900" loading="lazy" decoding="async" />
-            <img data-hf-state-media="bad" src="../../assets/img/products/handoff/rec/hf-red-poster.jpg?v=10" alt="ウインドウが赤に。DO NOT FORMAT A006。ARCHIVE 2で15クリップが失敗、ドライブが取り外されました。ARCHIVE 1は全クリップ検証済み。ボタン：15クリップをARCHIVE 2に再コピー。" width="1440" height="900" loading="lazy" decoding="async" />
-            <img data-hf-state-media="off" src="../../assets/img/products/handoff/rec/still-grey-night.jpg?v=10" alt="ウインドウがグレーに。A007 WAS INTERRUPTED。全クリップの検証前に停止。ボタン：コピーを再開、最初からやり直す。" width="1440" height="900" loading="lazy" decoding="async" />
+            <img data-hf-live="green" data-hf-state-media="ok" class="is-on" src="../../assets/img/products/handoff/live/still-green-night.jpg" alt="ウインドウ全体が緑に。A004 IS SAFE。検証済み、必要なコピー2つのうち2つ。ARCHIVE 1とARCHIVE 2がどちらも100中100一致。" width="1440" height="900" loading="lazy" decoding="async" />
+            <img data-hf-live="amber" data-hf-state-media="warn" src="../../assets/img/products/handoff/live/hf-amber-poster.jpg" alt="ウインドウが黄色に。A005 IS NOT SAFE YET。必要なコピー2つのうち検証済みは1つだけ。ボタン：2つ目のコピーを追加。" width="1440" height="900" loading="lazy" decoding="async" />
+            <img data-hf-live="red" data-hf-state-media="bad" src="../../assets/img/products/handoff/live/hf-red-poster.jpg" alt="ウインドウが赤に。DO NOT FORMAT A006。ARCHIVE 2で15クリップが失敗、ドライブが取り外されました。ARCHIVE 1は全クリップ検証済み。ボタン：15クリップをARCHIVE 2に再コピー。" width="1440" height="900" loading="lazy" decoding="async" />
+            <img data-hf-live="grey" data-hf-state-media="off" src="../../assets/img/products/handoff/live/still-grey-night.jpg" alt="ウインドウがグレーに。A007 WAS INTERRUPTED。全クリップの検証前に停止。ボタン：コピーを再開、最初からやり直す。" width="1440" height="900" loading="lazy" decoding="async" />
           </div>
           <div class="hf-say">
             <div class="hf-chips" role="group" aria-label="結果を表示">
@@ -301,15 +301,15 @@ var go=function(){if(window.__hfStarted||!vs.every(function(x){return x.readySta
         <!-- 05 NOTIFY: the same card on the team's phones -->
         <div class="hf-pane" id="hf-p4" role="tabpanel" aria-labelledby="hf-t4" data-hf-pane="4" hidden>
           <div class="hf-media hf-media-phones has-watch">
-            <figure class="hf-ph"><img src="../../assets/img/products/handoff/tour/ph-live.jpg?v=10" alt="カードA004をコピー中のHandoff iPhoneアプリ。検証済み66、背景はカードのクリップの1枚。100クリップ中66、800 MB中528 MB。" width="600" height="1304" loading="lazy" decoding="async" /><figcaption class="mono">コピー中</figcaption></figure>
-            <figure class="hf-ph"><img src="../../assets/img/products/handoff/tour/ph-safe.jpg?v=10" alt="Handoff iPhoneアプリが緑に変わります。VERIFIED 2 OF 2 COPIES。A004 IS SAFE。100クリップすべてを2台のハードドライブ、ARCHIVE 1とARCHIVE 2で検証済み。" width="600" height="1304" loading="lazy" decoding="async" /><figcaption class="mono">結果</figcaption></figure>
+            <figure class="hf-ph"><img data-hf-live="ph-run" src="../../assets/img/products/handoff/live/ph-live.jpg" alt="カードA004をコピー中のHandoff iPhoneアプリ。検証済み66、背景はカードのクリップの1枚。100クリップ中66、800 MB中528 MB。" width="600" height="1304" loading="lazy" decoding="async" /><figcaption class="mono">コピー中</figcaption></figure>
+            <figure class="hf-ph"><img data-hf-live="ph-safe" src="../../assets/img/products/handoff/live/ph-safe.jpg" alt="Handoff iPhoneアプリが緑に変わります。VERIFIED 2 OF 2 COPIES。A004 IS SAFE。100クリップすべてを2台のハードドライブ、ARCHIVE 1とARCHIVE 2で検証済み。" width="600" height="1304" loading="lazy" decoding="async" /><figcaption class="mono">結果</figcaption></figure>
             <figure class="hf-wa"><img src="../../assets/img/products/handoff/crew/watch-safe.jpg?v=10" alt="Handoffを表示したApple Watch。画面は緑で、SAFE、カードA004、ハードドライブ2台と表示されています。" width="396" height="484" loading="lazy" decoding="async" /><figcaption class="mono">手首で</figcaption></figure>
           </div>
-          <div class="hf-say"><h3 class="hf-say-h">チームのスマホにも届く。</h3><p>無料のiPhoneアプリはすべてのカードをリアルタイムで追い、コピー中はロック画面にライブカードを表示し、緑か赤に変わったら各自に知らせます。Apple Watchも手首で振動します。スマホは見るだけ。誰もスマホからコピーを変更できません。</p><p class="mono hf-src">iPhoneアプリ &middot; シミュレーター &middot; デモデータ &middot; Watchの画面はWatchアプリから</p></div>
+          <div class="hf-say"><h3 class="hf-say-h">チームのスマホにも届く。</h3><p>無料のiPhoneアプリはすべてのカードをリアルタイムで追い、コピー中はロック画面にライブカードを表示し、緑か赤に変わったら各自に知らせます。Apple Watchも手首で振動します。スマホは見るだけ。誰もスマホからコピーを変更できません。</p><p class="mono hf-src">iPhoneアプリ &middot; アプリから描画 &middot; デモデータ &middot; Watchの画面はWatchアプリから</p></div>
         </div>
         <!-- 06 RECORD -->
         <div class="hf-pane" id="hf-p5" role="tabpanel" aria-labelledby="hf-t5" data-hf-pane="5" hidden>
-          <div class="hf-media"><picture><source media="(max-width: 699px)" srcset="../../assets/img/products/handoff/tour/mac-history-phone.jpg?v=10" /><img src="../../assets/img/products/handoff/tour/mac-history.jpg?v=10" alt="Handoffの履歴：今日、1日目、カード1枚、安全1、800 MB。カード、クリップ、ラベルで検索。すべての日、1日目、未完了で絞り込み。A004、100クリップ、2コピー中2、検証済み。詳細にはARCHIVE 1とARCHIVE 2がどちらもxxHash64で100中100一致、コピーの開始と終了の時刻、そして「レポートを見る」「PDFを書き出す」「チームと共有」「Finderで表示」ボタン。" width="1440" height="900" loading="lazy" decoding="async" /></picture></div>
+          <div class="hf-media"><picture><source media="(max-width: 699px)" srcset="../../assets/img/products/handoff/live/mac-history-phone.jpg" /><img data-hf-live="history" src="../../assets/img/products/handoff/live/mac-history.jpg" alt="Handoffの履歴：今日、1日目、カード1枚、安全1、800 MB。カード、クリップ、ラベルで検索。すべての日、1日目、未完了で絞り込み。A004、100クリップ、2コピー中2、検証済み。詳細にはARCHIVE 1とARCHIVE 2がどちらもxxHash64で100中100一致、コピーの開始と終了の時刻、そして「レポートを見る」「PDFを書き出す」「チームと共有」「Finderで表示」ボタン。" width="1440" height="900" loading="lazy" decoding="async" /></picture></div>
           <div class="hf-say"><h3 class="hf-say-h">ずっと残ります。</h3><p>すべてのカードが日付、ハードディスク、結果とともにHistoryに残ります。検索も、PDFやCSVのレポート書き出しも可能。その場にいなかった人には閲覧専用リンクを共有できます。</p><p class="mono hf-src">Macアプリ &middot; スクリーンショット &middot; サンプルカード</p></div>
         </div>
       </div>
@@ -370,7 +370,7 @@ var go=function(){if(window.__hfStarted||!vs.every(function(x){return x.readySta
     <h2 class="hf-statement hf-big" id="history-title">すべてのカードに履歴を。</h2>
     <p class="hf-sub">コピーで残るのはファイルの入ったフォルダだけ。Handoffが残すのは証明です。どのファイルが、どのハードディスクで、いつ一致したか。誰も覚えておく必要はなく、確認のために映像を開く必要もありません。</p>
     <figure class="hf-screen hf-record-shot">
-      <picture><source media="(max-width: 699px)" srcset="../../assets/img/products/handoff/tour/mac-history-phone.jpg?v=10" /><img src="../../assets/img/products/handoff/tour/mac-history.jpg?v=10" alt="カードA004を開いたHandoffの履歴：ARCHIVE 1とARCHIVE 2がどちらもxxHash64で100中100一致、コピーの開始と終了、レポート、PDF書き出し、共有のボタン。" width="1440" height="900" loading="lazy" decoding="async" /></picture>
+      <picture><source media="(max-width: 699px)" srcset="../../assets/img/products/handoff/live/mac-history-phone.jpg" /><img data-hf-live="history" src="../../assets/img/products/handoff/live/mac-history.jpg" alt="カードA004を開いたHandoffの履歴：ARCHIVE 1とARCHIVE 2がどちらもxxHash64で100中100一致、コピーの開始と終了、レポート、PDF書き出し、共有のボタン。" width="1440" height="900" loading="lazy" decoding="async" /></picture>
       <figcaption class="mono">Macアプリ &middot; スクリーンショット &middot; サンプルカード</figcaption>
     </figure>
     <div class="hf-cols3">
@@ -414,9 +414,9 @@ var go=function(){if(window.__hfStarted||!vs.every(function(x){return x.readySta
       <article class="hf-way">
         <p class="mono hf-way-k"><span class="hf-dot is-live" aria-hidden="true"></span>ライブ &middot; コピー中</p>
         <h3 class="hf-way-h">チームのスマホと腕時計で</h3>
-        <div class="hf-ways-media hf-media-phones has-watch" data-hf-atlas="../../assets/img/products/handoff/crew/team-atlas-2x.mp4?v=1">
-          <figure class="hf-ph"><video muted loop playsinline preload="none" data-poster="../../assets/img/products/handoff/crew/ph-lock-poster.jpg?v=10" data-poster-still="../../assets/img/products/handoff/crew/ph-lock-end.jpg?v=11" data-hf-tile="0,0,480,1044" width="600" height="1304" aria-label="カードA004のHandoffライブカードが表示されたiPhoneのロック画面。2台のハードディスクにコピー中。検証済みの数字が0から100まで1つずつ進み、クリップは200中0から200中200へ。そしてカードが緑に変わります。A004は安全。200クリップを2台のハードディスクでコピーし、確認済み。"></video></figure>
-          <figure class="hf-ph"><video muted playsinline preload="none" data-poster="../../assets/img/products/handoff/hero/phone-poster.jpg?v=10" data-poster-still="../../assets/img/products/handoff/hero/phone-safe.jpg?v=10" data-hf-tile="480,0,480,1044" width="900" height="1956" aria-label="無料のHandoff iPhoneアプリが同じコピーを追っている様子。同じ数字と、その後ろに同じクリップが0から100まで表示され、画面が緑に変わります。A004 IS SAFE、2コピー中2コピーを検証済み。"></video></figure>
+        <div class="hf-ways-media hf-media-phones has-watch" data-hf-atlas="../../assets/img/products/handoff/crew/team-atlas-v3.mp4">
+          <figure class="hf-ph"><video data-hf-live="lock" muted loop playsinline preload="none" data-poster="../../assets/img/products/handoff/live/ph-lock-poster.jpg" data-poster-still="../../assets/img/products/handoff/live/ph-lock-end.jpg" data-hf-tile="0,0,480,1044" width="600" height="1304" aria-label="カードA004のHandoffライブカードが表示されたiPhoneのロック画面。2台のハードディスクにコピー中。検証済みの数字が0から100まで1つずつ進み、クリップは200中0から200中200へ。そしてカードが緑に変わります。A004は安全。200クリップを2台のハードディスクでコピーし、確認済み。"></video></figure>
+          <figure class="hf-ph"><video data-hf-live="ph-run|ph-safe" muted playsinline preload="none" data-poster="../../assets/img/products/handoff/live/phone-poster.jpg" data-poster-still="../../assets/img/products/handoff/live/phone-safe.jpg" data-hf-tile="480,0,480,1044" width="900" height="1956" aria-label="無料のHandoff iPhoneアプリが同じコピーを追っている様子。同じ数字と、その後ろに同じクリップが0から100まで表示され、画面が緑に変わります。A004 IS SAFE、2コピー中2コピーを検証済み。"></video></figure>
           <figure class="hf-wa"><video muted playsinline preload="none" data-poster="../../assets/img/products/handoff/hero/watch-poster.jpg?v=10" data-poster-still="../../assets/img/products/handoff/crew/watch-safe.jpg?v=10" data-hf-tile="960,0,396,484" width="396" height="484" aria-label="同じコピーを表示しているHandoffのApple Watchアプリ。検証済みの数字が0から100まで進み、画面が緑に変わります。SAFE、A004、ハードドライブ2台。"></video></figure>
         </div>
         <ul class="hf-list">
@@ -427,14 +427,14 @@ var go=function(){if(window.__hfStarted||!vs.every(function(x){return x.readySta
           <li><b>スマホは何台でも。</b>MacのQRコードでペアリングします。</li>
           <li><b>同じWi-Fiでネットなし？</b>アプリを開いていれば、Macからの進行状況はそのまま表示されます。ロック画面の通知にはインターネットが必要です。</li>
         </ul>
-        <p class="mono hf-src">iPhoneアプリ &middot; シミュレーター &middot; デモデータ &middot; Watchの画面はWatchアプリから &middot; Appleの審査待ち <span class="hf-soon">Android版も準備中</span></p>
+        <p class="mono hf-src">iPhoneアプリ &middot; アプリから描画 &middot; デモデータ &middot; Watchの画面はWatchアプリから &middot; Appleの審査待ち <span class="hf-soon">Android版も準備中</span></p>
       </article>
       <article class="hf-way">
         <p class="mono hf-way-k"><span class="hf-dot" aria-hidden="true"></span>記録 &middot; 結果が出たら</p>
         <h3 class="hf-way-h">プロデューサー、クライアント、保険会社向けのリンク</h3>
         <div class="hf-ways-media hf-share-media">
-          <figure class="hf-share-mac"><img src="../../assets/img/products/handoff/tour/mac-share-dialog.jpg?v=11" alt="A004のHandoff共有ダイアログ。サインイン不要で誰でも開け、結果だけを表示するリンクを作成。リンクの有効期間は1日、7日、30日。リンク作成済み、コピーと開くのボタン。このカードのリンク：Fear Before、Day 1、コピーと取り消しのボタン。" width="720" height="1015" loading="lazy" decoding="async" /></figure>
-          <figure class="hf-ph"><img src="../../assets/img/products/handoff/tour/share-page.jpg?v=10" alt="スマホで見た共有ページ。FEAR BEFORE, DAY 1。A004 IS SAFE。検証済み。一致したクリップ9中9、サイズ132 MB、検証済みコピー2つ、検証時刻 6:34 PM。ドライブごと：ARCHIVE 1とARCHIVE 2がどちらも9中9。注記：これは記録でありリアルタイムではありません。映像は含まれません。" width="780" height="1624" loading="lazy" decoding="async" /></figure>
+          <figure class="hf-share-mac"><img data-hf-live="share" src="../../assets/img/products/handoff/live/mac-share-dialog.jpg" alt="A004のHandoff共有ダイアログ。サインイン不要で誰でも開け、結果だけを表示するリンクを作成。リンクの有効期間は1日、7日、30日。リンク作成済み、コピーと開くのボタン。このカードのリンク：Fear Before、Day 1、コピーと取り消しのボタン。" width="720" height="1015" loading="lazy" decoding="async" /></figure>
+          <figure class="hf-ph"><img data-hf-live="page" src="../../assets/img/products/handoff/live/share-page.jpg" alt="スマホで見た共有ページ。FEAR BEFORE, DAY 1。A004 IS SAFE。検証済み。一致したクリップ9中9、サイズ132 MB、検証済みコピー2つ、検証時刻 6:34 PM。ドライブごと：ARCHIVE 1とARCHIVE 2がどちらも9中9。注記：これは記録でありリアルタイムではありません。映像は含まれません。" width="780" height="1624" loading="lazy" decoding="async" /></figure>
         </div>
         <ul class="hf-list">
           <li><b>カードごとに閲覧専用ページを1つ。</b>サインインもアプリも不要。</li>
@@ -648,7 +648,8 @@ var go=function(){if(window.__hfStarted||!vs.every(function(x){return x.readySta
 <script src="../../assets/js/nav-dropdown.js?v=20261025b"></script>
 <script src="../../assets/js/ss-page.js?v=20261126sh"></script>
 <script src="../../assets/js/notify.js?v=20261115a" defer></script>
-<script src="../../assets/js/hf-page.js?v=20261129a" defer></script>
+<script src="../../assets/js/hf-page.js?v=20261129b" defer></script>
+<script src="../../assets/js/hf-clock.js?v=20261129b" defer></script>
 <script src="../../assets/js/hf-analytics.js?v=20261115a" defer></script>
 <script src="/assets/js/ss-funnel.js?v=20261119a" defer></script>
 <script src="/assets/js/meta-pixel.js?v=20261122a" defer></script>
