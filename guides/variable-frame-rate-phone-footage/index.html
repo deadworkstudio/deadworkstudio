@@ -1,0 +1,250 @@
+<!doctype html>
+<html lang="en" data-product="stock-shredder">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<meta name="theme-color" content="#F4F1EA" />
+<meta name="robots" content="noindex" />
+<title>Phone Footage Out of Sync in Premiere? How to Fix Variable Frame Rate (VFR) | DEADWORK</title>
+<meta name="description" content="Why iPhone and Android video drifts out of sync or stutters in your editor, how to check if a clip is variable frame rate, and how to fix it in Premiere Pro or by converting to a constant frame rate." />
+<link rel="canonical" href="https://deadworkstudio.com/guides/variable-frame-rate-phone-footage/" />
+<meta property="og:type" content="article" />
+<meta property="og:url" content="https://deadworkstudio.com/guides/variable-frame-rate-phone-footage/" />
+<meta property="og:title" content="Phone Footage Out of Sync in Premiere? How to Fix Variable Frame Rate (VFR)" />
+<meta property="og:description" content="Why iPhone and Android video drifts out of sync or stutters in your editor, how to check if a clip is variable frame rate, and how to fix it in Premiere Pro or by converting to a constant frame rate." />
+<meta property="og:image" content="https://deadworkstudio.com/assets/img/brand/share-stock-shredder.jpg" />
+<meta property="og:image:width" content="1200" />
+<meta property="og:image:height" content="630" />
+<meta property="og:site_name" content="DEADWORK" />
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:title" content="Phone Footage Out of Sync in Premiere? How to Fix Variable Frame Rate (VFR)" />
+<meta name="twitter:description" content="Why iPhone and Android video drifts out of sync or stutters in your editor, how to check if a clip is variable frame rate, and how to fix it in Premiere Pro or by converting to a constant frame rate." />
+<meta name="twitter:image" content="https://deadworkstudio.com/assets/img/brand/share-stock-shredder.jpg" />
+<link rel="icon" href="../../assets/img/brand/favicon.png" type="image/png" />
+<link rel="apple-touch-icon" href="../../assets/img/brand/apple-touch-icon.png" />
+<link rel="preload" href="../../assets/fonts/archivo-variable.woff2" as="font" type="font/woff2" crossorigin />
+<link rel="stylesheet" href="../../assets/css/buttons.css?v=20261027a" />
+<link rel="stylesheet" href="../../assets/css/ss-page.css?v=20261126pb" />
+<link rel="stylesheet" href="../../assets/css/nav-v2.css?v=20261126a" />
+<link rel="stylesheet" href="../../assets/css/guide.css?v=20261129a" />
+<!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "d02ee5ff4dd84531b48aa1da2c7b63a9"}'></script><!-- End Cloudflare Web Analytics -->
+<script type="application/ld+json">[{"@context": "https://schema.org", "@type": "Article", "headline": "Phone Footage Out of Sync? Fix Variable Frame Rate", "description": "Why iPhone and Android video drifts out of sync or stutters in your editor, how to check if a clip is variable frame rate, and how to fix it in Premiere Pro or by converting to a constant frame rate.", "datePublished": "2026-11-30", "dateModified": "2026-11-30", "author": {"@type": "Organization", "name": "DEADWORK STUDIO", "url": "https://deadworkstudio.com"}, "publisher": {"@type": "Organization", "name": "DEADWORK STUDIO", "url": "https://deadworkstudio.com"}, "mainEntityOfPage": "https://deadworkstudio.com/guides/variable-frame-rate-phone-footage/", "image": "https://deadworkstudio.com/assets/img/brand/share-stock-shredder.jpg"}, {"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "What is variable frame rate?", "acceptedAnswer": {"@type": "Answer", "text": "A video whose frame rate changes over time. Each frame can last a slightly different length. Phones, webcams and screen recorders do it to save space or keep up in low light."}}, {"@type": "Question", "name": "How do I know if my clip is variable frame rate?", "acceptedAnswer": {"@type": "Answer", "text": "In Premiere Pro, right-click the clip in the Project panel and choose Properties. It says Variable Frame Rate Detected if it is. MediaInfo shows Frame rate mode: Variable."}}, {"@type": "Question", "name": "Why does my iPhone footage go out of sync in Premiere?", "acceptedAnswer": {"@type": "Answer", "text": "Premiere can drift when it plays variable frame rate video. Adobe added Preserve Audio Sync for this. If that doesn't hold, convert the clip to a constant frame rate before editing."}}, {"@type": "Question", "name": "Can I stop my iPhone recording variable frame rate?", "acceptedAnswer": {"@type": "Answer", "text": "You can turn off Auto FPS (or Auto Low Light FPS) in Settings, Camera, Record Video. That stops the phone dropping to 24 fps in low light. Phone video can still vary a little, so check clips before a big edit."}}, {"@type": "Question", "name": "Do stock sites accept variable frame rate clips?", "acceptedAnswer": {"@type": "Answer", "text": "The sites list fixed frame rates like 23.98, 24, 25, 29.97 and 30. Export phone clips at one of those, at a constant rate, before you upload."}}]}]</script>
+</head>
+<body class="ss guide">
+<div class="g-progress" aria-hidden="true"><span></span></div>
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="poster-head" data-sh>
+    <span class="poster-meta-left">06 Tools</span>
+    <nav class="nav-tabs nav-tabs--pre" aria-label="Pre-production and production tools">
+      <div class="nav-tab" data-nav-tab>
+        <button class="nav-tab-trigger" type="button" aria-expanded="false" aria-controls="mega-menu" data-nav-trigger data-mega-group="pre">Pre-Production</button>
+      </div>
+      <div class="nav-tab" data-nav-tab>
+        <button class="nav-tab-trigger" type="button" aria-expanded="false" aria-controls="mega-menu" data-nav-trigger data-mega-group="production">Production</button>
+      </div>
+    </nav>
+
+    <p class="poster-brand"><a href="../../home/"><img src="../../assets/img/brand/deadwork-wordmark-black-nr.webp" alt="DEADWORK" width="1854" height="394"></a></p>
+
+    <nav class="nav-tabs nav-tabs--post" aria-label="Post-production and studio">
+      <div class="nav-tab" data-nav-tab>
+        <button class="nav-tab-trigger" type="button" aria-expanded="false" aria-controls="mega-menu" data-nav-trigger data-mega-group="post">Post-Production</button>
+      </div>
+      <div class="nav-tab" data-nav-tab>
+        <a class="nav-tab-trigger" href="../../studio/">Studio</a>
+      </div>
+    </nav>
+    <span class="poster-meta-right">Est. Los Angeles</span>
+
+    <div class="mega-menu" id="mega-menu" data-mega-menu>
+        <div class="mega-menu-group" data-mega-group="pre">
+          <p class="mega-menu-eyebrow">I · Pre-Production</p>
+          <div class="mega-menu-cards">
+            <a class="mega-menu-card mm-plate" href="../../products/scene-lock/"><span class="mega-menu-card-img mm-plate-box mm-split"><span class="mms-img" aria-hidden="true"><img src="../../assets/img/nav/split-scene-lock.webp" alt="" decoding="async" fetchpriority="low" loading="lazy" /></span><span class="mms-tag" aria-hidden="true">Scene Lock</span><span class="mms-txt" aria-hidden="true"><span class="mms-sm">Plan. Shoot.</span><span class="mms-big" style="--w:2.872">Locked.</span></span></span><span class="mega-menu-card-caption"><span class="mega-menu-card-name">Scene Lock</span><span class="mega-menu-card-desc">Plan smarter. Execute better.</span><span class="mega-menu-card-about">Storyboards, shot lists and the schedule in one place.</span><span class="mm-meta"><span class="badge badge-dev"><span class="badge-icon"></span>IN DEVELOPMENT</span><span class="mm-dot">·</span><span class="mm-platform">Mac, iPhone &amp; Android</span></span></span></a>
+            <a class="mega-menu-card mm-plate" href="../../products/set-control/"><span class="mega-menu-card-img mm-plate-box mm-split"><span class="mms-img" aria-hidden="true"><img src="../../assets/img/nav/split-set-control.webp" alt="" decoding="async" fetchpriority="low" loading="lazy" /></span><span class="mms-tag" aria-hidden="true">Set Control</span><span class="mms-txt" aria-hidden="true"><span class="mms-sm">Sent. Seen.</span><span class="mms-big" style="--w:4.237">Confirmed.</span></span></span><span class="mega-menu-card-caption"><span class="mega-menu-card-name">Set Control</span><span class="mega-menu-card-desc">Every team member. Every detail. In sync.</span><span class="mega-menu-card-about">Call sheets and every change, sent to the whole team.</span><span class="mm-meta"><span class="badge badge-dev"><span class="badge-icon"></span>IN DEVELOPMENT</span><span class="mm-dot">·</span><span class="mm-platform">Mac, iPhone &amp; Android</span></span></span></a>
+          </div>
+        </div>
+        <div class="mega-menu-group" data-mega-group="production">
+          <p class="mega-menu-eyebrow">II · Production</p>
+          <div class="mega-menu-cards">
+            <a class="mega-menu-card mm-plate" href="../../products/loadout/"><span class="mega-menu-card-img mm-plate-box mm-split"><span class="mms-img" aria-hidden="true"><img src="../../assets/img/nav/split-loadout.webp" alt="" decoding="async" fetchpriority="low" loading="lazy" /></span><span class="mms-tag" aria-hidden="true">Loadout</span><span class="mms-txt" aria-hidden="true"><span class="mms-sm">Pack. Scan.</span><span class="mms-big" style="--w:4.374">Accounted.</span></span></span><span class="mega-menu-card-caption"><span class="mega-menu-card-name">Loadout</span><span class="mega-menu-card-desc">Never leave gear behind.</span><span class="mega-menu-card-about">Pan your phone across a packed case and see what's missing.</span><span class="mm-meta"><span class="badge badge-live"><span class="badge-icon badge-icon--filled"></span>LIVE</span><span class="mm-dot">·</span><span class="mm-platform">iPhone &middot; Android coming soon</span></span></span></a>
+            <a class="mega-menu-card mm-plate" href="../../products/handoff/"><span class="mega-menu-card-img mm-plate-box mm-split"><span class="mms-img" aria-hidden="true"><img src="../../assets/img/nav/split-handoff.webp" alt="" decoding="async" fetchpriority="low" loading="lazy" /></span><span class="mms-tag" aria-hidden="true">Handoff</span><span class="mms-txt" aria-hidden="true"><span class="mms-sm">Copy. Check.</span><span class="mms-big" style="--w:1.885">Safe.</span></span></span><span class="mega-menu-card-caption"><span class="mega-menu-card-name">Handoff</span><span class="mega-menu-card-desc">Every file. Verified.</span><span class="mega-menu-card-about">Copies your cards and turns green when they're safe to format.</span><span class="mm-meta"><span class="badge badge-dev"><span class="badge-icon"></span>PROCESSING</span><span class="mm-dot">·</span><span class="mm-platform">Mac, iPhone &amp; Android</span></span></span></a>
+          </div>
+        </div>
+        <div class="mega-menu-group" data-mega-group="post">
+          <p class="mega-menu-eyebrow">III · Post</p>
+          <div class="mega-menu-cards">
+            <a class="mega-menu-card mm-plate" href="../../products/sound-driver/"><span class="mega-menu-card-img mm-plate-box mm-split"><span class="mms-img" aria-hidden="true"><img src="../../assets/img/nav/split-sound-driver.webp" alt="" decoding="async" fetchpriority="low" loading="lazy" /></span><span class="mms-tag" aria-hidden="true">Sound Driver</span><span class="mms-txt" aria-hidden="true"><span class="mms-sm">Drop. Place.</span><span class="mms-big" style="--w:1.8">Play.</span></span></span><span class="mega-menu-card-caption"><span class="mega-menu-card-name">Sound Driver</span><span class="mega-menu-card-desc">Real artists. Real sounds.</span><span class="mega-menu-card-about">Places sound on your edit from our own recorded library.</span><span class="mm-meta"><span class="badge badge-dev"><span class="badge-icon"></span>IN DEVELOPMENT</span><span class="mm-dot">·</span><span class="mm-platform">Mac &amp; Windows</span></span></span></a>
+            <a class="mega-menu-card mm-plate" href="../../products/stock-shredder/" aria-current="true"><span class="mega-menu-card-img mm-plate-box mm-split"><span class="mms-img" aria-hidden="true"><img src="../../assets/img/nav/split-stock-shredder.webp" alt="" decoding="async" fetchpriority="low" loading="lazy" /></span><span class="mms-tag" aria-hidden="true">Stock Shredder</span><span class="mms-txt" aria-hidden="true"><span class="mms-sm">Import. Find.</span><span class="mms-big" style="--w:2.872">Export.</span></span></span><span class="mega-menu-card-caption"><span class="mega-menu-card-name">Stock Shredder</span><span class="mega-menu-card-desc">Raw footage into stock-ready clips.</span><span class="mega-menu-card-about">Finds the usable shots in footage and exports stock-ready clips.</span><span class="mm-meta"><span class="badge badge-live"><span class="badge-icon badge-icon--filled"></span>LIVE</span><span class="mm-dot">·</span><span class="mm-platform">Mac &amp; Windows</span></span></span></a>
+          </div>
+        </div>
+    </div>
+</header>
+
+<main id="main" class="g-main">
+  <article class="g-article">
+    <header class="g-head">
+      <p class="mono g-eyebrow">Stock Shredder · Editor fixes</p>
+      <h1 class="g-title">Phone Footage Out of Sync? Fix Variable Frame Rate</h1>
+      <p class="g-dek">The audio starts fine and slides out of sync a minute in. The frame rate reads 29.88. That&#x27;s variable frame rate, and phones record it all the time.</p>
+      <p class="mono g-byline">BY THE DEADWORK TEAM <span aria-hidden="true">&middot;</span> UPDATED NOV 30, 2026 <span aria-hidden="true">&middot;</span> 4 MIN READ</p>
+      <p class="g-head-cta"><a class="pill pill-solid" href="../../products/stock-shredder/?code=SHRED&amp;ref=guide&amp;utm_campaign=variable-frame-rate-phone-footage#trial" data-cta="top">Start with 100 free clips</a></p>
+    </header>
+
+    <figure class="g-cover">
+      <img src="../../assets/img/guides/ss-review-forest.webp" alt="Stock Shredder reviewing a forest clip, with grade and export settings" width="1440" height="720" fetchpriority="high" decoding="async" />
+    </figure>
+    <nav class="g-toc" aria-labelledby="toc">
+      <p class="mono" id="toc">In this guide</p>
+      <ol>
+        <li><a href="#what">What variable frame rate is</a></li>
+        <li><a href="#signs">The signs</a></li>
+        <li><a href="#check">How to check a clip</a></li>
+        <li><a href="#premiere">The quick fix in Premiere Pro</a></li>
+        <li><a href="#convert">The proper fix: convert to a constant frame rate</a></li>
+        <li><a href="#phone">Stop it on the next shoot</a></li>
+        <li><a href="#stock">Phone footage for stock</a></li>
+      </ol>
+    </nav>
+
+    <div class="g-body">
+<div class="g-answer">
+  <p class="mono">The short version</p>
+  <ol>
+    <li>Phones often record variable frame rate (VFR) video.</li>
+    <li>Editors can drift the audio or stutter the picture on it.</li>
+    <li>Check: Premiere's Properties says Variable Frame Rate Detected.</li>
+    <li>Quick fix in Premiere: keep Preserve Audio Sync on.</li>
+    <li>Proper fix: convert to a constant frame rate before you edit.</li>
+  </ol>
+  <p>Exporting for stock? Every site wants a steady, standard frame rate like 24, 25 or 29.97.</p>
+</div>
+
+<h2 id="what">What variable frame rate is.</h2>
+<p>A normal camera records a fixed number of frames every second. A variable frame rate file doesn't. Each frame can last a slightly different length, so the rate drifts up and down through the clip.</p>
+<p>Adobe's own FAQ names the usual sources: smartphones, webcams and screen recorders like OBS. Phones do it to save space and to keep up when the light drops. Apple's iPhone guide says the camera can lower the frame rate to 24 fps in low light with Auto FPS on.</p>
+
+<h2 id="signs">The signs.</h2>
+<ul class="g-list">
+  <li><strong>Audio drifts.</strong> It starts in sync and slides further out the longer the clip runs.</li>
+  <li><strong>Odd frame rate.</strong> The clip reads 29.88 or 59.6 instead of 29.97 or 59.94.</li>
+  <li><strong>Stutter.</strong> Playback or the export skips or repeats frames.</li>
+  <li><strong>Wrong length.</strong> The duration in your editor doesn't match the phone.</li>
+  <li><strong>Proxies don't line up.</strong> Proxies, consolidate and transcode jobs come out of sync.</li>
+</ul>
+
+<h2 id="check">How to check a clip.</h2>
+<ol class="g-steps">
+  <li><strong>Premiere Pro:</strong> right-click the clip in the Project panel and choose Properties. It shows Variable Frame Rate Detected when it is.</li>
+  <li><strong>MediaInfo</strong> (free): open the file, choose View, then Tree. Frame rate mode reads Variable, with the lowest and highest rate.</li>
+  <li><strong>For stock:</strong> drop the clip into the free <a href="../stock-clip-spec-checker/">clip spec checker</a>. It flags a frame rate that changes inside the file, right in your browser.</li>
+</ol>
+
+<h2 id="premiere">The quick fix in Premiere Pro.</h2>
+<p>Adobe added a setting for this. Open the clip in the Source Monitor, then go to the Effect Controls panel. Under MPEG Source settings there are two choices:</p>
+<ul class="g-list">
+  <li><strong>Preserve Audio Sync.</strong> Premiere adds or drops frames to keep the sound in line. It's the default for VFR clips with audio. Motion can look a little less smooth.</li>
+  <li><strong>Smooth Video Motion.</strong> Every frame plays, but nothing holds the sync. Fine for clips with no sound.</li>
+</ul>
+<p>Adobe's FAQ says this doesn't always hold when the rate swings a lot. Then, and before any proxy or transcode work, convert the clip first.</p>
+<p>Adobe is also testing new VFR handling for MP4 and MOV in the Premiere beta, aimed at phone and screen recordings. Until it ships, converting is the safe route.</p>
+
+<h2 id="convert">The proper fix: convert to a constant frame rate.</h2>
+<ol class="g-steps">
+  <li><strong>Pick the rate.</strong> Use the standard rate nearest what the phone shot: 29.97 for most phone video, 24 or 25 if you set it, 59.94 for 60.</li>
+  <li><strong>Convert.</strong> Adobe Media Encoder can do some files. Adobe's FAQ points to Shutter Encoder or HandBrake for the ones it can't import.</li>
+  <li><strong>Set it to constant.</strong> Choose the constant frame rate option and the rate from step 1. Use ProRes or a high bitrate if you'll grade.</li>
+  <li><strong>Edit the new files.</strong> Relink to the converted clips and keep the originals.</li>
+</ol>
+
+<h2 id="phone">Stop it on the next shoot.</h2>
+<ul class="g-list">
+  <li><strong>iPhone:</strong> Settings, Camera, Record Video. Turn off Auto FPS, or Auto Low Light FPS on some models, so the phone doesn't drop to 24 fps in low light.</li>
+  <li><strong>Pick one rate</strong> and stick to it for the whole shoot.</li>
+  <li><strong>Check one clip</strong> before a big edit, using Properties or MediaInfo.</li>
+</ul>
+<p class="g-source">Sources: <a href="https://community.adobe.com/t5/premiere-pro-discussions/faq-how-to-work-with-variable-frame-rate-vfr-media-in-premiere-pro/td-p/10348229" rel="noopener">Adobe FAQ on variable frame rate in Premiere Pro</a>, <a href="https://community.adobe.com/announcements-732/now-in-beta-improved-variable-frame-rate-vfr-handling-for-mp4-mpeg-quicktime-1643696" rel="noopener">Adobe on improved VFR handling (beta)</a>, <a href="https://support.apple.com/guide/iphone/change-video-recording-settings-iphc1827d32f/ios" rel="noopener">Apple iPhone video recording settings</a>. Checked November 2026.</p>
+
+<h2 id="stock">Phone footage for stock.</h2>
+<p>Phone clips sell, but the stock sites list fixed rates: 23.98, 24, 25, 29.97, 30, 50, 59.94 and 60 on all of them. A clip that changes rate inside the file is the kind that gets sent back. Full lists are in <a href="../stock-footage-requirements-adobe-pond5-shutterstock/">the requirements for Adobe Stock, Pond5 and Shutterstock</a>, and the other common reasons are in <a href="../stock-footage-rejection-reasons/">why stock footage gets rejected</a>.</p>
+<p>Point <a href="../../products/stock-shredder/?ref=guide&amp;utm_campaign=variable-frame-rate-phone-footage" data-cta="body">Stock Shredder</a> at a folder of phone footage on your Mac or Windows computer. It finds the usable shots, trims them, grades them, and writes every clip it exports at a constant frame rate, with a name and keywords ready. Wrong frame rates are flagged before you upload.</p>
+<figure class="g-figure">
+  <img src="../../assets/img/products/stock-shredder/review-light.jpg" alt="Stock Shredder review screen with trimmed clips ready to approve" width="2000" height="1278" loading="lazy" decoding="async" />
+  <figcaption>Review screen. Approve, deny and trim from the keyboard.</figcaption>
+</figure>
+<p>Shooting on a real camera too? See the notes for <a href="../sony-slog3-stock-footage/">Sony FX3 and FX6</a>. If an export looks washed out in QuickTime, the <a href="../video-gamma-shift-checker/">gamma shift checker</a> shows why.</p>
+    </div>
+
+    <aside class="g-tools" aria-labelledby="free-tools">
+      <p class="mono" id="free-tools">Free tools</p>
+      <ul>
+        <li><a href="../stock-clip-spec-checker/" data-tool="stock-clip-spec-checker"><strong>Stock Clip Spec Checker</strong><span>Drop in a clip. See its length, size, frame rate and codec, and whether Adobe Stock, Pond5, Shutterstock and Storyblocks would take it.</span><em class="mono">Open <i aria-hidden="true">&rarr;</i></em></a></li>
+        <li><a href="../stock-upload-sheet-converter/" data-tool="stock-upload-sheet-converter"><strong>Stock Upload Sheet Converter</strong><span>Paste one metadata sheet. Save it in the exact CSV layout Adobe Stock, Shutterstock and Pond5 each ask for.</span><em class="mono">Open <i aria-hidden="true">&rarr;</i></em></a></li>
+      </ul>
+    </aside>
+    <aside class="g-note">
+      <p class="mono">From the team</p>
+      <p>We're DEADWORK STUDIO, the team behind Stock Shredder. Our timings come from our own tests on real footage, and site rules come from each site's own pages. See something out of date? Email <a href="mailto:deadworkstudio@gmail.com">deadworkstudio@gmail.com</a> and we'll fix it.</p>
+    </aside>
+
+    <aside class="g-cta" aria-label="Start with 100 free clips">
+      <p class="mono">Launch offer · Code SHRED</p>
+      <h2>Try it on your own archive.</h2>
+      <p>100 free clips. 7 days to use them. Keywords included. Mac and Windows.</p>
+      <p><a class="pill pill-solid" href="../../products/stock-shredder/?code=SHRED&amp;ref=guide&amp;utm_campaign=variable-frame-rate-phone-footage#trial" data-cta="end">Start with 100 free clips</a></p>
+      <p class="g-cta-note">No card needed, just your name and email. Start any time before December 31, 2026.</p>
+    </aside>
+
+    <nav class="g-more" aria-labelledby="keep-reading">
+      <h2 id="keep-reading">Keep reading</h2>
+      <ul>
+        <li><a href="../best-sites-to-sell-stock-footage/" data-related="best-sites-to-sell-stock-footage"><img src="../../assets/img/guides/ss-share-card.webp" alt="" width="640" height="401" loading="lazy" decoding="async" /><span class="mono">Where to sell <i aria-hidden="true">&middot;</i> <em>7 min</em></span><strong>Best Websites to Sell Stock Footage</strong><span class="g-more-dek">Every site pays differently for video. Here&#x27;s what each one pays, what it asks of you, and how to sell on several at once.</span><span class="g-more-go mono">Read <i aria-hidden="true">&rarr;</i></span></a></li>
+        <li><a href="../premiere-pro-batch-export-stock/" data-related="premiere-pro-batch-export-stock"><img src="../../assets/img/guides/ss-review-mac-card.webp" alt="" width="640" height="401" loading="lazy" decoding="async" /><span class="mono">For Premiere Pro users <i aria-hidden="true">&middot;</i> <em>6 min</em></span><strong>Stock Shredder vs Manual Editing in Premiere Pro</strong><span class="g-more-dek">Premiere is a great editor. Exporting 300 selects as 300 separate graded files is not what it was built for. Here&#x27;s how to do it, and the faster way.</span><span class="g-more-go mono">Read <i aria-hidden="true">&rarr;</i></span></a></li>
+        <li><a href="../stock-footage-rejection-reasons/" data-related="stock-footage-rejection-reasons"><img src="../../assets/img/guides/ss-review-forest-card.webp" alt="" width="640" height="401" loading="lazy" decoding="async" /><span class="mono">Rejections <i aria-hidden="true">&middot;</i> <em>7 min</em></span><strong>Why Stock Footage Gets Rejected, and How to Fix It</strong><span class="g-more-dek">Most video rejections come from a short list: shake, log footage, edits, audio, bars, logos and releases. Here&#x27;s each one, from the sites&#x27; own pages, and how to catch it first.</span><span class="g-more-go mono">Read <i aria-hidden="true">&rarr;</i></span></a></li>
+      </ul>
+    </nav>
+
+    <section class="g-faq" aria-labelledby="faq">
+      <h2 id="faq">FAQ</h2>
+      <details class="g-faq-item"><summary>What is variable frame rate?</summary><p>A video whose frame rate changes over time. Each frame can last a slightly different length. Phones, webcams and screen recorders do it to save space or keep up in low light.</p></details>
+      <details class="g-faq-item"><summary>How do I know if my clip is variable frame rate?</summary><p>In Premiere Pro, right-click the clip in the Project panel and choose Properties. It says Variable Frame Rate Detected if it is. MediaInfo shows Frame rate mode: Variable.</p></details>
+      <details class="g-faq-item"><summary>Why does my iPhone footage go out of sync in Premiere?</summary><p>Premiere can drift when it plays variable frame rate video. Adobe added Preserve Audio Sync for this. If that doesn&#x27;t hold, convert the clip to a constant frame rate before editing.</p></details>
+      <details class="g-faq-item"><summary>Can I stop my iPhone recording variable frame rate?</summary><p>You can turn off Auto FPS (or Auto Low Light FPS) in Settings, Camera, Record Video. That stops the phone dropping to 24 fps in low light. Phone video can still vary a little, so check clips before a big edit.</p></details>
+      <details class="g-faq-item"><summary>Do stock sites accept variable frame rate clips?</summary><p>The sites list fixed frame rates like 23.98, 24, 25, 29.97 and 30. Export phone clips at one of those, at a constant rate, before you upload.</p></details>
+    </section>
+  </article>
+</main>
+
+<footer class="poster-foot">
+    <p class="foot-email" data-live-clock></p>
+    <div class="foot-social">
+      <a href="https://www.instagram.com/deadworkstudio/" target="_blank" rel="noopener" aria-label="Instagram (opens in a new tab)">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r=".75" fill="currentColor" stroke="none"/></svg>
+      </a>
+      <a href="https://www.tiktok.com/@deadworkstudio" target="_blank" rel="noopener" aria-label="TikTok (opens in a new tab)">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M16.5 2h-3v13.5a3 3 0 1 1-3-3c.2 0 .4 0 .6.05v-3.1a6 6 0 1 0 5.4 6V9.3a7.9 7.9 0 0 0 4.5 1.4V7.6a4.8 4.8 0 0 1-4.5-4.7V2z"/></svg>
+      </a>
+      <a href="https://www.youtube.com/@deadworkstudio" target="_blank" rel="noopener" aria-label="YouTube (opens in a new tab)">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M23.5 6.2a3 3 0 0 0-2.1-2.1C19.5 3.5 12 3.5 12 3.5s-7.5 0-9.4.6A3 3 0 0 0 .5 6.2 31 31 0 0 0 0 12a31 31 0 0 0 .5 5.8 3 3 0 0 0 2.1 2.1c1.9.6 9.4.6 9.4.6s7.5 0 9.4-.6a3 3 0 0 0 2.1-2.1A31 31 0 0 0 24 12a31 31 0 0 0-.5-5.8zM9.6 15.6V8.4L15.8 12z"/></svg>
+      </a>
+    </div>
+    <p class="foot-note">By artists. For artists.</p>
+    <p class="foot-copy">2026 DEADWORK STUDIO</p>
+    <p class="foot-legal"><a href="/guides/">Guides</a> <span class="sep" aria-hidden="true">&middot;</span> <a href="mailto:deadworkstudio@gmail.com?subject=Stock%20Shredder%20support">Support</a> <span class="sep" aria-hidden="true">&middot;</span> <a href="../../legal/terms/#refunds">Refunds</a> <span class="sep" aria-hidden="true">&middot;</span> <a href="../../legal/terms/">Terms</a> <span class="sep" aria-hidden="true">&middot;</span> <a href="../../legal/privacy/">Privacy</a></p>
+  
+    
+  </footer>
+
+<script src="../../assets/js/nav-dropdown.js?v=20261025b"></script>
+<script src="../../assets/js/hide-header.js?v=20261126a"></script>
+<script>
+(function(){var b=document.querySelector('.g-progress span');if(!b)return;var t=0;
+function u(){t=0;var d=document.documentElement,h=d.scrollHeight-innerHeight;b.style.transform='scaleX('+(h>0?Math.min(1,scrollY/h):0)+')';}
+addEventListener('scroll',function(){if(!t){t=1;requestAnimationFrame(u);}},{passive:true});u();
+var r=document.querySelectorAll('.g-race');if('IntersectionObserver' in window){var o=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('is-in');o.unobserve(e.target);}});},{threshold:.35});r.forEach(function(el){o.observe(el);});}})();
+</script>
+<script src="/assets/js/ss-funnel.js?v=20261119a" defer></script>
+<script src="/assets/js/meta-pixel.js?v=20261122a" defer></script>
+</body>
+</html>
