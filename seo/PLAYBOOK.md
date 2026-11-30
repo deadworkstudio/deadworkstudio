@@ -238,6 +238,20 @@ Handoff is not out yet (site status PROCESSING). Guides use the "Notify me at la
 | H11 | camera card naming and reel numbers | camera-card-naming | To draft |
 | H12 | Silverstack alternative | silverstack-alternative | To draft (same) |
 
+## Comparison pages (2027 plan, 11-30: 5 honest comparisons first)
+
+Asked via the 2027 plan thread (Daniel shared ChatGPT's growth ideas, 11-30). Honest comparisons only: every claim about another product checked that day on its own public pages, linked, with the month. Say where the other tool is the better pick. Same go-live rules. Add more only after these 5 get Search Console impressions.
+
+| # | Comparison | Slug | Status |
+| --- | --- | --- | --- |
+| C1 | Stock Shredder vs Xpiks | xpiks-alternative | Draft ready (Daily queue row 9) |
+| C2 | Stock Shredder vs keywording/submit tools (StockSubmitter) | stocksubmitter-alternative | To draft |
+| C3 | Handoff vs ShotPut Pro | shotput-pro-alternative | = H6, To draft |
+| C4 | Handoff vs Hedge / OffShoot | offshoot-alternative | = H7, To draft (check Hedge vs OffShoot naming on their site) |
+| C5 | Loadout vs Sortly | (Loadout thread) | Asked Loadout thread 11-30; spreadsheet comparison already LIVE (camera-gear-spreadsheet-vs-app) |
+
+Later, only after impressions: Handoff vs Silverstack (H12).
+
 ## Filmmaker articles (Daniel 11-28: "make note for us to do filmmaker articles")
 
 General filmmaker and editor problems, where a DEADWORK tool fits naturally. Real problems only (from Daniel, or public threads he shares). Feature a product only where it truly helps.
