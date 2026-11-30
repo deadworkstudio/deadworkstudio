@@ -181,7 +181,7 @@ Daily: the next ready draft is offered to Daniel; one new row is drafted so abou
 | 19 | upload log or graded footage to stock | log-vs-graded-stock-footage | To draft |
 | 20 | grade log footage in bulk / apply LUT to many clips | bulk-grade-log-footage | To draft |
 | 21 | how to write stock footage titles | stock-footage-titles | To draft |
-| 22 | how to name stock footage files | name-stock-footage-files | To draft |
+| 22 | how to name stock footage files | name-stock-footage-files | Hold 11-30: SS exports each shot as <Shot Name>/graded_001.mov, so file names repeat across folders; confirm how SS upload sheets/direct send handle that before writing a naming guide |
 | 23 | prores vs h264 for stock footage | prores-vs-h264-stock | To draft |
 | 24 | best frame rate for stock footage | stock-footage-frame-rate | To draft |
 | 25 | 4k vs hd stock footage | 4k-vs-hd-stock-footage | To draft |
@@ -192,7 +192,7 @@ Daily: the next ready draft is offered to Daniel; one new row is drafted so abou
 | 30 | panasonic v-log stock footage | panasonic-vlog-stock-footage | To draft |
 | 31 | iphone footage for stock sites | iphone-stock-footage | To draft |
 | 32 | gopro footage for stock | gopro-stock-footage | To draft |
-| 33 | stabilize stock footage in bulk | stabilize-stock-footage | To draft |
+| 33 | stabilize stock footage in bulk | stabilize-stock-footage | Draft ready 11-30 (Pond5 + Adobe checked 11-30) |
 | 34 | remove grain from stock footage | remove-grain-stock-footage | To draft |
 | 35 | model and property releases for stock video | stock-video-releases | To draft |
 | 36 | exclusive vs non-exclusive stock footage | exclusive-vs-non-exclusive-stock | To draft |
