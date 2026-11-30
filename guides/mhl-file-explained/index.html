@@ -1,0 +1,259 @@
+<!doctype html>
+<html lang="en" data-product="handoff">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<meta name="theme-color" content="#F4F1EA" />
+
+<title>What Is an MHL File? ASC MHL and Media Hash Lists, Explained Simply | DEADWORK</title>
+<meta name="description" content="What an MHL file is, what ASC MHL adds, why post asks for one, and how to make one for every card without doing it by hand. Checked November 2026." />
+<link rel="canonical" href="https://deadworkstudio.com/guides/mhl-file-explained/" />
+<meta property="og:type" content="article" />
+<meta property="og:url" content="https://deadworkstudio.com/guides/mhl-file-explained/" />
+<meta property="og:title" content="What Is an MHL File? ASC MHL and Media Hash Lists, Explained Simply" />
+<meta property="og:description" content="What an MHL file is, what ASC MHL adds, why post asks for one, and how to make one for every card without doing it by hand. Checked November 2026." />
+<meta property="og:image" content="https://deadworkstudio.com/assets/img/brand/share-handoff.jpg" />
+<meta property="og:image:width" content="1200" />
+<meta property="og:image:height" content="630" />
+<meta property="og:site_name" content="DEADWORK" />
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:title" content="What Is an MHL File? ASC MHL and Media Hash Lists, Explained Simply" />
+<meta name="twitter:description" content="What an MHL file is, what ASC MHL adds, why post asks for one, and how to make one for every card without doing it by hand. Checked November 2026." />
+<meta name="twitter:image" content="https://deadworkstudio.com/assets/img/brand/share-handoff.jpg" />
+<link rel="icon" href="../../assets/img/brand/favicon.png" type="image/png" />
+<link rel="apple-touch-icon" href="../../assets/img/brand/apple-touch-icon.png" />
+<link rel="preload" href="../../assets/fonts/archivo-variable.woff2" as="font" type="font/woff2" crossorigin />
+<link rel="stylesheet" href="../../assets/css/buttons.css?v=20261027a" />
+<link rel="stylesheet" href="../../assets/css/ss-page.css?v=20261126pb" />
+<link rel="stylesheet" href="../../assets/css/nav-v2.css?v=20261126a" />
+<link rel="stylesheet" href="../../assets/css/guide.css?v=20261129a" />
+<!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "d02ee5ff4dd84531b48aa1da2c7b63a9"}'></script><!-- End Cloudflare Web Analytics -->
+<script type="application/ld+json">[{"@context": "https://schema.org", "@type": "Article", "headline": "What Is an MHL File? ASC MHL Explained for Filmmakers", "description": "What an MHL file is, what ASC MHL adds, why post asks for one, and how to make one for every card without doing it by hand. Checked November 2026.", "datePublished": "2026-11-30", "dateModified": "2026-11-30", "author": {"@type": "Organization", "name": "DEADWORK STUDIO", "url": "https://deadworkstudio.com"}, "publisher": {"@type": "Organization", "name": "DEADWORK STUDIO", "url": "https://deadworkstudio.com"}, "mainEntityOfPage": "https://deadworkstudio.com/guides/mhl-file-explained/", "image": "https://deadworkstudio.com/assets/img/brand/share-handoff.jpg"}, {"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "What is an MHL file?", "acceptedAnswer": {"@type": "Answer", "text": "A Media Hash List: a small file saved next to the footage that lists every file and its checksum. Anyone with the footage and the MHL can check that each file is still exactly what was copied."}}, {"@type": "Question", "name": "What is ASC MHL?", "acceptedAnswer": {"@type": "Answer", "text": "The current open standard for media hash lists, developed by the American Society of Cinematographers' Motion Imaging Technology Council. It records checksums and file details in XML, and is built to track each copy made from set to archive."}}, {"@type": "Question", "name": "Why does post ask for an MHL?", "acceptedAnswer": {"@type": "Answer", "text": "So they can check the footage that arrived against the footage that left set. If a file was damaged in a copy or on a drive, its checksum won't match and the MHL shows which one."}}, {"@type": "Question", "name": "Do I need special software to make an MHL?", "acceptedAnswer": {"@type": "Answer", "text": "Yes, an offload tool that writes MHL files, or a command-line tool. A drag-and-drop copy in Finder doesn't make one."}}, {"@type": "Question", "name": "What checksum should I use?", "acceptedAnswer": {"@type": "Answer", "text": "xxHash is common on set because it's built for speed. It isn't meant for security, only for spotting changed files, which is the job here."}}]}]</script>
+</head>
+<body class="ss guide">
+<div class="g-progress" aria-hidden="true"><span></span></div>
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="poster-head" data-sh>
+    <span class="poster-meta-left">06 Tools</span>
+    <nav class="nav-tabs nav-tabs--pre" aria-label="Pre-production and production tools">
+      <div class="nav-tab" data-nav-tab>
+        <button class="nav-tab-trigger" type="button" aria-expanded="false" aria-controls="mega-menu" data-nav-trigger data-mega-group="pre">Pre-Production</button>
+      </div>
+      <div class="nav-tab" data-nav-tab>
+        <button class="nav-tab-trigger" type="button" aria-expanded="false" aria-controls="mega-menu" data-nav-trigger data-mega-group="production">Production</button>
+      </div>
+    </nav>
+
+    <p class="poster-brand"><a href="../../home/"><img src="../../assets/img/brand/deadwork-wordmark-black-nr.webp" alt="DEADWORK" width="1854" height="394"></a></p>
+
+    <nav class="nav-tabs nav-tabs--post" aria-label="Post-production and studio">
+      <div class="nav-tab" data-nav-tab>
+        <button class="nav-tab-trigger" type="button" aria-expanded="false" aria-controls="mega-menu" data-nav-trigger data-mega-group="post">Post-Production</button>
+      </div>
+      <div class="nav-tab" data-nav-tab>
+        <a class="nav-tab-trigger" href="../../studio/">Studio</a>
+      </div>
+    </nav>
+    <span class="poster-meta-right">Est. Los Angeles</span>
+
+    <div class="mega-menu" id="mega-menu" data-mega-menu>
+        <div class="mega-menu-group" data-mega-group="pre">
+          <p class="mega-menu-eyebrow">I · Pre-Production</p>
+          <div class="mega-menu-cards">
+            <a class="mega-menu-card mm-plate" href="../../products/scene-lock/"><span class="mega-menu-card-img mm-plate-box mm-split"><span class="mms-img" aria-hidden="true"><img src="../../assets/img/nav/split-scene-lock.webp" alt="" decoding="async" fetchpriority="low" loading="lazy" /></span><span class="mms-tag" aria-hidden="true">Scene Lock</span><span class="mms-txt" aria-hidden="true"><span class="mms-sm">Plan. Shoot.</span><span class="mms-big" style="--w:2.872">Locked.</span></span></span><span class="mega-menu-card-caption"><span class="mega-menu-card-name">Scene Lock</span><span class="mega-menu-card-desc">Plan smarter. Execute better.</span><span class="mega-menu-card-about">Storyboards, shot lists and the schedule in one place.</span><span class="mm-meta"><span class="badge badge-dev"><span class="badge-icon"></span>IN DEVELOPMENT</span><span class="mm-dot">·</span><span class="mm-platform">Mac, iPhone &amp; Android</span></span></span></a>
+            <a class="mega-menu-card mm-plate" href="../../products/set-control/"><span class="mega-menu-card-img mm-plate-box mm-split"><span class="mms-img" aria-hidden="true"><img src="../../assets/img/nav/split-set-control.webp" alt="" decoding="async" fetchpriority="low" loading="lazy" /></span><span class="mms-tag" aria-hidden="true">Set Control</span><span class="mms-txt" aria-hidden="true"><span class="mms-sm">Sent. Seen.</span><span class="mms-big" style="--w:4.237">Confirmed.</span></span></span><span class="mega-menu-card-caption"><span class="mega-menu-card-name">Set Control</span><span class="mega-menu-card-desc">Every team member. Every detail. In sync.</span><span class="mega-menu-card-about">Call sheets and every change, sent to the whole team.</span><span class="mm-meta"><span class="badge badge-dev"><span class="badge-icon"></span>IN DEVELOPMENT</span><span class="mm-dot">·</span><span class="mm-platform">Mac, iPhone &amp; Android</span></span></span></a>
+          </div>
+        </div>
+        <div class="mega-menu-group" data-mega-group="production">
+          <p class="mega-menu-eyebrow">II · Production</p>
+          <div class="mega-menu-cards">
+            <a class="mega-menu-card mm-plate" href="../../products/loadout/"><span class="mega-menu-card-img mm-plate-box mm-split"><span class="mms-img" aria-hidden="true"><img src="../../assets/img/nav/split-loadout.webp" alt="" decoding="async" fetchpriority="low" loading="lazy" /></span><span class="mms-tag" aria-hidden="true">Loadout</span><span class="mms-txt" aria-hidden="true"><span class="mms-sm">Pack. Scan.</span><span class="mms-big" style="--w:4.374">Accounted.</span></span></span><span class="mega-menu-card-caption"><span class="mega-menu-card-name">Loadout</span><span class="mega-menu-card-desc">Never leave gear behind.</span><span class="mega-menu-card-about">Pan your phone across a packed case and see what's missing.</span><span class="mm-meta"><span class="badge badge-live"><span class="badge-icon badge-icon--filled"></span>LIVE</span><span class="mm-dot">·</span><span class="mm-platform">iPhone &middot; Android coming soon</span></span></span></a>
+            <a class="mega-menu-card mm-plate" href="../../products/handoff/"><span class="mega-menu-card-img mm-plate-box mm-split"><span class="mms-img" aria-hidden="true"><img src="../../assets/img/nav/split-handoff.webp" alt="" decoding="async" fetchpriority="low" loading="lazy" /></span><span class="mms-tag" aria-hidden="true">Handoff</span><span class="mms-txt" aria-hidden="true"><span class="mms-sm">Copy. Check.</span><span class="mms-big" style="--w:1.885">Safe.</span></span></span><span class="mega-menu-card-caption"><span class="mega-menu-card-name">Handoff</span><span class="mega-menu-card-desc">Every file. Verified.</span><span class="mega-menu-card-about">Copies your cards and turns green when they're safe to format.</span><span class="mm-meta"><span class="badge badge-dev"><span class="badge-icon"></span>PROCESSING</span><span class="mm-dot">·</span><span class="mm-platform">Mac, iPhone &amp; Android</span></span></span></a>
+          </div>
+        </div>
+        <div class="mega-menu-group" data-mega-group="post">
+          <p class="mega-menu-eyebrow">III · Post</p>
+          <div class="mega-menu-cards">
+            <a class="mega-menu-card mm-plate" href="../../products/sound-driver/"><span class="mega-menu-card-img mm-plate-box mm-split"><span class="mms-img" aria-hidden="true"><img src="../../assets/img/nav/split-sound-driver.webp" alt="" decoding="async" fetchpriority="low" loading="lazy" /></span><span class="mms-tag" aria-hidden="true">Sound Driver</span><span class="mms-txt" aria-hidden="true"><span class="mms-sm">Drop. Place.</span><span class="mms-big" style="--w:1.8">Play.</span></span></span><span class="mega-menu-card-caption"><span class="mega-menu-card-name">Sound Driver</span><span class="mega-menu-card-desc">Real artists. Real sounds.</span><span class="mega-menu-card-about">Places sound on your edit from our own recorded library.</span><span class="mm-meta"><span class="badge badge-dev"><span class="badge-icon"></span>IN DEVELOPMENT</span><span class="mm-dot">·</span><span class="mm-platform">Mac &amp; Windows</span></span></span></a>
+            <a class="mega-menu-card mm-plate" href="../../products/stock-shredder/" aria-current="true"><span class="mega-menu-card-img mm-plate-box mm-split"><span class="mms-img" aria-hidden="true"><img src="../../assets/img/nav/split-stock-shredder.webp" alt="" decoding="async" fetchpriority="low" loading="lazy" /></span><span class="mms-tag" aria-hidden="true">Stock Shredder</span><span class="mms-txt" aria-hidden="true"><span class="mms-sm">Import. Find.</span><span class="mms-big" style="--w:2.872">Export.</span></span></span><span class="mega-menu-card-caption"><span class="mega-menu-card-name">Stock Shredder</span><span class="mega-menu-card-desc">Raw footage into stock-ready clips.</span><span class="mega-menu-card-about">Finds the usable shots in footage and exports stock-ready clips.</span><span class="mm-meta"><span class="badge badge-live"><span class="badge-icon badge-icon--filled"></span>LIVE</span><span class="mm-dot">·</span><span class="mm-platform">Mac &amp; Windows</span></span></span></a>
+          </div>
+        </div>
+    </div>
+</header>
+
+<main id="main" class="g-main">
+  <article class="g-article">
+    <header class="g-head">
+      <p class="mono g-eyebrow">Handoff · Offload and verify</p>
+      <h1 class="g-title">What Is an MHL File? ASC MHL Explained for Filmmakers</h1>
+      <p class="g-dek">It&#x27;s a small file next to your footage. It&#x27;s also the only thing that can prove, a month later, that nothing changed on the way.</p>
+      <p class="mono g-byline">BY THE DEADWORK TEAM <span aria-hidden="true">&middot;</span> UPDATED NOV 30, 2026 <span aria-hidden="true">&middot;</span> 6 MIN READ</p>
+      <p class="g-head-cta"><a class="pill pill-solid" href="../../products/handoff/?ref=guide&amp;utm_campaign=mhl-file-explained#top-cta" data-cta="top">Notify me at launch</a></p>
+    </header>
+
+    <figure class="g-cover">
+      <img src="../../assets/img/guides/hf-copying.webp" alt="Handoff on a Mac copying card A004 to 2 hard drives, with clips verified so far" width="1440" height="720" fetchpriority="high" decoding="async" />
+    </figure>
+    <nav class="g-toc" aria-labelledby="toc">
+      <p class="mono" id="toc">In this guide</p>
+      <ol>
+        <li><a href="#problem">"Can you send the MHL?"</a></li>
+        <li><a href="#what">What an MHL file is</a></li>
+        <li><a href="#asc-mhl">What ASC MHL adds</a></li>
+        <li><a href="#hash">Which checksum it uses</a></li>
+        <li><a href="#by-hand">Making MHL files by hand</a></li>
+        <li><a href="#handoff">The Handoff way</a></li>
+        <li><a href="#wrap">Make it part of wrap</a></li>
+        <li><a href="#limits">What to know before you start</a></li>
+        <li><a href="#when-other">When by hand still makes sense</a></li>
+      </ol>
+    </nav>
+
+    <div class="g-body">
+<div class="g-answer">
+  <p class="mono">The short version</p>
+  <ol>
+    <li>An MHL file lists every file in a folder of footage, with a checksum for each.</li>
+    <li>It sits next to the footage on every drive.</li>
+    <li>Run it later and any changed or missing file shows up.</li>
+    <li>ASC MHL is the current open standard, built to track every copy from set to archive.</li>
+    <li>Make one for every card as you copy it, not at the end.</li>
+  </ol>
+  <p>Handoff writes MHL files, legacy and ASC MHL, on every drive for every card it copies on a Mac.</p>
+</div>
+
+<h2 id="problem">"Can you send the MHL?"</h2>
+<p>Sooner or later a post house, an editor or a producer asks for it. If your offload was a drag and drop, there isn't one, and there's no quick way to make one after the fact that proves anything about the copy you made on set.</p>
+<p>An MHL is only useful if it's made when the footage is copied. That's the whole point of it.</p>
+
+<h2 id="what">What an MHL file is.</h2>
+<p>MHL stands for Media Hash List. It's a small file saved with the footage that lists each file and its checksum, a fingerprint of the file's contents. Change one byte of a clip and its fingerprint changes.</p>
+<ul class="g-list">
+  <li><strong>On set,</strong> the offload tool reads every file and writes its checksum into the MHL.</li>
+  <li><strong>On every copy,</strong> the MHL travels with the footage.</li>
+  <li><strong>At the other end,</strong> post checks each file against the list. A match means the file is the same one that left set.</li>
+</ul>
+<p>Checksums and how they're used to decide when a card is safe are explained in <a href="../offload-camera-cards/">how to offload camera cards safely</a>.</p>
+
+<h2 id="asc-mhl">What ASC MHL adds.</h2>
+<p>ASC MHL is the current open standard, developed by the Advanced Data Management Subcommittee of the American Society of Cinematographers' Motion Imaging Technology Council. It stores the hashes with essential file details in XML, and it's designed to create a chain of custody by tracking every copy made, from the download on set to the final archive.</p>
+<p>The older MHL format is still around, so many tools write both. If post asks for "the MHL", ask which one they use, or send both.</p>
+<p class="g-source">Sources: <a href="https://github.com/ascmitc/mhl-specification" rel="noopener">ASC MHL specification</a>, <a href="https://xxhash.com/" rel="noopener">xxHash</a>. Checked November 2026.</p>
+
+<h2 id="hash">Which checksum it uses.</h2>
+<p>On set, the common choice is xxHash. Its makers describe it as an extremely fast, non-cryptographic hash: built for speed, not for security. That's the right fit here, because the job is spotting a changed or damaged file, not stopping an attacker. It means checking a full card doesn't hold up the next one.</p>
+
+<h2 id="by-hand">Making MHL files by hand.</h2>
+<ol class="g-steps">
+  <li><strong>Copy</strong> the whole card to each drive, folders intact.</li>
+  <li><strong>Run</strong> a checksum tool on the card to create the hash list.</li>
+  <li><strong>Check</strong> each copy against that list, drive by drive.</li>
+  <li><strong>Save</strong> the MHL next to the footage on every drive.</li>
+  <li><strong>Note</strong> which cards have an MHL, so none get missed.</li>
+</ol>
+<p>It works, but it's several steps per card and per drive, every card, every day. The card you rush at wrap is the one without an MHL.</p>
+
+<h2 id="handoff">The Handoff way.</h2>
+<p><a href="../../products/handoff/?ref=guide&amp;utm_campaign=mhl-file-explained" data-cta="body">Handoff</a> makes the MHL as part of the copy. Put in a card, tick the drives, start.</p>
+<figure class="g-figure">
+  <img src="../../assets/img/products/handoff/before/proven.jpg" alt="Handoff copying a card to 2 hard drives, with a large count of files read back and matched so far" width="2000" height="672" loading="lazy" decoding="async" />
+  <figcaption>The big number only counts files read back and matched to the card. Sample card.</figcaption>
+</figure>
+<ul class="g-list">
+  <li><strong>Every file read back.</strong> From every drive, matched to the card with xxHash64.</li>
+  <li><strong>MHL on every drive.</strong> Legacy MHL and ASC MHL, written next to the footage, for post to check delivery.</li>
+  <li><strong>A report alongside.</strong> A PDF custody report with every file's xxHash64, and a CSV of the same list.</li>
+  <li><strong>One answer per card.</strong> Green means every file matched on every copy your rule asks for.</li>
+</ul>
+<figure class="g-figure">
+  <img src="../../assets/img/products/handoff/tour/mac-history.jpg" alt="Handoff History: card A004 verified, 100 of 100 clips matched on 2 hard drives, with report and export options" width="1440" height="900" loading="lazy" decoding="async" />
+  <figcaption>Every card in History, with its drives, result and reports. Sample card.</figcaption>
+</figure>
+<p>Need to show what was checked to someone who wasn't there? See <a href="../footage-custody-report/">footage chain of custody</a>. Handoff isn't out yet. It launches with 14 days free and no card needed.</p>
+
+<h2 id="wrap">Make it part of wrap.</h2>
+<p>Before the drives leave, check that every card has its MHL on every drive. Add it to your <a href="../film-production-wrap-checklist/">film production wrap checklist</a>, next to the cards and the cables.</p>
+
+<h2 id="limits">What to know before you start.</h2>
+<p>Handoff handles the copying and checking. A few things stay with you.</p>
+<ul class="g-list">
+  <li><strong>You bring the drives.</strong> Separate physical drives, with room for the card.</li>
+  <li><strong>You set the rule.</strong> How many copies count as safe, two unless the production asks for more.</li>
+  <li><strong>You ask post what they need.</strong> Legacy MHL, ASC MHL, or both: Handoff writes both.</li>
+  <li><strong>No card goes without one.</strong> The MHL is written with every copy, so none get missed at wrap.</li>
+</ul>
+
+<h2 id="when-other">When by hand still makes sense.</h2>
+<ul class="g-list">
+  <li>A single card where you're happy to run a checksum tool yourself.</li>
+  <li>Your current offload tool already writes the MHL format post asks for.</li>
+</ul>
+<p>Once it's many cards a day and a post house expecting an MHL with every one, making it by hand is the step that gets skipped. That's the part worth handing to software.</p>
+    </div>
+
+    <aside class="g-note">
+      <p class="mono">From the team</p>
+      <p>We're DEADWORK STUDIO, the team behind Handoff. We shoot too, and these steps are how we copy and check cards on our own shoots. See something out of date? Email <a href="mailto:deadworkstudio@gmail.com">deadworkstudio@gmail.com</a> and we'll fix it.</p>
+    </aside>
+
+    <aside class="g-cta" aria-label="Notify me at launch">
+      <p class="mono">Handoff · Mac</p>
+      <h2>Know the card is safe before you format.</h2>
+      <p>Handoff copies your cards to every drive, reads each file back, and turns green only when the card is safe to wipe.</p>
+      <p><a class="pill pill-solid" href="../../products/handoff/?ref=guide&amp;utm_campaign=mhl-file-explained#top-cta" data-cta="end">Notify me at launch</a></p>
+      <p class="g-cta-note">Not out yet. Leave your email and we'll tell you the day it launches, with 14 days free and no card.</p>
+    </aside>
+
+    <nav class="g-more" aria-labelledby="keep-reading">
+      <h2 id="keep-reading">Keep reading</h2>
+      <ul>
+        <li><a href="../offload-camera-cards/" data-related="offload-camera-cards"><img src="../../assets/img/guides/hf-safe-card.webp" alt="" width="640" height="401" loading="lazy" decoding="async" /><span class="mono">Offload and verify <i aria-hidden="true">&middot;</i> <em>8 min</em></span><strong>How to Offload Camera Cards Safely, and Know When to Format</strong><span class="g-more-dek">Copying a card takes a minute. Being sure the copy is good enough to wipe the card is the part that keeps people up at night.</span><span class="g-more-go mono">Read <i aria-hidden="true">&rarr;</i></span></a></li>
+        <li><a href="../footage-custody-report/" data-related="footage-custody-report"><img src="../../assets/img/guides/hf-history-card.webp" alt="" width="640" height="401" loading="lazy" decoding="async" /><span class="mono">Offload and verify <i aria-hidden="true">&middot;</i> <em>7 min</em></span><strong>Footage Chain of Custody: How to Prove Every Card Was Backed Up</strong><span class="g-more-dek">Saying the footage is safe is easy. Showing it, card by card, a week later, is the part most shoots can&#x27;t do.</span><span class="g-more-go mono">Read <i aria-hidden="true">&rarr;</i></span></a></li>
+        <li><a href="../dit-checklist/" data-related="dit-checklist"><img src="../../assets/img/guides/hf-copying-card.webp" alt="" width="640" height="401" loading="lazy" decoding="async" /><span class="mono">Offload and verify <i aria-hidden="true">&middot;</i> <em>7 min</em></span><strong>The DIT Checklist: Before, During and After the Shoot</strong><span class="g-more-dek">Whoever handles the cards holds the whole day&#x27;s work. A checklist turns that weight into a routine.</span><span class="g-more-go mono">Read <i aria-hidden="true">&rarr;</i></span></a></li>
+      </ul>
+    </nav>
+
+    <section class="g-faq" aria-labelledby="faq">
+      <h2 id="faq">FAQ</h2>
+      <details class="g-faq-item"><summary>What is an MHL file?</summary><p>A Media Hash List: a small file saved next to the footage that lists every file and its checksum. Anyone with the footage and the MHL can check that each file is still exactly what was copied.</p></details>
+      <details class="g-faq-item"><summary>What is ASC MHL?</summary><p>The current open standard for media hash lists, developed by the American Society of Cinematographers&#x27; Motion Imaging Technology Council. It records checksums and file details in XML, and is built to track each copy made from set to archive.</p></details>
+      <details class="g-faq-item"><summary>Why does post ask for an MHL?</summary><p>So they can check the footage that arrived against the footage that left set. If a file was damaged in a copy or on a drive, its checksum won&#x27;t match and the MHL shows which one.</p></details>
+      <details class="g-faq-item"><summary>Do I need special software to make an MHL?</summary><p>Yes, an offload tool that writes MHL files, or a command-line tool. A drag-and-drop copy in Finder doesn&#x27;t make one.</p></details>
+      <details class="g-faq-item"><summary>What checksum should I use?</summary><p>xxHash is common on set because it&#x27;s built for speed. It isn&#x27;t meant for security, only for spotting changed files, which is the job here.</p></details>
+    </section>
+  </article>
+</main>
+
+<footer class="poster-foot">
+    <p class="foot-email" data-live-clock></p>
+    <div class="foot-social">
+      <a href="https://www.instagram.com/deadworkstudio/" target="_blank" rel="noopener" aria-label="Instagram (opens in a new tab)">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r=".75" fill="currentColor" stroke="none"/></svg>
+      </a>
+      <a href="https://www.tiktok.com/@deadworkstudio" target="_blank" rel="noopener" aria-label="TikTok (opens in a new tab)">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M16.5 2h-3v13.5a3 3 0 1 1-3-3c.2 0 .4 0 .6.05v-3.1a6 6 0 1 0 5.4 6V9.3a7.9 7.9 0 0 0 4.5 1.4V7.6a4.8 4.8 0 0 1-4.5-4.7V2z"/></svg>
+      </a>
+      <a href="https://www.youtube.com/@deadworkstudio" target="_blank" rel="noopener" aria-label="YouTube (opens in a new tab)">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M23.5 6.2a3 3 0 0 0-2.1-2.1C19.5 3.5 12 3.5 12 3.5s-7.5 0-9.4.6A3 3 0 0 0 .5 6.2 31 31 0 0 0 0 12a31 31 0 0 0 .5 5.8 3 3 0 0 0 2.1 2.1c1.9.6 9.4.6 9.4.6s7.5 0 9.4-.6a3 3 0 0 0 2.1-2.1A31 31 0 0 0 24 12a31 31 0 0 0-.5-5.8zM9.6 15.6V8.4L15.8 12z"/></svg>
+      </a>
+    </div>
+    <p class="foot-note">By artists. For artists.</p>
+    <p class="foot-copy">2026 DEADWORK STUDIO</p>
+    <p class="foot-legal"><a href="/guides/">Guides</a> <span class="sep" aria-hidden="true">&middot;</span> <a href="mailto:deadworkstudio@gmail.com?subject=Stock%20Shredder%20support">Support</a> <span class="sep" aria-hidden="true">&middot;</span> <a href="../../legal/terms/#refunds">Refunds</a> <span class="sep" aria-hidden="true">&middot;</span> <a href="../../legal/terms/">Terms</a> <span class="sep" aria-hidden="true">&middot;</span> <a href="../../legal/privacy/">Privacy</a></p>
+  
+    
+  </footer>
+
+<script src="../../assets/js/nav-dropdown.js?v=20261025b"></script>
+<script src="../../assets/js/hide-header.js?v=20261126a"></script>
+<script>
+(function(){var b=document.querySelector('.g-progress span');if(!b)return;var t=0;
+function u(){t=0;var d=document.documentElement,h=d.scrollHeight-innerHeight;b.style.transform='scaleX('+(h>0?Math.min(1,scrollY/h):0)+')';}
+addEventListener('scroll',function(){if(!t){t=1;requestAnimationFrame(u);}},{passive:true});u();
+var r=document.querySelectorAll('.g-race');if('IntersectionObserver' in window){var o=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('is-in');o.unobserve(e.target);}});},{threshold:.35});r.forEach(function(el){o.observe(el);});}})();
+</script>
+<script src="/assets/js/ss-funnel.js?v=20261119a" defer></script>
+<script src="/assets/js/meta-pixel.js?v=20261122a" defer></script>
+</body>
+</html>

@@ -1,0 +1,106 @@
+<!--meta
+{
+  "slug": "mhl-file-explained",
+  "status": "live",
+  "product": "handoff",
+  "keyword": "what is an mhl file",
+  "secondary": ["asc mhl", "media hash list", "mhl file footage", "mhl checksum", "verify footage with mhl"],
+  "related": ["offload-camera-cards", "footage-custody-report", "film-production-wrap-checklist"],
+  "cover": "hf-copying",
+  "title": "What Is an MHL File? ASC MHL Explained for Filmmakers",
+  "seo_title": "What Is an MHL File? ASC MHL and Media Hash Lists, Explained Simply",
+  "description": "What an MHL file is, what ASC MHL adds, why post asks for one, and how to make one for every card without doing it by hand. Checked November 2026.",
+  "eyebrow": "Handoff · Offload and verify",
+  "dek": "It's a small file next to your footage. It's also the only thing that can prove, a month later, that nothing changed on the way.",
+  "published": "2026-11-30",
+  "updated": "2026-11-30",
+  "read_minutes": 6,
+  "faq": [
+    ["What is an MHL file?", "A Media Hash List: a small file saved next to the footage that lists every file and its checksum. Anyone with the footage and the MHL can check that each file is still exactly what was copied."],
+    ["What is ASC MHL?", "The current open standard for media hash lists, developed by the American Society of Cinematographers' Motion Imaging Technology Council. It records checksums and file details in XML, and is built to track each copy made from set to archive."],
+    ["Why does post ask for an MHL?", "So they can check the footage that arrived against the footage that left set. If a file was damaged in a copy or on a drive, its checksum won't match and the MHL shows which one."],
+    ["Do I need special software to make an MHL?", "Yes, an offload tool that writes MHL files, or a command-line tool. A drag-and-drop copy in Finder doesn't make one."],
+    ["What checksum should I use?", "xxHash is common on set because it's built for speed. It isn't meant for security, only for spotting changed files, which is the job here."]
+  ]
+}
+-->
+
+<div class="g-answer">
+  <p class="mono">The short version</p>
+  <ol>
+    <li>An MHL file lists every file in a folder of footage, with a checksum for each.</li>
+    <li>It sits next to the footage on every drive.</li>
+    <li>Run it later and any changed or missing file shows up.</li>
+    <li>ASC MHL is the current open standard, built to track every copy from set to archive.</li>
+    <li>Make one for every card as you copy it, not at the end.</li>
+  </ol>
+  <p>Handoff writes MHL files, legacy and ASC MHL, on every drive for every card it copies on a Mac.</p>
+</div>
+
+<h2 id="problem">"Can you send the MHL?"</h2>
+<p>Sooner or later a post house, an editor or a producer asks for it. If your offload was a drag and drop, there isn't one, and there's no quick way to make one after the fact that proves anything about the copy you made on set.</p>
+<p>An MHL is only useful if it's made when the footage is copied. That's the whole point of it.</p>
+
+<h2 id="what">What an MHL file is.</h2>
+<p>MHL stands for Media Hash List. It's a small file saved with the footage that lists each file and its checksum, a fingerprint of the file's contents. Change one byte of a clip and its fingerprint changes.</p>
+<ul class="g-list">
+  <li><strong>On set,</strong> the offload tool reads every file and writes its checksum into the MHL.</li>
+  <li><strong>On every copy,</strong> the MHL travels with the footage.</li>
+  <li><strong>At the other end,</strong> post checks each file against the list. A match means the file is the same one that left set.</li>
+</ul>
+<p>Checksums and how they're used to decide when a card is safe are explained in <a href="../offload-camera-cards/">how to offload camera cards safely</a>.</p>
+
+<h2 id="asc-mhl">What ASC MHL adds.</h2>
+<p>ASC MHL is the current open standard, developed by the Advanced Data Management Subcommittee of the American Society of Cinematographers' Motion Imaging Technology Council. It stores the hashes with essential file details in XML, and it's designed to create a chain of custody by tracking every copy made, from the download on set to the final archive.</p>
+<p>The older MHL format is still around, so many tools write both. If post asks for "the MHL", ask which one they use, or send both.</p>
+<p class="g-source">Sources: <a href="https://github.com/ascmitc/mhl-specification" rel="noopener">ASC MHL specification</a>, <a href="https://xxhash.com/" rel="noopener">xxHash</a>. Checked November 2026.</p>
+
+<h2 id="hash">Which checksum it uses.</h2>
+<p>On set, the common choice is xxHash. Its makers describe it as an extremely fast, non-cryptographic hash: built for speed, not for security. That's the right fit here, because the job is spotting a changed or damaged file, not stopping an attacker. It means checking a full card doesn't hold up the next one.</p>
+
+<h2 id="by-hand">Making MHL files by hand.</h2>
+<ol class="g-steps">
+  <li><strong>Copy</strong> the whole card to each drive, folders intact.</li>
+  <li><strong>Run</strong> a checksum tool on the card to create the hash list.</li>
+  <li><strong>Check</strong> each copy against that list, drive by drive.</li>
+  <li><strong>Save</strong> the MHL next to the footage on every drive.</li>
+  <li><strong>Note</strong> which cards have an MHL, so none get missed.</li>
+</ol>
+<p>It works, but it's several steps per card and per drive, every card, every day. The card you rush at wrap is the one without an MHL.</p>
+
+<h2 id="handoff">The Handoff way.</h2>
+<p><a href="../../products/handoff/?ref=guide&amp;utm_campaign=mhl-file-explained" data-cta="body">Handoff</a> makes the MHL as part of the copy. Put in a card, tick the drives, start.</p>
+<figure class="g-figure">
+  <img src="../../assets/img/products/handoff/before/proven.jpg" alt="Handoff copying a card to 2 hard drives, with a large count of files read back and matched so far" width="2000" height="672" loading="lazy" decoding="async" />
+  <figcaption>The big number only counts files read back and matched to the card. Sample card.</figcaption>
+</figure>
+<ul class="g-list">
+  <li><strong>Every file read back.</strong> From every drive, matched to the card with xxHash64.</li>
+  <li><strong>MHL on every drive.</strong> Legacy MHL and ASC MHL, written next to the footage, for post to check delivery.</li>
+  <li><strong>A report alongside.</strong> A PDF custody report with every file's xxHash64, and a CSV of the same list.</li>
+  <li><strong>One answer per card.</strong> Green means every file matched on every copy your rule asks for.</li>
+</ul>
+<figure class="g-figure">
+  <img src="../../assets/img/products/handoff/tour/mac-history.jpg" alt="Handoff History: card A004 verified, 100 of 100 clips matched on 2 hard drives, with report and export options" width="1440" height="900" loading="lazy" decoding="async" />
+  <figcaption>Every card in History, with its drives, result and reports. Sample card.</figcaption>
+</figure>
+<p>Need to show what was checked to someone who wasn't there? See <a href="../footage-custody-report/">footage chain of custody</a>. Handoff isn't out yet. It launches with 14 days free and no card needed.</p>
+
+<h2 id="wrap">Make it part of wrap.</h2>
+<p>Before the drives leave, check that every card has its MHL on every drive. Add it to your <a href="../film-production-wrap-checklist/">film production wrap checklist</a>, next to the cards and the cables.</p>
+
+<h2 id="limits">What to know before you start.</h2>
+<p>Handoff handles the copying and checking. A few things stay with you.</p>
+<ul class="g-list">
+  <li><strong>You bring the drives.</strong> Separate physical drives, with room for the card.</li>
+  <li><strong>You set the rule.</strong> How many copies count as safe, two unless the production asks for more.</li>
+  <li><strong>You ask post what they need.</strong> Legacy MHL, ASC MHL, or both: Handoff writes both.</li>
+  <li><strong>No card goes without one.</strong> The MHL is written with every copy, so none get missed at wrap.</li>
+</ul>
+
+<h2 id="when-other">When by hand still makes sense.</h2>
+<ul class="g-list">
+  <li>A single card where you're happy to run a checksum tool yourself.</li>
+  <li>Your current offload tool already writes the MHL format post asks for.</li>
+</ul>
+<p>Once it's many cards a day and a post house expecting an MHL with every one, making it by hand is the step that gets skipped. That's the part worth handing to software.</p>
