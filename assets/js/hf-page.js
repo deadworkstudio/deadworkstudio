@@ -72,8 +72,10 @@
           outs.forEach(function (o) {
             var v = o.v, w = v.offsetWidth, h = v.offsetHeight;
             o.c.style.cssText = 'position:absolute;left:' + v.offsetLeft + 'px;top:' + v.offsetTop + 'px;width:' + w + 'px;height:' + h + 'px;border-radius:' + getComputedStyle(v).borderRadius + ';pointer-events:none;opacity:' + (shown ? 1 : 0);
-            o.c.width = Math.max(1, Math.min(o.r[2], Math.round(w * d)));
-            o.c.height = Math.max(1, Math.round(o.c.width * h / Math.max(w, 1)));
+            var cw = Math.max(1, Math.min(o.r[2], Math.round(w * d))), ch = Math.max(1, Math.round(cw * h / Math.max(w, 1)));
+            if (o.c.width === cw && o.c.height === ch) return; // setting the size clears the canvas, and the 0 poster would flash
+            o.c.width = cw; o.c.height = ch;
+            if (shown) { try { o.ctx.drawImage(src, o.r[0], o.r[1], o.r[2], o.r[3], 0, 0, cw, ch); } catch (e) {} }
           });
         }
         function draw() {
@@ -216,8 +218,10 @@
       outs.forEach(function (o) {
         var v = o.v, w = v.offsetWidth, h = v.offsetHeight;
         o.c.style.cssText = 'position:absolute;left:' + v.offsetLeft + 'px;top:' + v.offsetTop + 'px;width:' + w + 'px;height:' + h + 'px;border-radius:' + getComputedStyle(v).borderRadius + ';pointer-events:none;opacity:' + (shown ? 1 : 0);
-        o.c.width = Math.max(1, Math.min(o.r[2], Math.round(w * d)));
-        o.c.height = Math.max(1, Math.round(o.c.width * h / Math.max(w, 1)));
+        var cw = Math.max(1, Math.min(o.r[2], Math.round(w * d))), ch = Math.max(1, Math.round(cw * h / Math.max(w, 1)));
+        if (o.c.width === cw && o.c.height === ch) return; // setting the size clears the canvas, and the 0 poster would flash
+        o.c.width = cw; o.c.height = ch;
+        if (shown) { try { o.ctx.drawImage(src, o.r[0], o.r[1], o.r[2], o.r[3], 0, 0, cw, ch); } catch (e) {} }
       });
     }
     function draw() {
