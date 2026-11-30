@@ -135,7 +135,7 @@ Publish order matters: sell-stock-footage links to the archive and best-sites pa
 | P8 | stock footage workflow | stock-footage-workflow | LIVE 11-29 (main 17b2ebf, indexing requested 11-30) |
 | P9 | batch export video clips | batch-process-stock-footage | Merged 11-28: prepare-stock-footage-faster and premiere-pro-batch-export-stock answer this search |
 | P10 | stock footage csv upload | stock-footage-metadata-csv | Merged 11-27: the live free upload sheet converter (stock-upload-sheet-converter, keyword "stock footage csv metadata") answers this search |
-| P11 | log footage stock | log-raw-footage-for-stock | Draft ready (11-28), offered 11-30 |
+| P11 | log footage stock | log-raw-footage-for-stock | LIVE 11-30 (main bd985d8, indexing requested) |
 | P12 | how much money stock footage (needs Daniel OK on money claims) | stock-footage-income | To draft |
 | P13 | stock footage software | best-stock-footage-software | To draft |
 
@@ -227,7 +227,7 @@ Handoff is not out yet (site status PROCESSING). Guides use the "Notify me at la
 |---|---|---|---|
 | H1 | how to offload camera cards / when to format | offload-camera-cards | LIVE 11-27 (main bcded2e, indexing requested) |
 | H2 | checksum verification footage / verify footage copy | verify-footage-checksum | Merged 11-28: offload-camera-cards covers checksums (section + FAQ) |
-| H3 | what is an MHL file / ASC MHL | mhl-file-explained | Draft ready 11-30 (ASC MHL + xxHash checked 11-30), offered 11-30 |
+| H3 | what is an MHL file / ASC MHL | mhl-file-explained | LIVE 11-30 (main bd985d8, indexing requested) |
 | H4 | DIT checklist / data wrangler checklist | dit-checklist | LIVE 11-28 (main 1ded621, indexing requested) |
 | H5 | how many backups of footage on set / 3-2-1 footage backup | footage-backup-rule | To draft |
 | H6 | ShotPut Pro alternative | shotput-pro-alternative | To draft (competitor facts from their own site that day) |

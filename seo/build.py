@@ -432,7 +432,7 @@ HUB = [
         "tools_first": True,
         "topics": [
             ("Checklists", ["camera-gear-checklist", "film-production-wrap-checklist", "check-gear-before-leaving-set"]),
-            ("Tracking your gear", ["keep-track-of-camera-equipment", "check-camera-gear-with-iphone", "track-camera-gear-without-barcodes"]),
+            ("Tracking your gear", ["keep-track-of-camera-equipment", "check-camera-gear-with-iphone", "track-camera-gear-without-barcodes", "camera-gear-spreadsheet-vs-app"]),
         ],
     },
     {
@@ -440,7 +440,7 @@ HUB = [
         "product": "handoff", "name": "Handoff", "href": "../products/handoff/",
         "line": "Copying camera cards, checking every file, and knowing when a card is safe to format. Handoff turns green when it is.",
         "topics": [
-            ("Offload and verify", ["offload-camera-cards", "dit-checklist", "footage-custody-report"]),
+            ("Offload and verify", ["offload-camera-cards", "dit-checklist", "footage-custody-report", "mhl-file-explained"]),
         ],
     },
     {
@@ -449,7 +449,7 @@ HUB = [
         "topics": [
             ("Getting started", ["prepare-stock-footage-faster", "raw-footage-to-stock-clips", "stock-footage-requirements-adobe-pond5-shutterstock", "automatic-stock-footage-clipping", "stock-footage-workflow"]),
             ("Selling on each site", ["stock-footage-rejection-reasons", "adobe-stock-video-workflow", "shutterstock-video-contributor", "pond5-video-upload", "storyblocks-video-contributor"]),
-            ("Cameras and formats", ["blackmagic-raw-stock-footage", "red-r3d-stock-footage", "sony-slog3-stock-footage", "drone-footage-for-stock"]),
+            ("Cameras and formats", ["blackmagic-raw-stock-footage", "red-r3d-stock-footage", "sony-slog3-stock-footage", "drone-footage-for-stock", "log-raw-footage-for-stock"]),
             ("Editing", ["premiere-pro-batch-export-stock"]),
             ("Making money", ["sell-stock-footage", "what-stock-footage-sells", "sell-old-footage-archive", "best-sites-to-sell-stock-footage"]),
         ],
