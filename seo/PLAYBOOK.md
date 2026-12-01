@@ -230,7 +230,7 @@ Handoff is not out yet (site status PROCESSING). Guides use the "Notify me at la
 | H3 | what is an MHL file / ASC MHL | mhl-file-explained | LIVE 11-30 (main bd985d8, indexing requested) |
 | H4 | DIT checklist / data wrangler checklist | dit-checklist | LIVE 11-28 (main 1ded621, indexing requested) |
 | H5 | how many backups of footage on set / 3-2-1 footage backup | footage-backup-rule | To draft |
-| H6 | ShotPut Pro alternative | shotput-pro-alternative | To draft (competitor facts from their own site that day) |
+| H6 | ShotPut Pro alternative | shotput-pro-alternative | Draft ready 12-01 (= C3), offered 12-01 |
 | H7 | OffShoot alternative | offshoot-alternative | To draft (same) |
 | H8 | drag and drop footage safe? / copy vs verify | drag-and-drop-footage | To draft |
 | H9 | camera card got corrupted / recover footage before formatting | corrupted-camera-card | To draft (no recovery promises) |
@@ -246,11 +246,11 @@ Asked via the 2027 plan thread (Daniel shared ChatGPT's growth ideas, 11-30). Ho
 
 | # | Comparison | Slug | Status |
 | --- | --- | --- | --- |
-| C1 | Stock Shredder vs Xpiks | xpiks-alternative | Draft ready (Daily queue row 9) |
+| C1 | Stock Shredder vs Xpiks | xpiks-alternative | Draft ready, rechecked 12-01, offered 12-01 |
 | C2 | Stock Shredder vs keywording/submit tools (StockSubmitter) | stocksubmitter-alternative | To draft NEXT (12-01) |
-| C3 | Handoff vs ShotPut Pro | shotput-pro-alternative | = H6, To draft |
+| C3 | Handoff vs ShotPut Pro | shotput-pro-alternative | = H6, Draft ready 12-01 (Imagine Products pages checked 12-01), offered 12-01 |
 | C4 | Handoff vs Hedge / OffShoot | offshoot-alternative | = H7, To draft (check Hedge vs OffShoot naming on their site) |
-| C5 | Loadout vs Sortly | loadout-vs-sortly (Loadout thread) | Loadout thread drafting 12-01 for the 11:19 offer; spreadsheet comparison already LIVE (camera-gear-spreadsheet-vs-app) |
+| C5 | Loadout vs Sortly | loadout-vs-sortly (Loadout thread) | Draft ready PR #189, offered 12-01; spreadsheet comparison already LIVE (camera-gear-spreadsheet-vs-app) |
 
 Later, only after impressions: Handoff vs Silverstack (H12).
 
