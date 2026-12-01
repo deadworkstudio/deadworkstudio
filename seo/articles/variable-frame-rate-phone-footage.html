@@ -1,0 +1,90 @@
+<!--meta
+{
+  "slug": "variable-frame-rate-phone-footage",
+  "status": "live",
+  "product": "stock-shredder",
+  "keyword": "variable frame rate phone footage",
+  "secondary": ["iphone footage audio out of sync premiere", "variable frame rate premiere pro", "convert variable frame rate to constant", "phone video audio drift", "vfr footage stock sites", "iphone auto fps"],
+  "title": "Phone Footage Out of Sync? Fix Variable Frame Rate",
+  "seo_title": "Phone Footage Out of Sync in Premiere? How to Fix Variable Frame Rate (VFR)",
+  "description": "Why iPhone and Android video drifts out of sync or stutters in your editor, how to check if a clip is variable frame rate, and how to fix it in Premiere Pro or by converting to a constant frame rate.",
+  "eyebrow": "Stock Shredder · Editor fixes",
+  "dek": "The audio starts fine and slides out of sync a minute in. The frame rate reads 29.88. That's variable frame rate, and phones record it all the time.",
+  "published": "2026-12-01",
+  "updated": "2026-12-01",
+  "read_minutes": 4,
+  "faq": [
+    ["What is variable frame rate?", "A video whose frame rate changes over time. Each frame can last a slightly different length. Phones, webcams and screen recorders do it to save space or keep up in low light."],
+    ["How do I know if my clip is variable frame rate?", "In Premiere Pro, right-click the clip in the Project panel and choose Properties. It says Variable Frame Rate Detected if it is. MediaInfo shows Frame rate mode: Variable."],
+    ["Why does my iPhone footage go out of sync in Premiere?", "Premiere can drift when it plays variable frame rate video. Adobe added Preserve Audio Sync for this. If that doesn't hold, convert the clip to a constant frame rate before editing."],
+    ["Can I stop my iPhone recording variable frame rate?", "You can turn off Auto FPS (or Auto Low Light FPS) in Settings, Camera, Record Video. That stops the phone dropping to 24 fps in low light. Phone video can still vary a little, so check clips before a big edit."],
+    ["Do stock sites accept variable frame rate clips?", "The sites list fixed frame rates like 23.98, 24, 25, 29.97 and 30. Export phone clips at one of those, at a constant rate, before you upload."]
+  ]
+}
+-->
+
+<div class="g-answer">
+  <p class="mono">The short version</p>
+  <ol>
+    <li>Phones often record variable frame rate (VFR) video.</li>
+    <li>Editors can drift the audio or stutter the picture on it.</li>
+    <li>Check: Premiere's Properties says Variable Frame Rate Detected.</li>
+    <li>Quick fix in Premiere: keep Preserve Audio Sync on.</li>
+    <li>Proper fix: convert to a constant frame rate before you edit.</li>
+  </ol>
+  <p>Exporting for stock? Every site wants a steady, standard frame rate like 24, 25 or 29.97.</p>
+</div>
+
+<h2 id="what">What variable frame rate is.</h2>
+<p>A normal camera records a fixed number of frames every second. A variable frame rate file doesn't. Each frame can last a slightly different length, so the rate drifts up and down through the clip.</p>
+<p>Adobe's own FAQ names the usual sources: smartphones, webcams and screen recorders like OBS. Phones do it to save space and to keep up when the light drops. Apple's iPhone guide says the camera can lower the frame rate to 24 fps in low light with Auto FPS on.</p>
+
+<h2 id="signs">The signs.</h2>
+<ul class="g-list">
+  <li><strong>Audio drifts.</strong> It starts in sync and slides further out the longer the clip runs.</li>
+  <li><strong>Odd frame rate.</strong> The clip reads 29.88 or 59.6 instead of 29.97 or 59.94.</li>
+  <li><strong>Stutter.</strong> Playback or the export skips or repeats frames.</li>
+  <li><strong>Wrong length.</strong> The duration in your editor doesn't match the phone.</li>
+  <li><strong>Proxies don't line up.</strong> Proxies, consolidate and transcode jobs come out of sync.</li>
+</ul>
+
+<h2 id="check">How to check a clip.</h2>
+<ol class="g-steps">
+  <li><strong>Premiere Pro:</strong> right-click the clip in the Project panel and choose Properties. It shows Variable Frame Rate Detected when it is.</li>
+  <li><strong>MediaInfo</strong> (free): open the file, choose View, then Tree. Frame rate mode reads Variable, with the lowest and highest rate.</li>
+  <li><strong>For stock:</strong> drop the clip into the free <a href="../stock-clip-spec-checker/">clip spec checker</a>. It flags a frame rate that changes inside the file, right in your browser.</li>
+</ol>
+
+<h2 id="premiere">The quick fix in Premiere Pro.</h2>
+<p>Adobe added a setting for this. Open the clip in the Source Monitor, then go to the Effect Controls panel. Under MPEG Source settings there are two choices:</p>
+<ul class="g-list">
+  <li><strong>Preserve Audio Sync.</strong> Premiere adds or drops frames to keep the sound in line. It's the default for VFR clips with audio. Motion can look a little less smooth.</li>
+  <li><strong>Smooth Video Motion.</strong> Every frame plays, but nothing holds the sync. Fine for clips with no sound.</li>
+</ul>
+<p>Adobe's FAQ says this doesn't always hold when the rate swings a lot. Then, and before any proxy or transcode work, convert the clip first.</p>
+<p>Adobe is also testing new VFR handling for MP4 and MOV in the Premiere beta, aimed at phone and screen recordings. Until it ships, converting is the safe route.</p>
+
+<h2 id="convert">The proper fix: convert to a constant frame rate.</h2>
+<ol class="g-steps">
+  <li><strong>Pick the rate.</strong> Use the standard rate nearest what the phone shot: 29.97 for most phone video, 24 or 25 if you set it, 59.94 for 60.</li>
+  <li><strong>Convert.</strong> Adobe Media Encoder can do some files. Adobe's FAQ points to Shutter Encoder or HandBrake for the ones it can't import.</li>
+  <li><strong>Set it to constant.</strong> Choose the constant frame rate option and the rate from step 1. Use ProRes or a high bitrate if you'll grade.</li>
+  <li><strong>Edit the new files.</strong> Relink to the converted clips and keep the originals.</li>
+</ol>
+
+<h2 id="phone">Stop it on the next shoot.</h2>
+<ul class="g-list">
+  <li><strong>iPhone:</strong> Settings, Camera, Record Video. Turn off Auto FPS, or Auto Low Light FPS on some models, so the phone doesn't drop to 24 fps in low light.</li>
+  <li><strong>Pick one rate</strong> and stick to it for the whole shoot.</li>
+  <li><strong>Check one clip</strong> before a big edit, using Properties or MediaInfo.</li>
+</ul>
+<p class="g-source">Sources: <a href="https://community.adobe.com/t5/premiere-pro-discussions/faq-how-to-work-with-variable-frame-rate-vfr-media-in-premiere-pro/td-p/10348229" rel="noopener">Adobe FAQ on variable frame rate in Premiere Pro</a>, <a href="https://community.adobe.com/announcements-732/now-in-beta-improved-variable-frame-rate-vfr-handling-for-mp4-mpeg-quicktime-1643696" rel="noopener">Adobe on improved VFR handling (beta)</a>, <a href="https://support.apple.com/guide/iphone/change-video-recording-settings-iphc1827d32f/ios" rel="noopener">Apple iPhone video recording settings</a>. Checked November 2026.</p>
+
+<h2 id="stock">Phone footage for stock.</h2>
+<p>Phone clips sell, but the stock sites list fixed rates: 23.98, 24, 25, 29.97, 30, 50, 59.94 and 60 on all of them. A clip that changes rate inside the file is the kind that gets sent back. Full lists are in <a href="../stock-footage-requirements-adobe-pond5-shutterstock/">the requirements for Adobe Stock, Pond5 and Shutterstock</a>, and the other common reasons are in <a href="../stock-footage-rejection-reasons/">why stock footage gets rejected</a>.</p>
+<p>Point <a href="../../products/stock-shredder/?ref=guide&amp;utm_campaign=variable-frame-rate-phone-footage" data-cta="body">Stock Shredder</a> at a folder of phone footage on your Mac or Windows computer. It finds the usable shots, trims them, grades them, and writes every clip it exports at a constant frame rate, with a name and keywords ready. Wrong frame rates are flagged before you upload.</p>
+<figure class="g-figure">
+  <img src="../../assets/img/products/stock-shredder/review-light.jpg" alt="Stock Shredder review screen with trimmed clips ready to approve" width="2000" height="1278" loading="lazy" decoding="async" />
+  <figcaption>Review screen. Approve, deny and trim from the keyboard.</figcaption>
+</figure>
+<p>Shooting on a real camera too? See the notes for <a href="../sony-slog3-stock-footage/">Sony FX3 and FX6</a>. If an export looks washed out in QuickTime, the <a href="../video-gamma-shift-checker/">gamma shift checker</a> shows why.</p>
