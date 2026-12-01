@@ -247,7 +247,7 @@ Asked via the 2027 plan thread (Daniel shared ChatGPT's growth ideas, 11-30). Ho
 | # | Comparison | Slug | Status |
 | --- | --- | --- | --- |
 | C1 | Stock Shredder vs Xpiks | xpiks-alternative | Draft ready, rechecked 12-01, offered 12-01 |
-| C2 | Stock Shredder vs keywording/submit tools (StockSubmitter) | stocksubmitter-alternative | To draft NEXT (12-01) |
+| C2 | Stock Shredder vs keywording/submit tools (StockSubmitter) | stocksubmitter-alternative | Draft ready 12-01 (stocksubmitter.com checked 12-01) |
 | C3 | Handoff vs ShotPut Pro | shotput-pro-alternative | = H6, Draft ready 12-01 (Imagine Products pages checked 12-01), offered 12-01 |
 | C4 | Handoff vs Hedge / OffShoot | offshoot-alternative | = H7, To draft (check Hedge vs OffShoot naming on their site) |
 | C5 | Loadout vs Sortly | loadout-vs-sortly (Loadout thread) | Draft ready PR #189, offered 12-01; spreadsheet comparison already LIVE (camera-gear-spreadsheet-vs-app) |
