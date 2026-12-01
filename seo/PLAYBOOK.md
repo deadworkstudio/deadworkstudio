@@ -240,15 +240,17 @@ Handoff is not out yet (site status PROCESSING). Guides use the "Notify me at la
 
 ## Comparison pages (2027 plan, 11-30: 5 honest comparisons first)
 
+**TOP OF THE QUEUE (12-01):** the daily run drafts these BEFORE any other SS or Handoff row until C1-C4 are drafted: Stock Shredder first (C1, C2), then Handoff (C3, C4), then Loadout (C5, Loadout thread). Reason: a SaaS founder Daniel shared (r/SaaS, $40k MRR) got most signups from "tool A vs tool B" and "alternative to X" searches. Each page gets an "alternative to X" title where it fits (e.g. "Xpiks Alternative for Video: ...").
+
 Asked via the 2027 plan thread (Daniel shared ChatGPT's growth ideas, 11-30). Honest comparisons only: every claim about another product checked that day on its own public pages, linked, with the month. Say where the other tool is the better pick. Same go-live rules. Add more only after these 5 get Search Console impressions.
 
 | # | Comparison | Slug | Status |
 | --- | --- | --- | --- |
 | C1 | Stock Shredder vs Xpiks | xpiks-alternative | Draft ready (Daily queue row 9) |
-| C2 | Stock Shredder vs keywording/submit tools (StockSubmitter) | stocksubmitter-alternative | To draft |
+| C2 | Stock Shredder vs keywording/submit tools (StockSubmitter) | stocksubmitter-alternative | To draft NEXT (12-01) |
 | C3 | Handoff vs ShotPut Pro | shotput-pro-alternative | = H6, To draft |
 | C4 | Handoff vs Hedge / OffShoot | offshoot-alternative | = H7, To draft (check Hedge vs OffShoot naming on their site) |
-| C5 | Loadout vs Sortly | (Loadout thread) | Asked Loadout thread 11-30; spreadsheet comparison already LIVE (camera-gear-spreadsheet-vs-app) |
+| C5 | Loadout vs Sortly | loadout-vs-sortly (Loadout thread) | Loadout thread drafting 12-01 for the 11:19 offer; spreadsheet comparison already LIVE (camera-gear-spreadsheet-vs-app) |
 
 Later, only after impressions: Handoff vs Silverstack (H12).
 
