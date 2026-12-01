@@ -1740,6 +1740,17 @@
   "You're on the list. One email when Android is out.": "你已加入名单。Android 版上线时只发一封邮件。",
   "Less than a month of Loadout. Worth a look anyway: it checks every item, every time.": "不到 Loadout 一个月的费用。不过还是值得一试：每次都检查每一件。",
   "That is <strong>{months} months</strong> of the monthly plan, or <strong>{years} years</strong> of the yearly plan.": "相当于月付方案 <strong>{months} 个月</strong>，或年付方案 <strong>{years} 年</strong>。",
-  "Saves about {hours} hours a month": "每月节省约 {hours} 小时"
+  "Saves about {hours} hours a month": "每月节省约 {hours} 小时",
+  "We sent your activation key to {email}. Your 7 days and 100 clips start when you first sign in on your computer.": "我们已将激活密钥发送到 {email}。你的 7 天和 100 个片段从你第一次在电脑上登录时开始计算。",
+  "When will you be at your computer?": "你什么时候会在电脑前？",
+  "We'll email you the link then.": "我们会在那时把链接发到你的邮箱。",
+  "Tonight, 7 PM": "今晚 19:00",
+  "Tomorrow, 9 AM": "明天 9:00",
+  "Tomorrow, 12 PM": "明天 12:00",
+  "Pick a time": "选择时间",
+  "Set": "确定",
+  "Pick a time in the next 7 days.": "请选择未来 7 天内的时间。",
+  "Could not save. Use the link in your email instead.": "无法保存。请改用邮件里的链接。",
+  "Done. We'll email the link {day} at {time}.": "好了。我们会在{day} {time}把链接发给你。"
  }
 }
