@@ -749,3 +749,10 @@ a.mm-plate[href$="handoff/"] .mega-menu-card-logo { height: clamp(70px, 7vw, 120
   .nav-tabs { display: grid; grid-template-columns: 1fr 1fr; width: 100%; gap: 0; }
   .nav-tab { display: flex; justify-content: center; }
 }
+
+/* Hero "Wall": two tall squeezed lines stretched to the same full width.
+   --n is each line's natural Anton width in em, so the line lands exactly on --hw. */
+.hero-title.hero-wall { --hw: min(100vw - 96px, 1800px); --sq: .74; width: var(--hw); margin-inline: auto; }
+.hero-wall .hero-line { width: var(--hw); font-size: calc(var(--hw) / (var(--n) * var(--sq))); line-height: .9; text-align: left; }
+.hero-wall .hero-sq { display: block; width: max-content; white-space: nowrap; transform: scaleX(var(--sq)); transform-origin: left center; }
+@media (max-width: 899px) { .hero-title.hero-wall { --hw: calc(100vw - 40px); } }
