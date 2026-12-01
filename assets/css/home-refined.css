@@ -758,3 +758,19 @@ a.mm-plate[href$="handoff/"] .mega-menu-card-logo { height: clamp(70px, 7vw, 120
 @media (max-width: 899px) { .hero-title.hero-wall { --hw: calc((100vw - 40px) * .93); } }
 .hero-wall + .hero-lede { font-size: clamp(19px, 1.6vw, 24px); }
 .hero-wall + .hero-lede span { display: block; text-wrap: balance; }
+.hero-wall + .hero-lede .lede-short { display: none; }
+
+/* Phones (Daniel 12-1): a shorter, lighter subheadline, and the four tabs as one even
+   hairline plate (equal cells, centred labels) instead of a loose, ragged 2 x 2. */
+@media (max-width: 719px) {
+  .hero-wall + .hero-lede { font-size: 16px; line-height: 1.5; margin-top: 22px; color: var(--bone-body); }
+  .hero-wall + .hero-lede .lede-long { display: none; }
+  .hero-wall + .hero-lede .lede-short { display: block; }
+  .screen--hero .poster-head { row-gap: 0; }
+  .screen--hero .poster-brand { margin-bottom: 14px; }
+  .screen--hero .nav-tabs { border-top: 1px solid rgba(230, 224, 211, .22); }
+  .screen--hero .nav-tabs--post { border-bottom: 1px solid rgba(230, 224, 211, .22); }
+  .screen--hero .nav-tab + .nav-tab { border-left: 1px solid rgba(230, 224, 211, .22); }
+  .screen--hero .nav-tab-trigger::after { background: none; }
+  .screen--hero .nav-tab-trigger { width: 100%; justify-content: center; min-height: 42px; padding: 0 4px; font-size: 10px; letter-spacing: .16em; }
+}
