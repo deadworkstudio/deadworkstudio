@@ -262,6 +262,29 @@ General filmmaker and editor problems, where a DEADWORK tool fits naturally. Rea
 |---|---|---|---|---|
 | F1 | how to sort hours of raw footage fast / organize client footage for editing (Reddit post Daniel shared: an editor with 26 hours of unsorted client footage from main cam, side cams and drone, and one week to cut a vlog) | sort-raw-footage-fast | Stock Shredder (finding usable moments) + Handoff (offload and organize) | To draft |
 
+**Daniel's list (12-01, ideas from ChatGPT):** "keep ideas but remove scene lock production connection for now". Rows below keep his order. Titles say "team" (wording rule); the target search keeps the words people type. Build on the real facts in his No Film School and Raindance articles (memory daniel-published-articles) and cite them; never invent. Before drafting a Set Control row, check Set Control has a guide CTA in seo/build.py (waitlist, like Handoff's launch list). Rows marked "—" need a product that truly fits, chosen at draft time, or Daniel's OK to run without one.
+
+| # | Title | Target search | Slug | Product | Status |
+|---|---|---|---|---|---|
+| F2 | How to Make an Independent Short Film | how to make a short film | make-a-short-film | All products | To draft |
+| F3 | How to Create a Film Pitch Deck | film pitch deck | film-pitch-deck | — (was Scene Lock) | To draft |
+| F4 | Free Film Pitch Deck Template | film pitch deck template | film-pitch-deck-template | — (was Scene Lock) | To draft |
+| F5 | How to Find Film Locations on a Budget | film location scouting | find-film-locations-budget | — (was Scene Lock) | To draft |
+| F6 | How to Get Permission to Film at a Location | filming location permission | film-location-permission | Set Control | To draft |
+| F7 | How to Find Actors for an Independent Film | short film casting | find-actors-indie-film | — (was Scene Lock) | To draft |
+| F8 | How to Build a Film Team | how to find film crew | build-a-film-team | Set Control | To draft |
+| F9 | How to Create a Film Production Schedule | film production schedule | film-production-schedule | Set Control | To draft |
+| F10 | How to Manage a Film Team | film crew management | manage-a-film-team | Set Control | To draft |
+| F11 | How to Communicate With Your Film Team | film production communication | film-team-communication | Set Control | To draft |
+| F12 | How to Find Affordable Movie Props | low-budget film props | affordable-movie-props | — | To draft |
+| F13 | How to Keep Morale High on a Film Set | film set management | film-set-morale | Set Control | To draft |
+| F14 | How to Prepare for Your First Day of Filming | pre-production checklist | first-day-of-filming | Loadout | To draft |
+| F15 | How to Manage a Remote Post-Production Team | post-production management | remote-post-production-team | — | To draft |
+| F16 | How to Make an Expensive-Looking Film on a Small Budget | low-budget filmmaking | expensive-looking-film-small-budget | — | To draft |
+| F17 | How to Rehearse Actors Before Production | film rehearsals | rehearse-actors | — (was Scene Lock) | To draft |
+| F18 | How to Overcome Rejection as a Filmmaker | filmmaking advice | overcome-rejection-filmmaker | — | To draft |
+| F19 | How to Turn Your Passion Project Into a Reality | independent filmmaking | passion-project-film | — | To draft |
+
 ## Freelance articles (Daniel 11-27: one a week)
 
 Built from Daniel's own topics, words or voice memo. Never invent his stories. Waiting on his list.
