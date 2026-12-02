@@ -1,0 +1,244 @@
+<!doctype html>
+<html lang="en" data-product="stock-shredder">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<meta name="theme-color" content="#F4F1EA" />
+
+<title>Media Offline in Premiere Pro or Final Cut Pro? How to Relink Your Footage | DEADWORK</title>
+<meta name="description" content="Why footage goes offline after you move, rename or unplug a drive, and how to relink it in Premiere Pro and Final Cut Pro. Plus a folder setup that stops it happening on the next project." />
+<link rel="canonical" href="https://deadworkstudio.com/guides/media-offline-relink/" />
+<meta property="og:type" content="article" />
+<meta property="og:url" content="https://deadworkstudio.com/guides/media-offline-relink/" />
+<meta property="og:title" content="Media Offline in Premiere Pro or Final Cut Pro? How to Relink Your Footage" />
+<meta property="og:description" content="Why footage goes offline after you move, rename or unplug a drive, and how to relink it in Premiere Pro and Final Cut Pro. Plus a folder setup that stops it happening on the next project." />
+<meta property="og:image" content="https://deadworkstudio.com/assets/img/brand/share-stock-shredder.jpg" />
+<meta property="og:image:width" content="1200" />
+<meta property="og:image:height" content="630" />
+<meta property="og:site_name" content="DEADWORK" />
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:title" content="Media Offline in Premiere Pro or Final Cut Pro? How to Relink Your Footage" />
+<meta name="twitter:description" content="Why footage goes offline after you move, rename or unplug a drive, and how to relink it in Premiere Pro and Final Cut Pro. Plus a folder setup that stops it happening on the next project." />
+<meta name="twitter:image" content="https://deadworkstudio.com/assets/img/brand/share-stock-shredder.jpg" />
+<link rel="icon" href="../../assets/img/brand/favicon.png" type="image/png" />
+<link rel="apple-touch-icon" href="../../assets/img/brand/apple-touch-icon.png" />
+<link rel="preload" href="../../assets/fonts/archivo-variable.woff2" as="font" type="font/woff2" crossorigin />
+<link rel="stylesheet" href="../../assets/css/buttons.css?v=20261027a" />
+<link rel="stylesheet" href="../../assets/css/ss-page.css?v=20261126pb" />
+<link rel="stylesheet" href="../../assets/css/nav-v2.css?v=20261126a" />
+<link rel="stylesheet" href="../../assets/css/guide.css?v=20261129a" />
+<!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "d02ee5ff4dd84531b48aa1da2c7b63a9"}'></script><!-- End Cloudflare Web Analytics -->
+<script type="application/ld+json">[{"@context": "https://schema.org", "@type": "Article", "headline": "Media Offline? How to Relink Footage", "description": "Why footage goes offline after you move, rename or unplug a drive, and how to relink it in Premiere Pro and Final Cut Pro. Plus a folder setup that stops it happening on the next project.", "datePublished": "2026-12-01", "dateModified": "2026-12-01", "author": {"@type": "Organization", "name": "DEADWORK STUDIO", "url": "https://deadworkstudio.com"}, "publisher": {"@type": "Organization", "name": "DEADWORK STUDIO", "url": "https://deadworkstudio.com"}, "mainEntityOfPage": "https://deadworkstudio.com/guides/media-offline-relink/", "image": "https://deadworkstudio.com/assets/img/brand/share-stock-shredder.jpg"}, {"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Why does Premiere Pro say media offline?", "acceptedAnswer": {"@type": "Answer", "text": "The project stores the path to each file. If the file was moved, renamed or its drive isn't plugged in, Premiere can't find it at that path and marks it offline. The footage itself is usually fine."}}, {"@type": "Question", "name": "How do I relink media in Premiere Pro?", "acceptedAnswer": {"@type": "Answer", "text": "Select the offline clips in the Project panel and choose File, Link Media. Pick what to match on, such as File Name, then click Locate and find one of the files."}}, {"@type": "Question", "name": "How do I relink missing files in Final Cut Pro?", "acceptedAnswer": {"@type": "Answer", "text": "Select the clips, project or event, then choose File, Relink Files, Original Media. Click Locate All, find one of the files, then click Relink Files. Final Cut Pro says this can't be undone."}}, {"@type": "Question", "name": "I converted my footage to MP4. Why won't it relink?", "acceptedAnswer": {"@type": "Answer", "text": "Premiere matches on the file extension by default. Adobe says to uncheck File Extension under Match File Properties so it can link to the converted files."}}, {"@type": "Question", "name": "How do I stop media going offline?", "acceptedAnswer": {"@type": "Answer", "text": "Keep the media in a folder next to the project file, don't rename files after you import them, and plug in the drive before you open the project. Premiere searches the project's folder and the one above it first."}}]}]</script>
+</head>
+<body class="ss guide">
+<div class="g-progress" aria-hidden="true"><span></span></div>
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="poster-head" data-sh>
+    <span class="poster-meta-left">06 Tools</span>
+    <nav class="nav-tabs nav-tabs--pre" aria-label="Pre-production and production tools">
+      <div class="nav-tab" data-nav-tab>
+        <button class="nav-tab-trigger" type="button" aria-expanded="false" aria-controls="mega-menu" data-nav-trigger data-mega-group="pre">Pre-Production</button>
+      </div>
+      <div class="nav-tab" data-nav-tab>
+        <button class="nav-tab-trigger" type="button" aria-expanded="false" aria-controls="mega-menu" data-nav-trigger data-mega-group="production">Production</button>
+      </div>
+    </nav>
+
+    <p class="poster-brand"><a href="../../home/"><img src="../../assets/img/brand/deadwork-wordmark-black-nr.webp" alt="DEADWORK" width="1854" height="394"></a></p>
+
+    <nav class="nav-tabs nav-tabs--post" aria-label="Post-production and studio">
+      <div class="nav-tab" data-nav-tab>
+        <button class="nav-tab-trigger" type="button" aria-expanded="false" aria-controls="mega-menu" data-nav-trigger data-mega-group="post">Post-Production</button>
+      </div>
+      <div class="nav-tab" data-nav-tab>
+        <a class="nav-tab-trigger" href="../../studio/">Studio</a>
+      </div>
+    </nav>
+    <span class="poster-meta-right">Est. Los Angeles</span>
+
+    <div class="mega-menu" id="mega-menu" data-mega-menu>
+        <div class="mega-menu-group" data-mega-group="pre">
+          <p class="mega-menu-eyebrow">I · Pre-Production</p>
+          <div class="mega-menu-cards">
+            <a class="mega-menu-card mm-plate" href="../../products/scene-lock/"><span class="mega-menu-card-img mm-plate-box mm-split"><span class="mms-img" aria-hidden="true"><img src="../../assets/img/nav/split-scene-lock.webp" alt="" decoding="async" fetchpriority="low" loading="lazy" /></span><span class="mms-tag" aria-hidden="true">Scene Lock</span><span class="mms-txt" aria-hidden="true"><span class="mms-sm">Plan. Shoot.</span><span class="mms-big" style="--w:2.872">Locked.</span></span></span><span class="mega-menu-card-caption"><span class="mega-menu-card-name">Scene Lock</span><span class="mega-menu-card-desc">Plan smarter. Execute better.</span><span class="mega-menu-card-about">Storyboards, shot lists and the schedule in one place.</span><span class="mm-meta"><span class="badge badge-dev"><span class="badge-icon"></span>IN DEVELOPMENT</span><span class="mm-dot">·</span><span class="mm-platform">Mac, iPhone &amp; Android</span></span></span></a>
+            <a class="mega-menu-card mm-plate" href="../../products/set-control/"><span class="mega-menu-card-img mm-plate-box mm-split"><span class="mms-img" aria-hidden="true"><img src="../../assets/img/nav/split-set-control.webp" alt="" decoding="async" fetchpriority="low" loading="lazy" /></span><span class="mms-tag" aria-hidden="true">Set Control</span><span class="mms-txt" aria-hidden="true"><span class="mms-sm">Sent. Seen.</span><span class="mms-big" style="--w:4.237">Confirmed.</span></span></span><span class="mega-menu-card-caption"><span class="mega-menu-card-name">Set Control</span><span class="mega-menu-card-desc">Every team member. Every detail. In sync.</span><span class="mega-menu-card-about">Call sheets and every change, sent to the whole team.</span><span class="mm-meta"><span class="badge badge-dev"><span class="badge-icon"></span>IN DEVELOPMENT</span><span class="mm-dot">·</span><span class="mm-platform">Mac, iPhone &amp; Android</span></span></span></a>
+          </div>
+        </div>
+        <div class="mega-menu-group" data-mega-group="production">
+          <p class="mega-menu-eyebrow">II · Production</p>
+          <div class="mega-menu-cards">
+            <a class="mega-menu-card mm-plate" href="../../products/loadout/"><span class="mega-menu-card-img mm-plate-box mm-split"><span class="mms-img" aria-hidden="true"><img src="../../assets/img/nav/split-loadout.webp" alt="" decoding="async" fetchpriority="low" loading="lazy" /></span><span class="mms-tag" aria-hidden="true">Loadout</span><span class="mms-txt" aria-hidden="true"><span class="mms-sm">Pack. Scan.</span><span class="mms-big" style="--w:4.374">Accounted.</span></span></span><span class="mega-menu-card-caption"><span class="mega-menu-card-name">Loadout</span><span class="mega-menu-card-desc">Never leave gear behind.</span><span class="mega-menu-card-about">Pan your phone across a packed case and see what's missing.</span><span class="mm-meta"><span class="badge badge-live"><span class="badge-icon badge-icon--filled"></span>LIVE</span><span class="mm-dot">·</span><span class="mm-platform">iPhone &middot; Android coming soon</span></span></span></a>
+            <a class="mega-menu-card mm-plate" href="../../products/handoff/"><span class="mega-menu-card-img mm-plate-box mm-split"><span class="mms-img" aria-hidden="true"><img src="../../assets/img/nav/split-handoff.webp" alt="" decoding="async" fetchpriority="low" loading="lazy" /></span><span class="mms-tag" aria-hidden="true">Handoff</span><span class="mms-txt" aria-hidden="true"><span class="mms-sm">Copy. Check.</span><span class="mms-big" style="--w:1.885">Safe.</span></span></span><span class="mega-menu-card-caption"><span class="mega-menu-card-name">Handoff</span><span class="mega-menu-card-desc">Every file. Verified.</span><span class="mega-menu-card-about">Copies your cards and turns green when they're safe to format.</span><span class="mm-meta"><span class="badge badge-dev"><span class="badge-icon"></span>PROCESSING</span><span class="mm-dot">·</span><span class="mm-platform">Mac, iPhone &amp; Android</span></span></span></a>
+          </div>
+        </div>
+        <div class="mega-menu-group" data-mega-group="post">
+          <p class="mega-menu-eyebrow">III · Post</p>
+          <div class="mega-menu-cards">
+            <a class="mega-menu-card mm-plate" href="../../products/sound-driver/"><span class="mega-menu-card-img mm-plate-box mm-split"><span class="mms-img" aria-hidden="true"><img src="../../assets/img/nav/split-sound-driver.webp" alt="" decoding="async" fetchpriority="low" loading="lazy" /></span><span class="mms-tag" aria-hidden="true">Sound Driver</span><span class="mms-txt" aria-hidden="true"><span class="mms-sm">Drop. Place.</span><span class="mms-big" style="--w:1.8">Play.</span></span></span><span class="mega-menu-card-caption"><span class="mega-menu-card-name">Sound Driver</span><span class="mega-menu-card-desc">Real artists. Real sounds.</span><span class="mega-menu-card-about">Places sound on your edit from our own recorded library.</span><span class="mm-meta"><span class="badge badge-dev"><span class="badge-icon"></span>IN DEVELOPMENT</span><span class="mm-dot">·</span><span class="mm-platform">Mac &amp; Windows</span></span></span></a>
+            <a class="mega-menu-card mm-plate" href="../../products/stock-shredder/" aria-current="true"><span class="mega-menu-card-img mm-plate-box mm-split"><span class="mms-img" aria-hidden="true"><img src="../../assets/img/nav/split-stock-shredder.webp" alt="" decoding="async" fetchpriority="low" loading="lazy" /></span><span class="mms-tag" aria-hidden="true">Stock Shredder</span><span class="mms-txt" aria-hidden="true"><span class="mms-sm">Import. Find.</span><span class="mms-big" style="--w:2.872">Export.</span></span></span><span class="mega-menu-card-caption"><span class="mega-menu-card-name">Stock Shredder</span><span class="mega-menu-card-desc">Raw footage into stock-ready clips.</span><span class="mega-menu-card-about">Finds the usable shots in footage and exports stock-ready clips.</span><span class="mm-meta"><span class="badge badge-live"><span class="badge-icon badge-icon--filled"></span>LIVE</span><span class="mm-dot">·</span><span class="mm-platform">Mac &amp; Windows</span></span></span></a>
+          </div>
+        </div>
+    </div>
+</header>
+
+<main id="main" class="g-main">
+  <article class="g-article">
+    <header class="g-head">
+      <p class="mono g-eyebrow">Stock Shredder · Editor fixes</p>
+      <h1 class="g-title">Media Offline? How to Relink Footage</h1>
+      <p class="g-dek">You open the project and the timeline is red. The footage is fine. The editor just lost track of where it went.</p>
+      <p class="mono g-byline">BY THE DEADWORK TEAM <span aria-hidden="true">&middot;</span> UPDATED DEC 1, 2026 <span aria-hidden="true">&middot;</span> 4 MIN READ</p>
+      <p class="g-head-cta"><a class="pill pill-solid" href="../../products/stock-shredder/?code=SHRED&amp;ref=guide&amp;utm_campaign=media-offline-relink#trial" data-cta="top">Start with 100 free clips</a></p>
+    </header>
+
+    <figure class="g-cover">
+      <img src="../../assets/img/guides/ss-import-light.webp" alt="Stock Shredder import screen, ready for a folder of raw footage" width="1440" height="720" fetchpriority="high" decoding="async" />
+    </figure>
+    <nav class="g-toc" aria-labelledby="toc">
+      <p class="mono" id="toc">In this guide</p>
+      <ol>
+        <li><a href="#why">Why footage goes offline</a></li>
+        <li><a href="#premiere">Relink in Premiere Pro</a></li>
+        <li><a href="#fcp">Relink in Final Cut Pro</a></li>
+        <li><a href="#prevent">Stop it on the next project</a></li>
+        <li><a href="#stock">Old projects, new life as stock</a></li>
+      </ol>
+    </nav>
+
+    <div class="g-body">
+<div class="g-answer">
+  <p class="mono">The short version</p>
+  <ol>
+    <li>Offline means the editor lost the file's path, not that the file is gone.</li>
+    <li>Plug in the drive first. That fixes a lot of it.</li>
+    <li>Premiere: File, Link Media, then Locate.</li>
+    <li>Final Cut Pro: File, Relink Files, Original Media.</li>
+    <li>Next time: keep media next to the project and don't rename after import.</li>
+  </ol>
+</div>
+
+<h2 id="why">Why footage goes offline.</h2>
+<p>A project doesn't hold your footage. It holds the path to each file. When that path stops working, the clip goes offline. Final Cut Pro shows it as red frames with yellow warning triangles.</p>
+<p>Adobe and Apple list the same causes:</p>
+<ul class="g-list">
+  <li><strong>The drive isn't connected.</strong> Plug it in and reopen the project.</li>
+  <li><strong>Files or folders were renamed</strong> after you imported them.</li>
+  <li><strong>The folder layout changed.</strong> Media moved somewhere that isn't near the project anymore.</li>
+  <li><strong>The format changed.</strong> You converted the .mov files to .mp4, or swapped in color-corrected versions.</li>
+</ul>
+
+<h2 id="premiere">Relink in Premiere Pro.</h2>
+<p>Premiere tries first on its own. It checks the file's current path and up to two older paths, then searches the folder the project is in, then the folder above that. If that all fails, it opens Link Media.</p>
+<ol class="g-steps">
+  <li><strong>Select</strong> the offline clips in the Project panel.</li>
+  <li><strong>Choose</strong> File, Link Media.</li>
+  <li><strong>Pick what to match.</strong> Under Match File Properties, File Name is usually enough. The choice should pick out each file on its own.</li>
+  <li><strong>Converted the files?</strong> Uncheck File Extension so a .mov can link to the new .mp4.</li>
+  <li><strong>Click Locate</strong> and find one of the missing files. The Last Path line shows where it used to be.</li>
+</ol>
+<p>Prefer your computer's own file browser? Turn off Use Media Browser to locate files in the Link Media box.</p>
+<p>On Windows with network storage, Adobe says to map a drive letter instead of a \\server path, and to use the same letter on every computer.</p>
+
+<h2 id="fcp">Relink in Final Cut Pro.</h2>
+<ol class="g-steps">
+  <li><strong>Select</strong> the missing clips, the project, or a whole event or library.</li>
+  <li><strong>Choose</strong> File, Relink Files, Original Media. For proxies, choose Proxy Media.</li>
+  <li><strong>Click Locate All</strong> and pick one of the files, or the folder it's in.</li>
+  <li><strong>Check the matches.</strong> Final Cut Pro shows how many files matched. Delete any wrong match from the list.</li>
+  <li><strong>Click Relink Files.</strong></li>
+</ol>
+<p>Apple notes the new files must have the same frame rate, the same media type and similar audio channels, and that Relink Files can't be undone.</p>
+<p class="g-source">Sources: <a href="https://helpx.adobe.com/premiere/desktop/organize-media/file-organization/relink-offline-media-automatically.html" rel="noopener">Adobe, how Premiere relinks media</a>, <a href="https://helpx.adobe.com/premiere/desktop/organize-media/file-organization/locate-and-link-offline-files.html" rel="noopener">Adobe, link offline files</a>, <a href="https://helpx.adobe.com/premiere/desktop/organize-media/file-organization/manually-locate-and-relink-offline-media.html" rel="noopener">Adobe, manually relink</a>, <a href="https://support.apple.com/guide/final-cut-pro/relink-clips-to-media-files-ver26f5c8c9/mac" rel="noopener">Apple, relink clips in Final Cut Pro</a>. Checked December 2026.</p>
+
+<h2 id="prevent">Stop it on the next project.</h2>
+<ul class="g-list">
+  <li><strong>One project folder.</strong> Put the project file and a media folder side by side. Premiere looks there first, so moving the whole folder to another drive keeps everything linked.</li>
+  <li><strong>Name before you import.</strong> Rename cards and clips first, never after.</li>
+  <li><strong>Move whole folders,</strong> not single files, and keep the layout inside the same.</li>
+  <li><strong>Copy cards properly.</strong> Two copies, checked, before the card is wiped. See <a href="../offload-camera-cards/">how to offload camera cards</a>.</li>
+  <li><strong>Keep converted files apart.</strong> A separate folder for converted footage, like the steady frame rate copies from <a href="../variable-frame-rate-phone-footage/">fixing variable frame rate phone footage</a>.</li>
+</ul>
+
+<h2 id="stock">Old projects, new life as stock.</h2>
+<p>Offline media usually shows up when you open an old project from an old drive. If the footage is still good, there may be stock clips in it. <a href="../sell-old-footage-archive/">How to sell an old footage archive</a> covers what sells.</p>
+<p>You don't need the old project for it. Point <a href="../../products/stock-shredder/?ref=guide&amp;utm_campaign=media-offline-relink" data-cta="body">Stock Shredder</a> at the raw footage folder on your Mac or Windows computer. It finds the usable shots, trims and grades them, and exports each one as its own file with a name and keywords, with no timeline to relink.</p>
+<figure class="g-figure">
+  <img src="../../assets/img/products/stock-shredder/review-light.jpg" alt="Stock Shredder review screen with trimmed clips ready to approve" width="2000" height="1278" loading="lazy" decoding="async" />
+  <figcaption>Review screen. Approve, deny and trim from the keyboard.</figcaption>
+</figure>
+<p>Deciding where that archive should live? The <a href="../footage-archive-cost-calculator/">footage archive cost calculator</a> compares drives, LTO tape and cloud over the years.</p>
+    </div>
+
+    <aside class="g-tools" aria-labelledby="free-tools">
+      <p class="mono" id="free-tools">Free tools</p>
+      <ul>
+        <li><a href="../footage-archive-cost-calculator/" data-tool="footage-archive-cost-calculator"><strong>Footage Archive Cost Calculator</strong><span>Compare hard drives, LTO tape and cloud storage for your footage over 5, 10 or 20 years, with drive replacements and tape moves counted.</span><em class="mono">Open <i aria-hidden="true">&rarr;</i></em></a></li>
+        <li><a href="../stock-clip-spec-checker/" data-tool="stock-clip-spec-checker"><strong>Stock Clip Spec Checker</strong><span>Drop in a clip. See its length, size, frame rate and codec, and whether Adobe Stock, Pond5, Shutterstock and Storyblocks would take it.</span><em class="mono">Open <i aria-hidden="true">&rarr;</i></em></a></li>
+      </ul>
+    </aside>
+    <aside class="g-note">
+      <p class="mono">From the team</p>
+      <p>We're DEADWORK STUDIO, the team behind Stock Shredder. Our timings come from our own tests on real footage, and site rules come from each site's own pages. See something out of date? Email <a href="mailto:deadworkstudio@gmail.com">deadworkstudio@gmail.com</a> and we'll fix it.</p>
+    </aside>
+
+    <aside class="g-cta" aria-label="Start with 100 free clips">
+      <p class="mono">Launch offer · Code SHRED</p>
+      <h2>Try it on your own archive.</h2>
+      <p>100 free clips. 7 days to use them. Keywords included. Mac and Windows.</p>
+      <p><a class="pill pill-solid" href="../../products/stock-shredder/?code=SHRED&amp;ref=guide&amp;utm_campaign=media-offline-relink#trial" data-cta="end">Start with 100 free clips</a></p>
+      <p class="g-cta-note">No card needed, just your name and email. Start any time before December 31, 2026.</p>
+    </aside>
+
+    <nav class="g-more" aria-labelledby="keep-reading">
+      <h2 id="keep-reading">Keep reading</h2>
+      <ul>
+        <li><a href="../premiere-pro-batch-export-stock/" data-related="premiere-pro-batch-export-stock"><img src="../../assets/img/guides/ss-review-mac-card.webp" alt="" width="640" height="401" loading="lazy" decoding="async" /><span class="mono">For Premiere Pro users <i aria-hidden="true">&middot;</i> <em>6 min</em></span><strong>Stock Shredder vs Manual Editing in Premiere Pro</strong><span class="g-more-dek">Premiere is a great editor. Exporting 300 selects as 300 separate graded files is not what it was built for. Here&#x27;s how to do it, and the faster way.</span><span class="g-more-go mono">Read <i aria-hidden="true">&rarr;</i></span></a></li>
+        <li><a href="../variable-frame-rate-phone-footage/" data-related="variable-frame-rate-phone-footage"><img src="../../assets/img/guides/ss-review-forest-card.webp" alt="" width="640" height="401" loading="lazy" decoding="async" /><span class="mono">Editor fixes <i aria-hidden="true">&middot;</i> <em>4 min</em></span><strong>Phone Footage Out of Sync? Fix Variable Frame Rate</strong><span class="g-more-dek">The audio starts fine and slides out of sync a minute in. The frame rate reads 29.88. That&#x27;s variable frame rate, and phones record it all the time.</span><span class="g-more-go mono">Read <i aria-hidden="true">&rarr;</i></span></a></li>
+        <li><a href="../automatic-stock-footage-clipping/" data-related="automatic-stock-footage-clipping"><img src="../../assets/img/guides/ss-review-dark-card.webp" alt="" width="640" height="401" loading="lazy" decoding="async" /><span class="mono">Automatic clipping <i aria-hidden="true">&middot;</i> <em>5 min</em></span><strong>Automatic Clipping Software for Stock Footage</strong><span class="g-more-dek">Scene detection finds cuts. Raw footage has none. Here&#x27;s what automatic clipping for stock actually needs to do.</span><span class="g-more-go mono">Read <i aria-hidden="true">&rarr;</i></span></a></li>
+      </ul>
+    </nav>
+
+    <section class="g-faq" aria-labelledby="faq">
+      <h2 id="faq">FAQ</h2>
+      <details class="g-faq-item"><summary>Why does Premiere Pro say media offline?</summary><p>The project stores the path to each file. If the file was moved, renamed or its drive isn&#x27;t plugged in, Premiere can&#x27;t find it at that path and marks it offline. The footage itself is usually fine.</p></details>
+      <details class="g-faq-item"><summary>How do I relink media in Premiere Pro?</summary><p>Select the offline clips in the Project panel and choose File, Link Media. Pick what to match on, such as File Name, then click Locate and find one of the files.</p></details>
+      <details class="g-faq-item"><summary>How do I relink missing files in Final Cut Pro?</summary><p>Select the clips, project or event, then choose File, Relink Files, Original Media. Click Locate All, find one of the files, then click Relink Files. Final Cut Pro says this can&#x27;t be undone.</p></details>
+      <details class="g-faq-item"><summary>I converted my footage to MP4. Why won&#x27;t it relink?</summary><p>Premiere matches on the file extension by default. Adobe says to uncheck File Extension under Match File Properties so it can link to the converted files.</p></details>
+      <details class="g-faq-item"><summary>How do I stop media going offline?</summary><p>Keep the media in a folder next to the project file, don&#x27;t rename files after you import them, and plug in the drive before you open the project. Premiere searches the project&#x27;s folder and the one above it first.</p></details>
+    </section>
+  </article>
+</main>
+
+<footer class="poster-foot">
+    <p class="foot-email" data-live-clock></p>
+    <div class="foot-social">
+      <a href="https://www.instagram.com/deadworkstudio/" target="_blank" rel="noopener" aria-label="Instagram (opens in a new tab)">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r=".75" fill="currentColor" stroke="none"/></svg>
+      </a>
+      <a href="https://www.tiktok.com/@deadworkstudio" target="_blank" rel="noopener" aria-label="TikTok (opens in a new tab)">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M16.5 2h-3v13.5a3 3 0 1 1-3-3c.2 0 .4 0 .6.05v-3.1a6 6 0 1 0 5.4 6V9.3a7.9 7.9 0 0 0 4.5 1.4V7.6a4.8 4.8 0 0 1-4.5-4.7V2z"/></svg>
+      </a>
+      <a href="https://www.youtube.com/@deadworkstudio" target="_blank" rel="noopener" aria-label="YouTube (opens in a new tab)">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M23.5 6.2a3 3 0 0 0-2.1-2.1C19.5 3.5 12 3.5 12 3.5s-7.5 0-9.4.6A3 3 0 0 0 .5 6.2 31 31 0 0 0 0 12a31 31 0 0 0 .5 5.8 3 3 0 0 0 2.1 2.1c1.9.6 9.4.6 9.4.6s7.5 0 9.4-.6a3 3 0 0 0 2.1-2.1A31 31 0 0 0 24 12a31 31 0 0 0-.5-5.8zM9.6 15.6V8.4L15.8 12z"/></svg>
+      </a>
+    </div>
+    <p class="foot-note">By artists. For artists.</p>
+    <p class="foot-copy">2026 DEADWORK STUDIO</p>
+    <p class="foot-legal"><a href="/guides/">Guides</a> <span class="sep" aria-hidden="true">&middot;</span> <a href="mailto:deadworkstudio@gmail.com?subject=Stock%20Shredder%20support">Support</a> <span class="sep" aria-hidden="true">&middot;</span> <a href="../../legal/terms/#refunds">Refunds</a> <span class="sep" aria-hidden="true">&middot;</span> <a href="../../legal/terms/">Terms</a> <span class="sep" aria-hidden="true">&middot;</span> <a href="../../legal/privacy/">Privacy</a></p>
+  
+    
+  </footer>
+
+<script src="../../assets/js/nav-dropdown.js?v=20261025b"></script>
+<script src="../../assets/js/hide-header.js?v=20261126a"></script>
+<script>
+(function(){var b=document.querySelector('.g-progress span');if(!b)return;var t=0;
+function u(){t=0;var d=document.documentElement,h=d.scrollHeight-innerHeight;b.style.transform='scaleX('+(h>0?Math.min(1,scrollY/h):0)+')';}
+addEventListener('scroll',function(){if(!t){t=1;requestAnimationFrame(u);}},{passive:true});u();
+var r=document.querySelectorAll('.g-race');if('IntersectionObserver' in window){var o=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('is-in');o.unobserve(e.target);}});},{threshold:.35});r.forEach(function(el){o.observe(el);});}})();
+</script>
+<script src="/assets/js/ss-funnel.js?v=20261119a" defer></script>
+<script src="/assets/js/meta-pixel.js?v=20261122a" defer></script>
+</body>
+</html>

@@ -1,0 +1,86 @@
+<!--meta
+{
+  "slug": "media-offline-relink",
+  "status": "live",
+  "product": "stock-shredder",
+  "keyword": "media offline premiere pro",
+  "secondary": ["relink media premiere pro", "premiere pro media offline fix", "final cut pro missing media relink", "relink files final cut pro", "link media dialog premiere", "moved footage to new drive premiere"],
+  "title": "Media Offline? How to Relink Footage",
+  "seo_title": "Media Offline in Premiere Pro or Final Cut Pro? How to Relink Your Footage",
+  "description": "Why footage goes offline after you move, rename or unplug a drive, and how to relink it in Premiere Pro and Final Cut Pro. Plus a folder setup that stops it happening on the next project.",
+  "eyebrow": "Stock Shredder · Editor fixes",
+  "dek": "You open the project and the timeline is red. The footage is fine. The editor just lost track of where it went.",
+  "published": "2026-12-01",
+  "updated": "2026-12-01",
+  "read_minutes": 4,
+  "faq": [
+    ["Why does Premiere Pro say media offline?", "The project stores the path to each file. If the file was moved, renamed or its drive isn't plugged in, Premiere can't find it at that path and marks it offline. The footage itself is usually fine."],
+    ["How do I relink media in Premiere Pro?", "Select the offline clips in the Project panel and choose File, Link Media. Pick what to match on, such as File Name, then click Locate and find one of the files."],
+    ["How do I relink missing files in Final Cut Pro?", "Select the clips, project or event, then choose File, Relink Files, Original Media. Click Locate All, find one of the files, then click Relink Files. Final Cut Pro says this can't be undone."],
+    ["I converted my footage to MP4. Why won't it relink?", "Premiere matches on the file extension by default. Adobe says to uncheck File Extension under Match File Properties so it can link to the converted files."],
+    ["How do I stop media going offline?", "Keep the media in a folder next to the project file, don't rename files after you import them, and plug in the drive before you open the project. Premiere searches the project's folder and the one above it first."]
+  ]
+}
+-->
+
+<div class="g-answer">
+  <p class="mono">The short version</p>
+  <ol>
+    <li>Offline means the editor lost the file's path, not that the file is gone.</li>
+    <li>Plug in the drive first. That fixes a lot of it.</li>
+    <li>Premiere: File, Link Media, then Locate.</li>
+    <li>Final Cut Pro: File, Relink Files, Original Media.</li>
+    <li>Next time: keep media next to the project and don't rename after import.</li>
+  </ol>
+</div>
+
+<h2 id="why">Why footage goes offline.</h2>
+<p>A project doesn't hold your footage. It holds the path to each file. When that path stops working, the clip goes offline. Final Cut Pro shows it as red frames with yellow warning triangles.</p>
+<p>Adobe and Apple list the same causes:</p>
+<ul class="g-list">
+  <li><strong>The drive isn't connected.</strong> Plug it in and reopen the project.</li>
+  <li><strong>Files or folders were renamed</strong> after you imported them.</li>
+  <li><strong>The folder layout changed.</strong> Media moved somewhere that isn't near the project anymore.</li>
+  <li><strong>The format changed.</strong> You converted the .mov files to .mp4, or swapped in color-corrected versions.</li>
+</ul>
+
+<h2 id="premiere">Relink in Premiere Pro.</h2>
+<p>Premiere tries first on its own. It checks the file's current path and up to two older paths, then searches the folder the project is in, then the folder above that. If that all fails, it opens Link Media.</p>
+<ol class="g-steps">
+  <li><strong>Select</strong> the offline clips in the Project panel.</li>
+  <li><strong>Choose</strong> File, Link Media.</li>
+  <li><strong>Pick what to match.</strong> Under Match File Properties, File Name is usually enough. The choice should pick out each file on its own.</li>
+  <li><strong>Converted the files?</strong> Uncheck File Extension so a .mov can link to the new .mp4.</li>
+  <li><strong>Click Locate</strong> and find one of the missing files. The Last Path line shows where it used to be.</li>
+</ol>
+<p>Prefer your computer's own file browser? Turn off Use Media Browser to locate files in the Link Media box.</p>
+<p>On Windows with network storage, Adobe says to map a drive letter instead of a \\server path, and to use the same letter on every computer.</p>
+
+<h2 id="fcp">Relink in Final Cut Pro.</h2>
+<ol class="g-steps">
+  <li><strong>Select</strong> the missing clips, the project, or a whole event or library.</li>
+  <li><strong>Choose</strong> File, Relink Files, Original Media. For proxies, choose Proxy Media.</li>
+  <li><strong>Click Locate All</strong> and pick one of the files, or the folder it's in.</li>
+  <li><strong>Check the matches.</strong> Final Cut Pro shows how many files matched. Delete any wrong match from the list.</li>
+  <li><strong>Click Relink Files.</strong></li>
+</ol>
+<p>Apple notes the new files must have the same frame rate, the same media type and similar audio channels, and that Relink Files can't be undone.</p>
+<p class="g-source">Sources: <a href="https://helpx.adobe.com/premiere/desktop/organize-media/file-organization/relink-offline-media-automatically.html" rel="noopener">Adobe, how Premiere relinks media</a>, <a href="https://helpx.adobe.com/premiere/desktop/organize-media/file-organization/locate-and-link-offline-files.html" rel="noopener">Adobe, link offline files</a>, <a href="https://helpx.adobe.com/premiere/desktop/organize-media/file-organization/manually-locate-and-relink-offline-media.html" rel="noopener">Adobe, manually relink</a>, <a href="https://support.apple.com/guide/final-cut-pro/relink-clips-to-media-files-ver26f5c8c9/mac" rel="noopener">Apple, relink clips in Final Cut Pro</a>. Checked December 2026.</p>
+
+<h2 id="prevent">Stop it on the next project.</h2>
+<ul class="g-list">
+  <li><strong>One project folder.</strong> Put the project file and a media folder side by side. Premiere looks there first, so moving the whole folder to another drive keeps everything linked.</li>
+  <li><strong>Name before you import.</strong> Rename cards and clips first, never after.</li>
+  <li><strong>Move whole folders,</strong> not single files, and keep the layout inside the same.</li>
+  <li><strong>Copy cards properly.</strong> Two copies, checked, before the card is wiped. See <a href="../offload-camera-cards/">how to offload camera cards</a>.</li>
+  <li><strong>Keep converted files apart.</strong> A separate folder for converted footage, like the steady frame rate copies from <a href="../variable-frame-rate-phone-footage/">fixing variable frame rate phone footage</a>.</li>
+</ul>
+
+<h2 id="stock">Old projects, new life as stock.</h2>
+<p>Offline media usually shows up when you open an old project from an old drive. If the footage is still good, there may be stock clips in it. <a href="../sell-old-footage-archive/">How to sell an old footage archive</a> covers what sells.</p>
+<p>You don't need the old project for it. Point <a href="../../products/stock-shredder/?ref=guide&amp;utm_campaign=media-offline-relink" data-cta="body">Stock Shredder</a> at the raw footage folder on your Mac or Windows computer. It finds the usable shots, trims and grades them, and exports each one as its own file with a name and keywords, with no timeline to relink.</p>
+<figure class="g-figure">
+  <img src="../../assets/img/products/stock-shredder/review-light.jpg" alt="Stock Shredder review screen with trimmed clips ready to approve" width="2000" height="1278" loading="lazy" decoding="async" />
+  <figcaption>Review screen. Approve, deny and trim from the keyboard.</figcaption>
+</figure>
+<p>Deciding where that archive should live? The <a href="../footage-archive-cost-calculator/">footage archive cost calculator</a> compares drives, LTO tape and cloud over the years.</p>
