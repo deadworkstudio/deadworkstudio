@@ -249,7 +249,7 @@ Asked via the 2027 plan thread (Daniel shared ChatGPT's growth ideas, 11-30). Ho
 | C1 | Stock Shredder vs Xpiks | xpiks-alternative | LIVE 12-01 (main 9343f1e, indexing requested; TODO add 1,000-clip race video, page predates that rule) |
 | C2 | Stock Shredder vs keywording/submit tools (StockSubmitter) | stocksubmitter-alternative | Draft ready 12-01 (stocksubmitter.com checked 12-01) |
 | C3 | Handoff vs ShotPut Pro | shotput-pro-alternative | = H6, LIVE 12-01 (main 9343f1e, indexing requested) |
-| C4 | Handoff vs Hedge / OffShoot | offshoot-alternative | = H7, To draft (check Hedge vs OffShoot naming on their site) |
+| C4 | Handoff vs Hedge / OffShoot | offshoot-alternative | = H7, Draft ready 12-02 (product is OffShoot by Hedge; facts from docs.hedge.video + hedge.co blog, checked 12-02) |
 | C5 | Loadout vs Sortly | loadout-vs-sortly (Loadout thread) | LIVE 12-01 (PR #189, fa2a71d, indexing requested); spreadsheet comparison already LIVE (camera-gear-spreadsheet-vs-app) |
 
 Later, only after impressions: Handoff vs Silverstack (H12).

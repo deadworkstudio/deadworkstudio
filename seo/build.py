@@ -444,7 +444,7 @@ HUB = [
         "line": "Copying camera cards, checking every file, and knowing when a card is safe to format. Handoff turns green when it is.",
         "topics": [
             ("Offload and verify", ["offload-camera-cards", "dit-checklist", "footage-custody-report", "mhl-file-explained"]),
-            ("Comparisons", ["shotput-pro-alternative"]),
+            ("Comparisons", ["shotput-pro-alternative", "offshoot-alternative"]),
         ],
     },
     {
