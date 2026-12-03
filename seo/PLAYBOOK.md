@@ -175,11 +175,11 @@ Daily: the next ready draft is offered to Daniel; one new row is drafted so abou
 | 13 | why stock footage gets rejected | stock-footage-rejection-reasons | To draft |
 | 14 | sell old footage archive | sell-old-footage-archive | To draft |
 | 15 | best software for stock footage contributors | best-stock-footage-software | To draft |
-| 16 | davinci resolve batch export clips for stock | resolve-batch-export-stock | To draft |
+| 16 | davinci resolve batch export clips for stock | resolve-batch-export-stock | Draft ready 12-03 |
 | 17 | how long should stock footage clips be | stock-clip-length | Draft ready 11-29 (site limits checked 11-29 on Adobe dos and don'ts, Pond5, Shutterstock) |
 | 18 | pond5 vs adobe stock vs shutterstock for video | pond5-vs-adobe-stock-vs-shutterstock | To draft |
 | 19 | upload log or graded footage to stock | log-vs-graded-stock-footage | To draft |
-| 20 | grade log footage in bulk / apply LUT to many clips | bulk-grade-log-footage | To draft |
+| 20 | grade log footage in bulk / apply LUT to many clips | bulk-grade-log-footage | Merged 12-03: log-raw-footage-for-stock covers bulk grading with LUTs |
 | 21 | how to write stock footage titles | stock-footage-titles | To draft |
 | 22 | how to name stock footage files | name-stock-footage-files | Hold 11-30: SS exports each shot as <Shot Name>/graded_001.mov, so file names repeat across folders; confirm how SS upload sheets/direct send handle that before writing a naming guide |
 | 23 | prores vs h264 for stock footage | prores-vs-h264-stock | To draft |
