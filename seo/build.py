@@ -445,7 +445,7 @@ HUB = [
         "product": "handoff", "name": "Handoff", "href": "../products/handoff/",
         "line": "Copying camera cards, checking every file, and knowing when a card is safe to format. Handoff turns green when it is.",
         "topics": [
-            ("Offload and verify", ["offload-camera-cards", "dit-checklist", "footage-custody-report", "mhl-file-explained"]),
+            ("Offload and verify", ["offload-camera-cards", "dit-checklist", "footage-custody-report", "mhl-file-explained", "footage-backup-rule"]),
             ("Comparisons", ["shotput-pro-alternative", "offshoot-alternative"]),
         ],
     },
@@ -453,7 +453,7 @@ HUB = [
         "product": "stock-shredder", "name": "Stock Shredder", "href": "../products/stock-shredder/",
         "line": "Turning raw footage into stock clips that sell, and getting them onto each site. Stock Shredder does the finding, trimming and naming.",
         "topics": [
-            ("Getting started", ["prepare-stock-footage-faster", "raw-footage-to-stock-clips", "stock-footage-requirements-adobe-pond5-shutterstock", "automatic-stock-footage-clipping", "stock-footage-workflow"]),
+            ("Getting started", ["prepare-stock-footage-faster", "raw-footage-to-stock-clips", "stock-footage-requirements-adobe-pond5-shutterstock", "automatic-stock-footage-clipping", "stock-footage-workflow", "stock-clip-length"]),
             ("Selling on each site", ["stock-footage-rejection-reasons", "adobe-stock-video-workflow", "shutterstock-video-contributor", "pond5-video-upload", "storyblocks-video-contributor"]),
             ("Cameras and formats", ["blackmagic-raw-stock-footage", "red-r3d-stock-footage", "sony-slog3-stock-footage", "drone-footage-for-stock", "log-raw-footage-for-stock"]),
             ("Editing", ["premiere-pro-batch-export-stock", "variable-frame-rate-phone-footage", "media-offline-relink", "hevc-footage-lagging", "missing-fonts-luts"]),
