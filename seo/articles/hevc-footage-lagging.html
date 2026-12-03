@@ -1,7 +1,7 @@
 <!--meta
 {
   "slug": "hevc-footage-lagging",
-  "status": "draft",
+  "status": "live",
   "product": "stock-shredder",
   "keyword": "hevc footage lagging premiere pro",
   "secondary": ["h.265 choppy playback premiere", "hevc playback stutter final cut pro", "iphone footage laggy in premiere", "hardware accelerated decoding hevc", "proxies for h.265 footage", "convert hevc to prores for editing"],
@@ -10,12 +10,12 @@
   "description": "Why H.265 footage from phones, drones and cameras stutters in your editor, and four fixes in Premiere Pro and Final Cut Pro: hardware decoding, lower playback resolution, proxies, and converting to ProRes.",
   "eyebrow": "Stock Shredder · Editor fixes",
   "dek": "The clip plays fine on the phone and crawls on the timeline. HEVC is small on the card because it's hard work to play back.",
-  "published": "2026-12-02",
-  "updated": "2026-12-02",
+  "published": "2026-12-03",
+  "updated": "2026-12-03",
   "read_minutes": 4,
   "faq": [
     ["Why is HEVC footage so laggy in my editor?", "HEVC (H.265) packs video very tightly, so the computer has to rebuild most frames from the frames around them. That's a lot of work for every second of playback, more so at 4K and 10-bit."],
-    ["How do I turn on hardware decoding in Premiere Pro?", "Adobe has a hardware accelerated decoding setting for H.264 and HEVC in Premiere's Media preferences. Turn it on and restart Premiere. Whether it helps depends on your computer's graphics hardware."],
+    ["How do I turn on hardware decoding in Premiere Pro?", "Choose Edit, Preferences, Media, select H264/HEVC hardware accelerated decoding, then restart Premiere. Adobe's playback page says it needs supported hardware, such as an Intel CPU with Quick Sync."],
     ["Should I use proxies for H.265 footage?", "Yes, if playback still stutters. Proxies are light copies you edit with, and the editor switches back to the original files for export. Premiere and Final Cut Pro both make them for you."],
     ["Should I convert HEVC to ProRes?", "For a long edit or heavy grading, often yes. ProRes files are much bigger but far easier to play. Final Cut Pro's optimized media is ProRes 422."],
     ["Do stock sites take HEVC files?", "Pond5 lists H.265. Shutterstock calls it not recommended, and Adobe Stock recommends ProRes or H.264. ProRes is the safe export for every site."]
@@ -27,7 +27,7 @@
   <p class="mono">The short version</p>
   <ol>
     <li>HEVC (H.265) is small on the card and heavy to play back.</li>
-    <li>Turn on hardware decoding in Premiere's Media preferences.</li>
+    <li>Turn on H264/HEVC hardware decoding in Premiere's Media preferences.</li>
     <li>Drop the playback resolution to 1/2 or 1/4 while you cut.</li>
     <li>Still stuttering? Edit with proxies, or convert to ProRes.</li>
     <li>For stock, export ProRes. Every site takes it.</li>
@@ -40,7 +40,7 @@
 
 <h2 id="premiere">Fix it in Premiere Pro.</h2>
 <ol class="g-steps">
-  <li><strong>Hardware decoding.</strong> Adobe has a hardware accelerated decoding setting for H.264 and HEVC media. Open Preferences (Settings on newer versions), go to Media, turn it on, and restart Premiere. How much it helps depends on your graphics hardware.</li>
+  <li><strong>Hardware decoding.</strong> Choose Edit, Preferences, Media, select H264/HEVC hardware accelerated decoding, then restart Premiere. Adobe's playback page ties this to Intel Quick Sync, so check its supported hardware list if nothing changes.</li>
   <li><strong>Lower playback resolution.</strong> In the Program Monitor, set playback to 1/2 or 1/4. It only changes the preview, not the export.</li>
   <li><strong>Proxies.</strong> Select the clips, right-click, and choose Proxy, Create Proxies. Turn on the Toggle Proxies button in the monitor to edit with them. Exports use the original files.</li>
   <li><strong>Convert for the edit.</strong> For a long project, convert the footage to ProRes in Media Encoder and edit that instead.</li>
@@ -54,7 +54,7 @@
   <li><strong>Switch back before export.</strong> Apple says to go back to optimized or original media before you share, for the best quality.</li>
 </ol>
 <p>You can also set Final Cut Pro to make them on import, in the Import settings.</p>
-<p class="g-source">Sources: <a href="https://helpx.adobe.com/premiere/desktop/get-started/technical-requirements/enable-hardware-accelerated-decoding-support.html" rel="noopener">Adobe, enable hardware accelerated decoding</a>, <a href="https://helpx.adobe.com/premiere/desktop/troubleshooting/playback-issues/optimize-playback-performance-for-h264-h265-media.html" rel="noopener">Adobe, H.264 and H.265 playback</a>, <a href="https://support.apple.com/guide/final-cut-pro/create-optimized-and-proxy-files-verb8e5f6fd/mac" rel="noopener">Apple, optimized and proxy files</a>, <a href="https://support.apple.com/guide/final-cut-pro/control-playback-quality-ver2fd7a8b94/mac" rel="noopener">Apple, playback quality</a>. Checked December 2026.</p>
+<p class="g-source">Sources: <a href="https://helpx.adobe.com/premiere/desktop/get-started/technical-requirements/enable-hardware-accelerated-decoding-support.html" rel="noopener">Adobe, enable hardware accelerated decoding</a>, <a href="https://helpx.adobe.com/premiere/desktop/troubleshooting/playback-issues/optimize-playback-performance-for-h264-h265-media.html" rel="noopener">Adobe, H.264 and H.265 playback</a>, <a href="https://support.apple.com/guide/final-cut-pro/create-optimized-and-proxy-files-verb8e5f6fd/mac" rel="noopener">Apple, optimized and proxy files</a>, <a href="https://support.apple.com/guide/final-cut-pro/control-playback-quality-ver2fd7a8b94/mac" rel="noopener">Apple, playback quality</a>. Checked December 3, 2026.</p>
 
 <h2 id="before">Before you convert anything.</h2>
 <ul class="g-list">
