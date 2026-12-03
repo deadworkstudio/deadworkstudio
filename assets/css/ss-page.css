@@ -1251,6 +1251,17 @@ html:lang(ja) #trial .trial-offer-title, html:lang(zh-Hans) #trial .trial-offer-
 .send-elsewhere-form button { flex: 0 0 auto; min-height: 44px; padding: 0 18px; border: 1px solid var(--line-2); background: transparent; font: 600 12px/1 var(--mono); letter-spacing: .08em; text-transform: uppercase; color: var(--ink); cursor: pointer; }
 .send-elsewhere-msg { margin: 8px 0 0; font-size: 14px; }
 .send-elsewhere-msg:empty { display: none; }
+.desk-time { margin-top: 18px; padding: 16px; border: 1px solid var(--line-2); max-width: 560px; }
+.desk-time-q { margin: 0; font-weight: 600; color: var(--ink); text-wrap: balance; }
+.desk-time-sub { margin: 4px 0 12px; font-size: 14px; color: var(--ink-2); }
+.desk-time-row { display: flex; flex-wrap: wrap; gap: 8px; }
+.desk-time-pick { flex: 1 1 140px; min-height: 44px; padding: 0 14px; border: 1px solid var(--line-2); background: transparent; font: 600 12px/1 var(--mono); letter-spacing: .08em; text-transform: uppercase; color: var(--ink); cursor: pointer; }
+.desk-time-pick:focus-visible, .desk-time-form button:focus-visible { outline: 2px solid var(--ink); outline-offset: 2px; }
+.desk-time-form { display: flex; gap: 6px; margin-top: 8px; padding: 6px; background: var(--field); border: 1px solid var(--line-2); }
+.desk-time-form input { flex: 1 1 auto; min-width: 0; padding: 10px; border: 0; background: transparent; font: 16px/1.4 var(--sans); color: var(--ink); }
+.desk-time-form button { flex: 0 0 auto; min-height: 44px; padding: 0 18px; border: 1px solid var(--line-2); background: transparent; font: 600 12px/1 var(--mono); letter-spacing: .08em; text-transform: uppercase; color: var(--ink); cursor: pointer; }
+.desk-time-msg { margin: 10px 0 0; font-size: 14px; text-wrap: balance; }
+.desk-time-msg:empty { display: none; }
 .checkout-phone-demo-cap { margin: 0 0 8px; font-size: 14px; }
 .checkout-phone-demo video { display: block; width: 100%; max-width: 560px; border-radius: 10px; background: #000; }
 /* Customer quote under the world map (Chuck, 5-star review 2026-11-25, his exact sentence; Daniel
