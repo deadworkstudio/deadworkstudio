@@ -25,6 +25,26 @@
   }
   // The browser's remembered last outside visit (ss-funnel.js), sent only with a checkout so the
   // sale is credited to where this person first came from, even days later. Nothing for GPC/DNT.
+  // Creator Partner code (2026-12-02): a partner's link lands here with ?partner=CODE, or a
+  // visitor types the code in "Have a code?". Remembered on this device for 30 days and sent with
+  // every checkout, where the payments server checks it, adds the partner's discount and credits
+  // the partner. Nothing here decides money; a stale or fake code is simply ignored there.
+  var PARTNER_KEY = 'dw-partner';
+  function rememberPartner(code) {
+    try { localStorage.setItem(PARTNER_KEY, JSON.stringify({ code: code, at: Date.now() })); } catch (err) {}
+  }
+  function partnerCode() {
+    try {
+      var v = JSON.parse(localStorage.getItem(PARTNER_KEY) || 'null');
+      if (v && v.code && Date.now() - v.at < 30 * 864e5) return v.code;
+    } catch (err) {}
+    return undefined;
+  }
+  (function () {
+    var p = new URLSearchParams(window.location.search).get('partner');
+    if (p && /^[A-Za-z0-9]{3,20}$/.test(p)) rememberPartner(p.toUpperCase());
+  })();
+
   function lastTouch() {
     try {
       if (navigator.globalPrivacyControl === true || navigator.doNotTrack === '1') return undefined;
@@ -646,6 +666,93 @@
     });
   }
 
+  // Constraint fix #3 (2026-12-01): phones ask "When will you be at your computer?" and the Worker
+  // emails the one-tap computer link at that time (POST /trial/desk-time, same browser token as
+  // send-elsewhere). Times are the visitor's own clock.
+  function deskWhen(at) {
+    var lang = document.documentElement.lang || 'en';
+    try {
+      return {
+        day: new Intl.DateTimeFormat(lang, { weekday: 'long' }).format(new Date(at)),
+        time: new Intl.DateTimeFormat(lang, { hour: 'numeric', minute: '2-digit' }).format(new Date(at))
+      };
+    } catch (e) {
+      return { day: new Date(at).toDateString(), time: new Date(at).toLocaleTimeString() };
+    }
+  }
+  function addDeskTime(afterEl) {
+    if (!trialForwardToken || !afterEl || document.querySelector('[data-desk-time]')) return;
+    var now = new Date();
+    var at = function (dayOffset, hour) { var d = new Date(now.getFullYear(), now.getMonth(), now.getDate() + dayOffset, hour, 0, 0, 0); return d.getTime(); };
+    var picks = [];
+    if (at(0, 19) - now.getTime() > 15 * 60000) picks.push({ label: T('Tonight, 7 PM'), at: at(0, 19) });
+    picks.push({ label: T('Tomorrow, 9 AM'), at: at(1, 9) });
+    picks.push({ label: T('Tomorrow, 12 PM'), at: at(1, 12) });
+    var box = document.createElement('div');
+    box.className = 'desk-time';
+    box.setAttribute('data-desk-time', '');
+    var q = document.createElement('p');
+    q.className = 'desk-time-q';
+    q.textContent = T('When will you be at your computer?');
+    var sub = document.createElement('p');
+    sub.className = 'desk-time-sub';
+    sub.textContent = T("We'll email you the link then.");
+    var row = document.createElement('div');
+    row.className = 'desk-time-row';
+    var form = document.createElement('form');
+    form.className = 'desk-time-form';
+    form.hidden = true;
+    form.noValidate = true;
+    var input = document.createElement('input');
+    input.type = 'datetime-local';
+    input.id = 'desk-time-at';
+    input.setAttribute('aria-label', T('Pick a time'));
+    var set = document.createElement('button');
+    set.type = 'submit';
+    set.textContent = T('Set');
+    form.appendChild(input); form.appendChild(set);
+    var msg = document.createElement('p');
+    msg.className = 'desk-time-msg';
+    msg.setAttribute('role', 'status');
+    var busy = false;
+    var save = function (when) {
+      if (busy) return;
+      busy = true; msg.textContent = '';
+      fetch(WORKER_URL + '/trial/desk-time', {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify({ token: trialForwardToken, at: when })
+      }).then(function (res) {
+        if (res.ok) { row.hidden = true; form.hidden = true; sub.hidden = true; var w = deskWhen(when); msg.textContent = T("Done. We'll email the link {day} at {time}.", w); step('trial-desk-time'); return; }
+        msg.textContent = res.status === 400 ? T('Pick a time in the next 7 days.') : T('Could not save. Use the link in your email instead.');
+      }).catch(function () {
+        msg.textContent = T('Could not save. Use the link in your email instead.');
+      }).then(function () { busy = false; });
+    };
+    picks.forEach(function (p) {
+      var b = document.createElement('button');
+      b.type = 'button';
+      b.className = 'desk-time-pick';
+      b.textContent = p.label;
+      b.addEventListener('click', function () { save(p.at); });
+      row.appendChild(b);
+    });
+    var other = document.createElement('button');
+    other.type = 'button';
+    other.className = 'desk-time-pick desk-time-other';
+    other.textContent = T('Pick a time');
+    other.addEventListener('click', function () { other.hidden = true; form.hidden = false; input.focus(); });
+    row.appendChild(other);
+    form.addEventListener('submit', function (evt) {
+      evt.preventDefault();
+      var when = input.value ? new Date(input.value).getTime() : NaN;
+      if (!isFinite(when)) { msg.textContent = T('Pick a time in the next 7 days.'); input.focus(); return; }
+      save(when);
+    });
+    box.appendChild(q); box.appendChild(sub); box.appendChild(row); box.appendChild(form); box.appendChild(msg);
+    afterEl.parentNode.insertBefore(box, afterEl.nextSibling);
+  }
+
   function showSuccess(activationKey, trial, firstName, sentTo) {
     var finishedSessionId = sessionId;
     teardownCheckout();
@@ -679,7 +786,9 @@
     }
     if (successTitle) successTitle.textContent = name ? T("You're in, {name}.", { name: name }) : T("You're in.");
     if (successNote) {
-      successNote.textContent = keyByEmail
+      successNote.textContent = keyByEmail && trial && trial.startsOnSignIn
+        ? T('We sent your activation key to {email}. Your 7 days and 100 clips start when you first sign in on your computer.', { email: sentTo || T('your email') })
+        : keyByEmail
         ? T('We sent your activation key to {email}. Your free trial runs until {date} or 100 clips.', { email: sentTo || T('your email'), date: trialEndText(trial) })
         : isTrial
         ? T('Your free trial runs until {date} or 100 clips. Nothing is charged unless you pick a plan.', { date: trialEndText(trial) })
@@ -714,6 +823,8 @@
         successSteps.parentNode.insertBefore(demo, successSteps.nextSibling);
         try { var pr = vid.play(); if (pr && pr.catch) pr.catch(function () {}); } catch (e) {}
       }
+      // Constraint fix #3: right under the steps, above the demo, so it's the first thing they see.
+      if (onPhone && keyByEmail) addDeskTime(successSteps);
     }
 
     // Show the visitor's own platform as the big button, the other platform as a small secondary
@@ -748,7 +859,7 @@
       headers: { 'Content-Type': 'application/json' },
       // `interval` too, for a Worker that predates `billing` — but the Worker must be deployed
       // first anyway, or 6/12-month buyers would be charged the monthly price.
-      body: JSON.stringify({ planId: currentPlanId, billing: currentPlanInterval, interval: currentPlanInterval === 'year' ? 'year' : 'month', touch: lastTouch() })
+      body: JSON.stringify({ planId: currentPlanId, billing: currentPlanInterval, interval: currentPlanInterval === 'year' ? 'year' : 'month', touch: lastTouch(), partner: partnerCode() })
     })
       .then(function (res) {
         if (!res.ok) throw new Error('Checkout request failed: ' + res.status);
@@ -997,7 +1108,8 @@
         interval: currentPlanInterval === 'year' ? 'year' : 'month',
         ui: 'custom',
         returnUrl: location.origin + location.pathname,
-        touch: lastTouch()
+        touch: lastTouch(),
+        partner: partnerCode()
       })
     })
       .then(function (res) {
@@ -1384,7 +1496,22 @@
         .then(function (data) {
           done();
           if (!data || !data.valid) {
-            showCodeStatus(T("That code isn't active, but you can still get 100 free clips below."), false);
+            // Not a trial offer: maybe a Creator Partner's code. Keep the SHRED trial on the box
+            // and remember the partner for checkout.
+            fetch(WORKER_URL + '/partner/check?code=' + encodeURIComponent(code))
+              .then(function (res) { return res.json(); })
+              .then(function (p) {
+                if (p && p.valid) {
+                  rememberPartner(p.code);
+                  codeApplied(p.code);
+                  if (trialEmailInput) trialEmailInput.focus();
+                } else {
+                  showCodeStatus(T("That code isn't active, but you can still get 100 free clips below."), false);
+                }
+              })
+              .catch(function () {
+                showCodeStatus(T("That code isn't active, but you can still get 100 free clips below."), false);
+              });
             return;
           }
           currentOfferCode = data.code;
@@ -1440,7 +1567,7 @@
   }
 
   function trialBody(email) {
-    var body = { offer: currentOfferCode, email: email, touch: lastTouch() };
+    var body = { offer: currentOfferCode, email: email, touch: lastTouch(), partner: partnerCode() };
     if (appClaim) body.claim = appClaim;
     if (trialNameInput) {
       body.name = (trialNameInput.value || '').trim();
