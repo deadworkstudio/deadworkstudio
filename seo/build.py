@@ -443,7 +443,7 @@ HUB = [
         "product": "handoff", "name": "Handoff", "href": "../products/handoff/",
         "line": "Copying camera cards, checking every file, and knowing when a card is safe to format. Handoff turns green when it is.",
         "topics": [
-            ("Offload and verify", ["offload-camera-cards", "dit-checklist", "footage-custody-report", "mhl-file-explained"]),
+            ("Offload and verify", ["offload-camera-cards", "dit-checklist", "footage-custody-report", "mhl-file-explained", "footage-backup-rule"]),
             ("Comparisons", ["shotput-pro-alternative", "offshoot-alternative"]),
         ],
     },

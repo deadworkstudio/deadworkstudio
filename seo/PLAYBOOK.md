@@ -229,7 +229,7 @@ Handoff is not out yet (site status PROCESSING). Guides use the "Notify me at la
 | H2 | checksum verification footage / verify footage copy | verify-footage-checksum | Merged 11-28: offload-camera-cards covers checksums (section + FAQ) |
 | H3 | what is an MHL file / ASC MHL | mhl-file-explained | LIVE 11-30 (main bd985d8, indexing requested) |
 | H4 | DIT checklist / data wrangler checklist | dit-checklist | LIVE 11-28 (main 1ded621, indexing requested) |
-| H5 | how many backups of footage on set / 3-2-1 footage backup | footage-backup-rule | To draft |
+| H5 | how many backups of footage on set / 3-2-1 footage backup | footage-backup-rule | Draft ready 12-03 |
 | H6 | ShotPut Pro alternative | shotput-pro-alternative | LIVE 12-01 (= C3) |
 | H7 | OffShoot alternative | offshoot-alternative | To draft (same) |
 | H8 | drag and drop footage safe? / copy vs verify | drag-and-drop-footage | To draft |
@@ -260,7 +260,7 @@ General filmmaker and editor problems, where a DEADWORK tool fits naturally. Rea
 
 | # | Target search | Slug | Product | Status |
 |---|---|---|---|---|
-| F1 | how to sort hours of raw footage fast / organize client footage for editing (Reddit post Daniel shared: an editor with 26 hours of unsorted client footage from main cam, side cams and drone, and one week to cut a vlog) | sort-raw-footage-fast | Stock Shredder (finding usable moments) + Handoff (offload and organize) | To draft |
+| F1 | how to sort hours of raw footage fast / organize client footage for editing (Reddit post Daniel shared: an editor with 26 hours of unsorted client footage from main cam, side cams and drone, and one week to cut a vlog) | sort-raw-footage-fast | Stock Shredder (finding usable moments) + Handoff (offload and organize) | Draft ready 12-03 |
 
 **Daniel's list (12-01, ideas from ChatGPT):** "keep ideas but remove scene lock production connection for now". Rows below keep his order. Titles say "team" (wording rule); the target search keeps the words people type. RULE (Daniel 12-01): never use his name anywhere (no byline, author page, bio, or links/citations to his No Film School or Raindance articles, since those carry his name). Bylines stay "the DEADWORK team". Write general, checkable advice; never invent stories. Before drafting a Set Control row, check Set Control has a guide CTA in seo/build.py (waitlist, like Handoff's launch list). Rows marked "—" need a product that truly fits, chosen at draft time, or Daniel's OK to run without one.
 
