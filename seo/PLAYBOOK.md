@@ -176,7 +176,7 @@ Daily: the next ready draft is offered to Daniel; one new row is drafted so abou
 | 14 | sell old footage archive | sell-old-footage-archive | To draft |
 | 15 | best software for stock footage contributors | best-stock-footage-software | To draft |
 | 16 | davinci resolve batch export clips for stock | resolve-batch-export-stock | Draft ready 12-03 |
-| 17 | how long should stock footage clips be | stock-clip-length | Draft ready 11-29 (site limits checked 11-29 on Adobe dos and don'ts, Pond5, Shutterstock) |
+| 17 | how long should stock footage clips be | stock-clip-length | LIVE 12-03 (main 47bcd5d); was Draft ready 11-29 (site limits checked 11-29 on Adobe dos and don'ts, Pond5, Shutterstock) |
 | 18 | pond5 vs adobe stock vs shutterstock for video | pond5-vs-adobe-stock-vs-shutterstock | To draft |
 | 19 | upload log or graded footage to stock | log-vs-graded-stock-footage | To draft |
 | 20 | grade log footage in bulk / apply LUT to many clips | bulk-grade-log-footage | Merged 12-03: log-raw-footage-for-stock covers bulk grading with LUTs |
@@ -229,7 +229,7 @@ Handoff is not out yet (site status PROCESSING). Guides use the "Notify me at la
 | H2 | checksum verification footage / verify footage copy | verify-footage-checksum | Merged 11-28: offload-camera-cards covers checksums (section + FAQ) |
 | H3 | what is an MHL file / ASC MHL | mhl-file-explained | LIVE 11-30 (main bd985d8, indexing requested) |
 | H4 | DIT checklist / data wrangler checklist | dit-checklist | LIVE 11-28 (main 1ded621, indexing requested) |
-| H5 | how many backups of footage on set / 3-2-1 footage backup | footage-backup-rule | Draft ready 12-03 |
+| H5 | how many backups of footage on set / 3-2-1 footage backup | footage-backup-rule | LIVE 12-03 (main 47bcd5d) |
 | H6 | ShotPut Pro alternative | shotput-pro-alternative | LIVE 12-01 (= C3) |
 | H7 | OffShoot alternative | offshoot-alternative | To draft (same) |
 | H8 | drag and drop footage safe? / copy vs verify | drag-and-drop-footage | To draft |
