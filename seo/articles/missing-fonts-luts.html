@@ -1,0 +1,84 @@
+<!--meta
+{
+  "slug": "missing-fonts-luts",
+  "status": "draft",
+  "product": "stock-shredder",
+  "keyword": "missing fonts and luts premiere pro",
+  "secondary": ["premiere pro missing fonts", "premiere pro lut not showing", "where to put luts premiere pro", "final cut pro missing lut", "replace fonts in project premiere", "move project to new computer fonts luts"],
+  "title": "Missing Fonts or LUTs? Fix Them After a Move",
+  "seo_title": "Missing Fonts or LUTs in Premiere Pro or Final Cut Pro? Where They Go and How to Fix Them",
+  "description": "Why titles change font and grades go flat when a project moves to another computer, where Premiere Pro and Final Cut Pro keep LUTs, and how to bring fonts and LUTs back.",
+  "eyebrow": "Stock Shredder · Editor fixes",
+  "dek": "The project opened on the new computer and the titles are in the wrong font and the grade is gone. The footage came along. The fonts and LUTs didn't.",
+  "published": "2026-12-03",
+  "updated": "2026-12-03",
+  "read_minutes": 4,
+  "faq": [
+    ["Why are my fonts different when I open the project on another computer?", "The project only names the font. If that font isn't installed on the new computer, the app swaps in a default one. Install or activate the same font, then reopen the project."],
+    ["How do I change every font in a Premiere project at once?", "Choose Graphics and Titles, Replace Fonts in Project. Pick the font you want to swap out, choose the replacement, and click OK."],
+    ["Where do LUTs go in Premiere Pro?", "On a Mac, ~/Library/Application Support/Adobe/Common/LUTs. On Windows, C:\\Users\\<user name>\\AppData\\Roaming\\Adobe\\Common\\LUTs. Creative and Technical subfolders put them in the Lumetri Look and Input LUT menus."],
+    ["Where does Final Cut Pro keep LUTs?", "Custom LUT effects are in ~/Library/Application Support/ProApps/Custom LUTs, and imported camera LUTs are in ~/Library/Application Support/ProApps/Camera LUTs. Copying a library doesn't copy them."],
+    ["What does the yellow warning next to the LUT menu mean in Final Cut Pro?", "The LUT the clip uses isn't in the LUTs folder on this Mac. Click the warning to import it again or pick a different one."]
+  ]
+}
+-->
+
+<div class="g-answer">
+  <p class="mono">The short version</p>
+  <ol>
+    <li>Projects point to fonts and LUTs. They don't carry them.</li>
+    <li>Fonts: install or activate the same font, then reopen.</li>
+    <li>Premiere: Graphics and Titles, Replace Fonts in Project swaps one everywhere.</li>
+    <li>LUTs: copy the files into the app's LUTs folder on the new computer.</li>
+    <li>Next time: keep a fonts and LUTs folder with every project.</li>
+  </ol>
+</div>
+
+<h2 id="why">Why they go missing.</h2>
+<p>A project file stores the name of each font and the path to each LUT. The font files and .cube files stay on the computer where you installed them. Move the project, or open it on a new laptop, and the names point at nothing.</p>
+<p>Adobe says that when a font isn't installed, the app swaps in a default one, which can change the look and layout. Apple says the same thing for LUTs: copying a Final Cut Pro library doesn't copy its custom LUTs, so you have to copy them separately.</p>
+
+<h2 id="fonts">Fix missing fonts.</h2>
+<ol class="g-steps">
+  <li><strong>Find the font name.</strong> Check the computer the project came from, or ask whoever made the titles.</li>
+  <li><strong>Install or activate it.</strong> If it's an Adobe Fonts font, add it through the Creative Cloud desktop app. Adobe says you need to be online and signed in. Otherwise, install the same font file from the foundry you got it from.</li>
+  <li><strong>Restart the app.</strong> Adobe notes new fonts may not show in the font menu until you do.</li>
+  <li><strong>Or swap it everywhere.</strong> In Premiere, choose Graphics and Titles, Replace Fonts in Project. Pick the old font, choose a replacement, and click OK. Every title changes at once.</li>
+</ol>
+
+<h2 id="luts-premiere">Fix missing LUTs in Premiere Pro.</h2>
+<p>Premiere lists custom LUTs from set folders. Put the .cube files there on the new computer and they appear in the Lumetri Color panel.</p>
+<ul class="g-list">
+  <li><strong>Mac:</strong> in Finder choose Go, Go to Folder, and enter ~/Library/Application Support/Adobe/Common/LUTs.</li>
+  <li><strong>Windows:</strong> C:\Users\&lt;user name&gt;\AppData\Roaming\Adobe\Common\LUTs.</li>
+  <li><strong>Creative subfolder:</strong> LUTs here show in Lumetri Color, Creative, Look.</li>
+  <li><strong>Technical subfolder:</strong> LUTs here show in Lumetri Color, Basic Correction, Input LUT.</li>
+  <li><strong>Input folder:</strong> LUTs here show under Modify, Color, Input LUT in Premiere 24.0 and later.</li>
+</ul>
+<p>Adobe says a folder for all users on the computer needs admin rights. The per-user folders above don't.</p>
+
+<h2 id="luts-fcp">Fix missing LUTs in Final Cut Pro.</h2>
+<ul class="g-list">
+  <li><strong>The sign:</strong> a yellow warning button next to the LUT or Camera LUT menu. Click it to import the LUT again or choose another one.</li>
+  <li><strong>Custom LUT effects</strong> live in ~/Library/Application Support/ProApps/Custom LUTs.</li>
+  <li><strong>Imported camera LUTs</strong> live in ~/Library/Application Support/ProApps/Camera LUTs.</li>
+  <li><strong>To move them:</strong> choose Reveal in Finder from the LUT menu, compress the files, and import them on the other Mac. Final Cut Pro takes .cube and .mga files.</li>
+</ul>
+<p class="g-source">Sources: <a href="https://helpx.adobe.com/fonts/kb/resolve-missing-fonts.html" rel="noopener">Adobe, resolve missing fonts</a>, <a href="https://helpx.adobe.com/premiere/desktop/add-text-images/stylize-text/replace-fonts.html" rel="noopener">Adobe, replace fonts in Premiere</a>, <a href="https://helpx.adobe.com/premiere/desktop/correct-color/add-color-effects/install-custom-look-up-table-files.html" rel="noopener">Adobe, install custom LUT files</a>, <a href="https://support.apple.com/guide/final-cut-pro/apply-luts-ver24f966423/mac" rel="noopener">Apple, apply LUTs in Final Cut Pro</a>. Checked December 2026.</p>
+
+<h2 id="prevent">Stop it on the next project.</h2>
+<ul class="g-list">
+  <li><strong>A fonts and LUTs folder</strong> inside every project folder, next to the media. Copy in every font file and .cube you use.</li>
+  <li><strong>Check licenses</strong> before you copy a font to another computer or send it to someone else.</li>
+  <li><strong>Move the whole project folder,</strong> not just the project file. The same rule keeps footage linked: see <a href="../media-offline-relink/">how to relink footage</a>.</li>
+  <li><strong>Name LUTs clearly,</strong> with the camera and color space in the name, so the right one is easy to find again.</li>
+</ul>
+
+<h2 id="stock">LUTs and stock footage.</h2>
+<p>Stock sites want log footage graded first, usually a light Rec 709. A missing LUT is the difference between a clean clip and a flat grey one. <a href="../log-raw-footage-for-stock/">Log footage for stock</a> explains how light the grade should be.</p>
+<p><a href="../../products/stock-shredder/?ref=guide&amp;utm_campaign=missing-fonts-luts" data-cta="body">Stock Shredder</a> keeps your look in the app. It has saved Looks for ARRI, DJI, RED and Sony, or you load your own LUT once. Point it at a folder of raw footage on your Mac or Windows computer and it finds the usable shots, grades them with that Look, and exports each one as its own file with a name and keywords.</p>
+<figure class="g-figure">
+  <img src="../../assets/img/products/stock-shredder/review-light.jpg" alt="Stock Shredder review screen with trimmed clips ready to approve" width="2000" height="1278" loading="lazy" decoding="async" />
+  <figcaption>Review screen. Approve, deny and trim from the keyboard.</figcaption>
+</figure>
+<p>Graded export looks washed out in QuickTime? The <a href="../video-gamma-shift-checker/">gamma shift checker</a> shows why.</p>
