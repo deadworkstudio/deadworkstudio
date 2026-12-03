@@ -1,0 +1,243 @@
+<!doctype html>
+<html lang="en" data-product="stock-shredder">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<meta name="theme-color" content="#F4F1EA" />
+
+<title>Missing Fonts or LUTs in Premiere Pro or Final Cut Pro? Where They Go and How to Fix Them | DEADWORK</title>
+<meta name="description" content="Why titles change font and grades go flat when a project moves to another computer, where Premiere Pro and Final Cut Pro keep LUTs, and how to bring fonts and LUTs back." />
+<link rel="canonical" href="https://deadworkstudio.com/guides/missing-fonts-luts/" />
+<meta property="og:type" content="article" />
+<meta property="og:url" content="https://deadworkstudio.com/guides/missing-fonts-luts/" />
+<meta property="og:title" content="Missing Fonts or LUTs in Premiere Pro or Final Cut Pro? Where They Go and How to Fix Them" />
+<meta property="og:description" content="Why titles change font and grades go flat when a project moves to another computer, where Premiere Pro and Final Cut Pro keep LUTs, and how to bring fonts and LUTs back." />
+<meta property="og:image" content="https://deadworkstudio.com/assets/img/brand/share-stock-shredder.jpg" />
+<meta property="og:image:width" content="1200" />
+<meta property="og:image:height" content="630" />
+<meta property="og:site_name" content="DEADWORK" />
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:title" content="Missing Fonts or LUTs in Premiere Pro or Final Cut Pro? Where They Go and How to Fix Them" />
+<meta name="twitter:description" content="Why titles change font and grades go flat when a project moves to another computer, where Premiere Pro and Final Cut Pro keep LUTs, and how to bring fonts and LUTs back." />
+<meta name="twitter:image" content="https://deadworkstudio.com/assets/img/brand/share-stock-shredder.jpg" />
+<link rel="icon" href="../../assets/img/brand/favicon.png" type="image/png" />
+<link rel="apple-touch-icon" href="../../assets/img/brand/apple-touch-icon.png" />
+<link rel="preload" href="../../assets/fonts/archivo-variable.woff2" as="font" type="font/woff2" crossorigin />
+<link rel="stylesheet" href="../../assets/css/buttons.css?v=20261027a" />
+<link rel="stylesheet" href="../../assets/css/ss-page.css?v=20261126pb" />
+<link rel="stylesheet" href="../../assets/css/nav-v2.css?v=20261126a" />
+<link rel="stylesheet" href="../../assets/css/guide.css?v=20261129a" />
+<!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "d02ee5ff4dd84531b48aa1da2c7b63a9"}'></script><!-- End Cloudflare Web Analytics -->
+<script type="application/ld+json">[{"@context": "https://schema.org", "@type": "Article", "headline": "Missing Fonts or LUTs? Fix Them After a Move", "description": "Why titles change font and grades go flat when a project moves to another computer, where Premiere Pro and Final Cut Pro keep LUTs, and how to bring fonts and LUTs back.", "datePublished": "2026-12-03", "dateModified": "2026-12-03", "author": {"@type": "Organization", "name": "DEADWORK STUDIO", "url": "https://deadworkstudio.com"}, "publisher": {"@type": "Organization", "name": "DEADWORK STUDIO", "url": "https://deadworkstudio.com"}, "mainEntityOfPage": "https://deadworkstudio.com/guides/missing-fonts-luts/", "image": "https://deadworkstudio.com/assets/img/brand/share-stock-shredder.jpg"}, {"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Why are my fonts different when I open the project on another computer?", "acceptedAnswer": {"@type": "Answer", "text": "The project only names the font. If that font isn't installed on the new computer, the app swaps in a default one. Install or activate the same font, then reopen the project."}}, {"@type": "Question", "name": "How do I change every font in a Premiere project at once?", "acceptedAnswer": {"@type": "Answer", "text": "Choose Graphics and Titles, Replace Fonts in Project. Pick the font you want to swap out, choose the replacement, and click OK."}}, {"@type": "Question", "name": "Where do LUTs go in Premiere Pro?", "acceptedAnswer": {"@type": "Answer", "text": "On a Mac, ~/Library/Application Support/Adobe/Common/LUTs. On Windows, C:\\Users\\<user name>\\AppData\\Roaming\\Adobe\\Common\\LUTs. Creative and Technical subfolders put them in the Lumetri Look and Input LUT menus."}}, {"@type": "Question", "name": "Where does Final Cut Pro keep LUTs?", "acceptedAnswer": {"@type": "Answer", "text": "Custom LUT effects are in ~/Library/Application Support/ProApps/Custom LUTs, and imported camera LUTs are in ~/Library/Application Support/ProApps/Camera LUTs. Copying a library doesn't copy them."}}, {"@type": "Question", "name": "What does the yellow warning next to the LUT menu mean in Final Cut Pro?", "acceptedAnswer": {"@type": "Answer", "text": "The LUT the clip uses isn't in the LUTs folder on this Mac. Click the warning to import it again or pick a different one."}}]}]</script>
+</head>
+<body class="ss guide">
+<div class="g-progress" aria-hidden="true"><span></span></div>
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="poster-head" data-sh>
+    <span class="poster-meta-left">06 Tools</span>
+    <nav class="nav-tabs nav-tabs--pre" aria-label="Pre-production and production tools">
+      <div class="nav-tab" data-nav-tab>
+        <button class="nav-tab-trigger" type="button" aria-expanded="false" aria-controls="mega-menu" data-nav-trigger data-mega-group="pre">Pre-Production</button>
+      </div>
+      <div class="nav-tab" data-nav-tab>
+        <button class="nav-tab-trigger" type="button" aria-expanded="false" aria-controls="mega-menu" data-nav-trigger data-mega-group="production">Production</button>
+      </div>
+    </nav>
+
+    <p class="poster-brand"><a href="../../home/"><img src="../../assets/img/brand/deadwork-wordmark-black-nr.webp" alt="DEADWORK" width="1854" height="394"></a></p>
+
+    <nav class="nav-tabs nav-tabs--post" aria-label="Post-production and studio">
+      <div class="nav-tab" data-nav-tab>
+        <button class="nav-tab-trigger" type="button" aria-expanded="false" aria-controls="mega-menu" data-nav-trigger data-mega-group="post">Post-Production</button>
+      </div>
+      <div class="nav-tab" data-nav-tab>
+        <a class="nav-tab-trigger" href="../../studio/">Studio</a>
+      </div>
+    </nav>
+    <span class="poster-meta-right">Est. Los Angeles</span>
+
+    <div class="mega-menu" id="mega-menu" data-mega-menu>
+        <div class="mega-menu-group" data-mega-group="pre">
+          <p class="mega-menu-eyebrow">I · Pre-Production</p>
+          <div class="mega-menu-cards">
+            <a class="mega-menu-card mm-plate" href="../../products/scene-lock/"><span class="mega-menu-card-img mm-plate-box mm-split"><span class="mms-img" aria-hidden="true"><img src="../../assets/img/nav/split-scene-lock.webp" alt="" decoding="async" fetchpriority="low" loading="lazy" /></span><span class="mms-tag" aria-hidden="true">Scene Lock</span><span class="mms-txt" aria-hidden="true"><span class="mms-sm">Plan. Shoot.</span><span class="mms-big" style="--w:2.872">Locked.</span></span></span><span class="mega-menu-card-caption"><span class="mega-menu-card-name">Scene Lock</span><span class="mega-menu-card-desc">Plan smarter. Execute better.</span><span class="mega-menu-card-about">Storyboards, shot lists and the schedule in one place.</span><span class="mm-meta"><span class="badge badge-dev"><span class="badge-icon"></span>IN DEVELOPMENT</span><span class="mm-dot">·</span><span class="mm-platform">Mac, iPhone &amp; Android</span></span></span></a>
+            <a class="mega-menu-card mm-plate" href="../../products/set-control/"><span class="mega-menu-card-img mm-plate-box mm-split"><span class="mms-img" aria-hidden="true"><img src="../../assets/img/nav/split-set-control.webp" alt="" decoding="async" fetchpriority="low" loading="lazy" /></span><span class="mms-tag" aria-hidden="true">Set Control</span><span class="mms-txt" aria-hidden="true"><span class="mms-sm">Sent. Seen.</span><span class="mms-big" style="--w:4.237">Confirmed.</span></span></span><span class="mega-menu-card-caption"><span class="mega-menu-card-name">Set Control</span><span class="mega-menu-card-desc">Every team member. Every detail. In sync.</span><span class="mega-menu-card-about">Call sheets and every change, sent to the whole team.</span><span class="mm-meta"><span class="badge badge-dev"><span class="badge-icon"></span>IN DEVELOPMENT</span><span class="mm-dot">·</span><span class="mm-platform">Mac, iPhone &amp; Android</span></span></span></a>
+          </div>
+        </div>
+        <div class="mega-menu-group" data-mega-group="production">
+          <p class="mega-menu-eyebrow">II · Production</p>
+          <div class="mega-menu-cards">
+            <a class="mega-menu-card mm-plate" href="../../products/loadout/"><span class="mega-menu-card-img mm-plate-box mm-split"><span class="mms-img" aria-hidden="true"><img src="../../assets/img/nav/split-loadout.webp" alt="" decoding="async" fetchpriority="low" loading="lazy" /></span><span class="mms-tag" aria-hidden="true">Loadout</span><span class="mms-txt" aria-hidden="true"><span class="mms-sm">Pack. Scan.</span><span class="mms-big" style="--w:4.374">Accounted.</span></span></span><span class="mega-menu-card-caption"><span class="mega-menu-card-name">Loadout</span><span class="mega-menu-card-desc">Never leave gear behind.</span><span class="mega-menu-card-about">Pan your phone across a packed case and see what's missing.</span><span class="mm-meta"><span class="badge badge-live"><span class="badge-icon badge-icon--filled"></span>LIVE</span><span class="mm-dot">·</span><span class="mm-platform">iPhone &middot; Android coming soon</span></span></span></a>
+            <a class="mega-menu-card mm-plate" href="../../products/handoff/"><span class="mega-menu-card-img mm-plate-box mm-split"><span class="mms-img" aria-hidden="true"><img src="../../assets/img/nav/split-handoff.webp" alt="" decoding="async" fetchpriority="low" loading="lazy" /></span><span class="mms-tag" aria-hidden="true">Handoff</span><span class="mms-txt" aria-hidden="true"><span class="mms-sm">Copy. Check.</span><span class="mms-big" style="--w:1.885">Safe.</span></span></span><span class="mega-menu-card-caption"><span class="mega-menu-card-name">Handoff</span><span class="mega-menu-card-desc">Every file. Verified.</span><span class="mega-menu-card-about">Copies your cards and turns green when they're safe to format.</span><span class="mm-meta"><span class="badge badge-dev"><span class="badge-icon"></span>PROCESSING</span><span class="mm-dot">·</span><span class="mm-platform">Mac, iPhone &amp; Android</span></span></span></a>
+          </div>
+        </div>
+        <div class="mega-menu-group" data-mega-group="post">
+          <p class="mega-menu-eyebrow">III · Post</p>
+          <div class="mega-menu-cards">
+            <a class="mega-menu-card mm-plate" href="../../products/sound-driver/"><span class="mega-menu-card-img mm-plate-box mm-split"><span class="mms-img" aria-hidden="true"><img src="../../assets/img/nav/split-sound-driver.webp" alt="" decoding="async" fetchpriority="low" loading="lazy" /></span><span class="mms-tag" aria-hidden="true">Sound Driver</span><span class="mms-txt" aria-hidden="true"><span class="mms-sm">Drop. Place.</span><span class="mms-big" style="--w:1.8">Play.</span></span></span><span class="mega-menu-card-caption"><span class="mega-menu-card-name">Sound Driver</span><span class="mega-menu-card-desc">Real artists. Real sounds.</span><span class="mega-menu-card-about">Places sound on your edit from our own recorded library.</span><span class="mm-meta"><span class="badge badge-dev"><span class="badge-icon"></span>IN DEVELOPMENT</span><span class="mm-dot">·</span><span class="mm-platform">Mac &amp; Windows</span></span></span></a>
+            <a class="mega-menu-card mm-plate" href="../../products/stock-shredder/" aria-current="true"><span class="mega-menu-card-img mm-plate-box mm-split"><span class="mms-img" aria-hidden="true"><img src="../../assets/img/nav/split-stock-shredder.webp" alt="" decoding="async" fetchpriority="low" loading="lazy" /></span><span class="mms-tag" aria-hidden="true">Stock Shredder</span><span class="mms-txt" aria-hidden="true"><span class="mms-sm">Import. Find.</span><span class="mms-big" style="--w:2.872">Export.</span></span></span><span class="mega-menu-card-caption"><span class="mega-menu-card-name">Stock Shredder</span><span class="mega-menu-card-desc">Raw footage into stock-ready clips.</span><span class="mega-menu-card-about">Finds the usable shots in footage and exports stock-ready clips.</span><span class="mm-meta"><span class="badge badge-live"><span class="badge-icon badge-icon--filled"></span>LIVE</span><span class="mm-dot">·</span><span class="mm-platform">Mac &amp; Windows</span></span></span></a>
+          </div>
+        </div>
+    </div>
+</header>
+
+<main id="main" class="g-main">
+  <article class="g-article">
+    <header class="g-head">
+      <p class="mono g-eyebrow">Stock Shredder · Editor fixes</p>
+      <h1 class="g-title">Missing Fonts or LUTs? Fix Them After a Move</h1>
+      <p class="g-dek">The project opened on the new computer and the titles are in the wrong font and the grade is gone. The footage came along. The fonts and LUTs didn&#x27;t.</p>
+      <p class="mono g-byline">BY THE DEADWORK TEAM <span aria-hidden="true">&middot;</span> UPDATED DEC 3, 2026 <span aria-hidden="true">&middot;</span> 4 MIN READ</p>
+      <p class="g-head-cta"><a class="pill pill-solid" href="../../products/stock-shredder/?code=SHRED&amp;ref=guide&amp;utm_campaign=missing-fonts-luts#trial" data-cta="top">Start with 100 free clips</a></p>
+    </header>
+
+    <figure class="g-cover">
+      <img src="../../assets/img/guides/ss-review-forest.webp" alt="Stock Shredder reviewing a forest clip, with grade and export settings" width="1440" height="720" fetchpriority="high" decoding="async" />
+    </figure>
+    <nav class="g-toc" aria-labelledby="toc">
+      <p class="mono" id="toc">In this guide</p>
+      <ol>
+        <li><a href="#why">Why they go missing</a></li>
+        <li><a href="#fonts">Fix missing fonts</a></li>
+        <li><a href="#luts-premiere">Fix missing LUTs in Premiere Pro</a></li>
+        <li><a href="#luts-fcp">Fix missing LUTs in Final Cut Pro</a></li>
+        <li><a href="#prevent">Stop it on the next project</a></li>
+        <li><a href="#stock">LUTs and stock footage</a></li>
+      </ol>
+    </nav>
+
+    <div class="g-body">
+<div class="g-answer">
+  <p class="mono">The short version</p>
+  <ol>
+    <li>Projects point to fonts and LUTs. They don't carry them.</li>
+    <li>Fonts: install or activate the same font, then reopen.</li>
+    <li>Premiere: Graphics and Titles, Replace Fonts in Project swaps one everywhere.</li>
+    <li>LUTs: copy the files into the app's LUTs folder on the new computer.</li>
+    <li>Next time: keep a fonts and LUTs folder with every project.</li>
+  </ol>
+</div>
+
+<h2 id="why">Why they go missing.</h2>
+<p>A project file stores the name of each font and the path to each LUT. The font files and .cube files stay on the computer where you installed them. Move the project, or open it on a new laptop, and the names point at nothing.</p>
+<p>Adobe says that when a font isn't installed, the app swaps in a default one, which can change the look and layout. Apple says the same thing for LUTs: copying a Final Cut Pro library doesn't copy its custom LUTs, so you have to copy them separately.</p>
+
+<h2 id="fonts">Fix missing fonts.</h2>
+<ol class="g-steps">
+  <li><strong>Find the font name.</strong> Check the computer the project came from, or ask whoever made the titles.</li>
+  <li><strong>Install or activate it.</strong> If it's an Adobe Fonts font, add it through the Creative Cloud desktop app. Adobe says you need to be online and signed in. Otherwise, install the same font file from the foundry you got it from.</li>
+  <li><strong>Restart the app.</strong> Adobe notes new fonts may not show in the font menu until you do.</li>
+  <li><strong>Or swap it everywhere.</strong> In Premiere, choose Graphics and Titles, Replace Fonts in Project. Pick the old font, choose a replacement, and click OK. Every title changes at once.</li>
+</ol>
+
+<h2 id="luts-premiere">Fix missing LUTs in Premiere Pro.</h2>
+<p>Premiere lists custom LUTs from set folders. Put the .cube files there on the new computer and they appear in the Lumetri Color panel.</p>
+<ul class="g-list">
+  <li><strong>Mac:</strong> in Finder choose Go, Go to Folder, and enter ~/Library/Application Support/Adobe/Common/LUTs.</li>
+  <li><strong>Windows:</strong> C:\Users\&lt;user name&gt;\AppData\Roaming\Adobe\Common\LUTs.</li>
+  <li><strong>Creative subfolder:</strong> LUTs here show in Lumetri Color, Creative, Look.</li>
+  <li><strong>Technical subfolder:</strong> LUTs here show in Lumetri Color, Basic Correction, Input LUT.</li>
+  <li><strong>Input folder:</strong> LUTs here show under Modify, Color, Input LUT in Premiere 24.0 and later.</li>
+</ul>
+<p>Adobe says a folder for all users on the computer needs admin rights. The per-user folders above don't.</p>
+
+<h2 id="luts-fcp">Fix missing LUTs in Final Cut Pro.</h2>
+<ul class="g-list">
+  <li><strong>The sign:</strong> a yellow warning button next to the LUT or Camera LUT menu. Click it to import the LUT again or choose another one.</li>
+  <li><strong>Custom LUT effects</strong> live in ~/Library/Application Support/ProApps/Custom LUTs.</li>
+  <li><strong>Imported camera LUTs</strong> live in ~/Library/Application Support/ProApps/Camera LUTs.</li>
+  <li><strong>To move them:</strong> choose Reveal in Finder from the LUT menu, compress the files, and import them on the other Mac. Final Cut Pro takes .cube and .mga files.</li>
+</ul>
+<p class="g-source">Sources: <a href="https://helpx.adobe.com/fonts/kb/resolve-missing-fonts.html" rel="noopener">Adobe, resolve missing fonts</a>, <a href="https://helpx.adobe.com/premiere/desktop/add-text-images/stylize-text/replace-fonts.html" rel="noopener">Adobe, replace fonts in Premiere</a>, <a href="https://helpx.adobe.com/premiere/desktop/correct-color/add-color-effects/install-custom-look-up-table-files.html" rel="noopener">Adobe, install custom LUT files</a>, <a href="https://support.apple.com/guide/final-cut-pro/apply-luts-ver24f966423/mac" rel="noopener">Apple, apply LUTs in Final Cut Pro</a>. Checked December 2026.</p>
+
+<h2 id="prevent">Stop it on the next project.</h2>
+<ul class="g-list">
+  <li><strong>A fonts and LUTs folder</strong> inside every project folder, next to the media. Copy in every font file and .cube you use.</li>
+  <li><strong>Check licenses</strong> before you copy a font to another computer or send it to someone else.</li>
+  <li><strong>Move the whole project folder,</strong> not just the project file. The same rule keeps footage linked: see <a href="../media-offline-relink/">how to relink footage</a>.</li>
+  <li><strong>Name LUTs clearly,</strong> with the camera and color space in the name, so the right one is easy to find again.</li>
+</ul>
+
+<h2 id="stock">LUTs and stock footage.</h2>
+<p>Stock sites want log footage graded first, usually a light Rec 709. A missing LUT is the difference between a clean clip and a flat grey one. <a href="../log-raw-footage-for-stock/">Log footage for stock</a> explains how light the grade should be.</p>
+<p><a href="../../products/stock-shredder/?ref=guide&amp;utm_campaign=missing-fonts-luts" data-cta="body">Stock Shredder</a> keeps your look in the app. It has saved Looks for ARRI, DJI, RED and Sony, or you load your own LUT once. Point it at a folder of raw footage on your Mac or Windows computer and it finds the usable shots, grades them with that Look, and exports each one as its own file with a name and keywords.</p>
+<figure class="g-figure">
+  <img src="../../assets/img/products/stock-shredder/review-light.jpg" alt="Stock Shredder review screen with trimmed clips ready to approve" width="2000" height="1278" loading="lazy" decoding="async" />
+  <figcaption>Review screen. Approve, deny and trim from the keyboard.</figcaption>
+</figure>
+<p>Graded export looks washed out in QuickTime? The <a href="../video-gamma-shift-checker/">gamma shift checker</a> shows why.</p>
+    </div>
+
+    <aside class="g-tools" aria-labelledby="free-tools">
+      <p class="mono" id="free-tools">Free tools</p>
+      <ul>
+        <li><a href="../video-gamma-shift-checker/" data-tool="video-gamma-shift-checker"><strong>Video Gamma Shift Checker</strong><span>Drop in an export. See its color tags and why it looks washed out in QuickTime, plus the fix in Premiere, Resolve and Final Cut.</span><em class="mono">Open <i aria-hidden="true">&rarr;</i></em></a></li>
+        <li><a href="../stock-clip-spec-checker/" data-tool="stock-clip-spec-checker"><strong>Stock Clip Spec Checker</strong><span>Drop in a clip. See its length, size, frame rate and codec, and whether Adobe Stock, Pond5, Shutterstock and Storyblocks would take it.</span><em class="mono">Open <i aria-hidden="true">&rarr;</i></em></a></li>
+      </ul>
+    </aside>
+    <aside class="g-note">
+      <p class="mono">From the team</p>
+      <p>We're DEADWORK STUDIO, the team behind Stock Shredder. Our timings come from our own tests on real footage, and site rules come from each site's own pages. See something out of date? Email <a href="mailto:deadworkstudio@gmail.com">deadworkstudio@gmail.com</a> and we'll fix it.</p>
+    </aside>
+
+    <aside class="g-cta" aria-label="Start with 100 free clips">
+      <p class="mono">Launch offer · Code SHRED</p>
+      <h2>Try it on your own archive.</h2>
+      <p>100 free clips. 7 days to use them. Keywords included. Mac and Windows.</p>
+      <p><a class="pill pill-solid" href="../../products/stock-shredder/?code=SHRED&amp;ref=guide&amp;utm_campaign=missing-fonts-luts#trial" data-cta="end">Start with 100 free clips</a></p>
+      <p class="g-cta-note">No card needed, just your name and email. Start any time before December 31, 2026.</p>
+    </aside>
+
+    <nav class="g-more" aria-labelledby="keep-reading">
+      <h2 id="keep-reading">Keep reading</h2>
+      <ul>
+        <li><a href="../media-offline-relink/" data-related="media-offline-relink"><img src="../../assets/img/guides/ss-import-light-card.webp" alt="" width="640" height="401" loading="lazy" decoding="async" /><span class="mono">Editor fixes <i aria-hidden="true">&middot;</i> <em>4 min</em></span><strong>Media Offline? How to Relink Footage</strong><span class="g-more-dek">You open the project and the timeline is red. The footage is fine. The editor just lost track of where it went.</span><span class="g-more-go mono">Read <i aria-hidden="true">&rarr;</i></span></a></li>
+        <li><a href="../hevc-footage-lagging/" data-related="hevc-footage-lagging"><img src="../../assets/img/guides/ss-review-light-card.webp" alt="" width="640" height="401" loading="lazy" decoding="async" /><span class="mono">Editor fixes <i aria-hidden="true">&middot;</i> <em>4 min</em></span><strong>HEVC Footage Lagging? How to Edit It Smoothly</strong><span class="g-more-dek">The clip plays fine on the phone and crawls on the timeline. HEVC is small on the card because it&#x27;s hard work to play back.</span><span class="g-more-go mono">Read <i aria-hidden="true">&rarr;</i></span></a></li>
+        <li><a href="../variable-frame-rate-phone-footage/" data-related="variable-frame-rate-phone-footage"><img src="../../assets/img/guides/ss-review-forest-card.webp" alt="" width="640" height="401" loading="lazy" decoding="async" /><span class="mono">Editor fixes <i aria-hidden="true">&middot;</i> <em>4 min</em></span><strong>Phone Footage Out of Sync? Fix Variable Frame Rate</strong><span class="g-more-dek">The audio starts fine and slides out of sync a minute in. The frame rate reads 29.88. That&#x27;s variable frame rate, and phones record it all the time.</span><span class="g-more-go mono">Read <i aria-hidden="true">&rarr;</i></span></a></li>
+      </ul>
+    </nav>
+
+    <section class="g-faq" aria-labelledby="faq">
+      <h2 id="faq">FAQ</h2>
+      <details class="g-faq-item"><summary>Why are my fonts different when I open the project on another computer?</summary><p>The project only names the font. If that font isn&#x27;t installed on the new computer, the app swaps in a default one. Install or activate the same font, then reopen the project.</p></details>
+      <details class="g-faq-item"><summary>How do I change every font in a Premiere project at once?</summary><p>Choose Graphics and Titles, Replace Fonts in Project. Pick the font you want to swap out, choose the replacement, and click OK.</p></details>
+      <details class="g-faq-item"><summary>Where do LUTs go in Premiere Pro?</summary><p>On a Mac, ~/Library/Application Support/Adobe/Common/LUTs. On Windows, C:\Users\&lt;user name&gt;\AppData\Roaming\Adobe\Common\LUTs. Creative and Technical subfolders put them in the Lumetri Look and Input LUT menus.</p></details>
+      <details class="g-faq-item"><summary>Where does Final Cut Pro keep LUTs?</summary><p>Custom LUT effects are in ~/Library/Application Support/ProApps/Custom LUTs, and imported camera LUTs are in ~/Library/Application Support/ProApps/Camera LUTs. Copying a library doesn&#x27;t copy them.</p></details>
+      <details class="g-faq-item"><summary>What does the yellow warning next to the LUT menu mean in Final Cut Pro?</summary><p>The LUT the clip uses isn&#x27;t in the LUTs folder on this Mac. Click the warning to import it again or pick a different one.</p></details>
+    </section>
+  </article>
+</main>
+
+<footer class="poster-foot">
+    <p class="foot-email" data-live-clock></p>
+    <div class="foot-social">
+      <a href="https://www.instagram.com/deadworkstudio/" target="_blank" rel="noopener" aria-label="Instagram (opens in a new tab)">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r=".75" fill="currentColor" stroke="none"/></svg>
+      </a>
+      <a href="https://www.tiktok.com/@deadworkstudio" target="_blank" rel="noopener" aria-label="TikTok (opens in a new tab)">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M16.5 2h-3v13.5a3 3 0 1 1-3-3c.2 0 .4 0 .6.05v-3.1a6 6 0 1 0 5.4 6V9.3a7.9 7.9 0 0 0 4.5 1.4V7.6a4.8 4.8 0 0 1-4.5-4.7V2z"/></svg>
+      </a>
+      <a href="https://www.youtube.com/@deadworkstudio" target="_blank" rel="noopener" aria-label="YouTube (opens in a new tab)">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M23.5 6.2a3 3 0 0 0-2.1-2.1C19.5 3.5 12 3.5 12 3.5s-7.5 0-9.4.6A3 3 0 0 0 .5 6.2 31 31 0 0 0 0 12a31 31 0 0 0 .5 5.8 3 3 0 0 0 2.1 2.1c1.9.6 9.4.6 9.4.6s7.5 0 9.4-.6a3 3 0 0 0 2.1-2.1A31 31 0 0 0 24 12a31 31 0 0 0-.5-5.8zM9.6 15.6V8.4L15.8 12z"/></svg>
+      </a>
+    </div>
+    <p class="foot-note">By artists. For artists.</p>
+    <p class="foot-copy">2026 DEADWORK STUDIO</p>
+    <p class="foot-legal"><a href="/guides/">Guides</a> <span class="sep" aria-hidden="true">&middot;</span> <a href="mailto:deadworkstudio@gmail.com?subject=Stock%20Shredder%20support">Support</a> <span class="sep" aria-hidden="true">&middot;</span> <a href="../../legal/terms/#refunds">Refunds</a> <span class="sep" aria-hidden="true">&middot;</span> <a href="../../legal/terms/">Terms</a> <span class="sep" aria-hidden="true">&middot;</span> <a href="../../legal/privacy/">Privacy</a></p>
+  
+    
+  </footer>
+
+<script src="../../assets/js/nav-dropdown.js?v=20261025b"></script>
+<script src="../../assets/js/hide-header.js?v=20261126a"></script>
+<script>
+(function(){var b=document.querySelector('.g-progress span');if(!b)return;var t=0;
+function u(){t=0;var d=document.documentElement,h=d.scrollHeight-innerHeight;b.style.transform='scaleX('+(h>0?Math.min(1,scrollY/h):0)+')';}
+addEventListener('scroll',function(){if(!t){t=1;requestAnimationFrame(u);}},{passive:true});u();
+var r=document.querySelectorAll('.g-race');if('IntersectionObserver' in window){var o=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('is-in');o.unobserve(e.target);}});},{threshold:.35});r.forEach(function(el){o.observe(el);});}})();
+</script>
+<script src="/assets/js/ss-funnel.js?v=20261119a" defer></script>
+<script src="/assets/js/meta-pixel.js?v=20261122a" defer></script>
+</body>
+</html>

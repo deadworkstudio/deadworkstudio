@@ -184,6 +184,7 @@ COVERS = {
     "variable-frame-rate-phone-footage": "ss-review-forest",
     "media-offline-relink": "ss-import-light",
     "hevc-footage-lagging": "ss-review-light",
+    "missing-fonts-luts": "ss-review-forest",
     "prepare-stock-footage-faster": "ss-review-light",
     "raw-footage-to-stock-clips": "ss-import-light",
     "red-r3d-stock-footage": "ss-review-mac",
@@ -437,6 +438,7 @@ HUB = [
             ("Checklists", ["camera-gear-checklist", "film-production-wrap-checklist", "check-gear-before-leaving-set"]),
             ("Tracking your gear", ["keep-track-of-camera-equipment", "check-camera-gear-with-iphone", "track-camera-gear-without-barcodes", "camera-gear-spreadsheet-vs-app"]),
             ("Comparisons", ["loadout-vs-sortly", "offline-camera-gear-checklist-apps"]),
+            ("Rentals", ["track-rented-camera-gear"]),
         ],
     },
     {
@@ -452,10 +454,10 @@ HUB = [
         "product": "stock-shredder", "name": "Stock Shredder", "href": "../products/stock-shredder/",
         "line": "Turning raw footage into stock clips that sell, and getting them onto each site. Stock Shredder does the finding, trimming and naming.",
         "topics": [
-            ("Getting started", ["prepare-stock-footage-faster", "raw-footage-to-stock-clips", "stock-footage-requirements-adobe-pond5-shutterstock", "automatic-stock-footage-clipping", "stock-footage-workflow"]),
+            ("Getting started", ["prepare-stock-footage-faster", "raw-footage-to-stock-clips", "stock-footage-requirements-adobe-pond5-shutterstock", "automatic-stock-footage-clipping", "stock-footage-workflow", "stock-clip-length"]),
             ("Selling on each site", ["stock-footage-rejection-reasons", "adobe-stock-video-workflow", "shutterstock-video-contributor", "pond5-video-upload", "storyblocks-video-contributor"]),
             ("Cameras and formats", ["blackmagic-raw-stock-footage", "red-r3d-stock-footage", "sony-slog3-stock-footage", "drone-footage-for-stock", "log-raw-footage-for-stock"]),
-            ("Editing", ["premiere-pro-batch-export-stock", "variable-frame-rate-phone-footage", "media-offline-relink", "hevc-footage-lagging"]),
+            ("Editing", ["premiere-pro-batch-export-stock", "variable-frame-rate-phone-footage", "media-offline-relink", "hevc-footage-lagging", "missing-fonts-luts"]),
             ("Comparisons", ["xpiks-alternative", "stocksubmitter-alternative"]),
             ("Making money", ["sell-stock-footage", "what-stock-footage-sells", "sell-old-footage-archive", "best-sites-to-sell-stock-footage"]),
         ],
