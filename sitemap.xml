@@ -312,7 +312,7 @@
   </url>
   <url>
     <loc>https://deadworkstudio.com/guides/</loc>
-    <lastmod>2026-12-01</lastmod>
+    <lastmod>2026-12-02</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -437,8 +437,20 @@
     <priority>0.7</priority>
   </url>
   <url>
+    <loc>https://deadworkstudio.com/guides/offline-camera-gear-checklist-apps/</loc>
+    <lastmod>2026-12-02</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
     <loc>https://deadworkstudio.com/guides/offload-camera-cards/</loc>
     <lastmod>2026-11-27</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://deadworkstudio.com/guides/offshoot-alternative/</loc>
+    <lastmod>2026-12-02</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -541,6 +553,12 @@
   <url>
     <loc>https://deadworkstudio.com/guides/stock-upload-sheet-converter/</loc>
     <lastmod>2026-11-25</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://deadworkstudio.com/guides/stocksubmitter-alternative/</loc>
+    <lastmod>2026-12-02</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>

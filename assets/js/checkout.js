@@ -25,6 +25,26 @@
   }
   // The browser's remembered last outside visit (ss-funnel.js), sent only with a checkout so the
   // sale is credited to where this person first came from, even days later. Nothing for GPC/DNT.
+  // Creator Partner code (2026-12-02): a partner's link lands here with ?partner=CODE, or a
+  // visitor types the code in "Have a code?". Remembered on this device for 30 days and sent with
+  // every checkout, where the payments server checks it, adds the partner's discount and credits
+  // the partner. Nothing here decides money; a stale or fake code is simply ignored there.
+  var PARTNER_KEY = 'dw-partner';
+  function rememberPartner(code) {
+    try { localStorage.setItem(PARTNER_KEY, JSON.stringify({ code: code, at: Date.now() })); } catch (err) {}
+  }
+  function partnerCode() {
+    try {
+      var v = JSON.parse(localStorage.getItem(PARTNER_KEY) || 'null');
+      if (v && v.code && Date.now() - v.at < 30 * 864e5) return v.code;
+    } catch (err) {}
+    return undefined;
+  }
+  (function () {
+    var p = new URLSearchParams(window.location.search).get('partner');
+    if (p && /^[A-Za-z0-9]{3,20}$/.test(p)) rememberPartner(p.toUpperCase());
+  })();
+
   function lastTouch() {
     try {
       if (navigator.globalPrivacyControl === true || navigator.doNotTrack === '1') return undefined;
@@ -839,7 +859,7 @@
       headers: { 'Content-Type': 'application/json' },
       // `interval` too, for a Worker that predates `billing` — but the Worker must be deployed
       // first anyway, or 6/12-month buyers would be charged the monthly price.
-      body: JSON.stringify({ planId: currentPlanId, billing: currentPlanInterval, interval: currentPlanInterval === 'year' ? 'year' : 'month', touch: lastTouch() })
+      body: JSON.stringify({ planId: currentPlanId, billing: currentPlanInterval, interval: currentPlanInterval === 'year' ? 'year' : 'month', touch: lastTouch(), partner: partnerCode() })
     })
       .then(function (res) {
         if (!res.ok) throw new Error('Checkout request failed: ' + res.status);
@@ -1088,7 +1108,8 @@
         interval: currentPlanInterval === 'year' ? 'year' : 'month',
         ui: 'custom',
         returnUrl: location.origin + location.pathname,
-        touch: lastTouch()
+        touch: lastTouch(),
+        partner: partnerCode()
       })
     })
       .then(function (res) {
@@ -1475,7 +1496,22 @@
         .then(function (data) {
           done();
           if (!data || !data.valid) {
-            showCodeStatus(T("That code isn't active, but you can still get 100 free clips below."), false);
+            // Not a trial offer: maybe a Creator Partner's code. Keep the SHRED trial on the box
+            // and remember the partner for checkout.
+            fetch(WORKER_URL + '/partner/check?code=' + encodeURIComponent(code))
+              .then(function (res) { return res.json(); })
+              .then(function (p) {
+                if (p && p.valid) {
+                  rememberPartner(p.code);
+                  codeApplied(p.code);
+                  if (trialEmailInput) trialEmailInput.focus();
+                } else {
+                  showCodeStatus(T("That code isn't active, but you can still get 100 free clips below."), false);
+                }
+              })
+              .catch(function () {
+                showCodeStatus(T("That code isn't active, but you can still get 100 free clips below."), false);
+              });
             return;
           }
           currentOfferCode = data.code;
@@ -1531,7 +1567,7 @@
   }
 
   function trialBody(email) {
-    var body = { offer: currentOfferCode, email: email, touch: lastTouch() };
+    var body = { offer: currentOfferCode, email: email, touch: lastTouch(), partner: partnerCode() };
     if (appClaim) body.claim = appClaim;
     if (trialNameInput) {
       body.name = (trialNameInput.value || '').trim();
