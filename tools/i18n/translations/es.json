@@ -1740,6 +1740,17 @@
   "You're on the list. One email when Android is out.": "Ya estás en la lista. Un solo correo cuando salga Android.",
   "Less than a month of Loadout. Worth a look anyway: it checks every item, every time.": "Menos de un mes de Loadout. Igual vale la pena: revisa cada pieza, cada vez.",
   "That is <strong>{months} months</strong> of the monthly plan, or <strong>{years} years</strong> of the yearly plan.": "Equivale a <strong>{months} meses</strong> del plan mensual o <strong>{years} años</strong> del plan anual.",
-  "Saves about {hours} hours a month": "Ahorra unas {hours} horas al mes"
+  "Saves about {hours} hours a month": "Ahorra unas {hours} horas al mes",
+  "We sent your activation key to {email}. Your 7 days and 100 clips start when you first sign in on your computer.": "Te enviamos tu clave de activación a {email}. Tus 7 días y 100 clips empiezan cuando inicies sesión por primera vez en tu computadora.",
+  "When will you be at your computer?": "¿Cuándo estarás en tu computadora?",
+  "We'll email you the link then.": "Te enviaremos el enlace a esa hora.",
+  "Tonight, 7 PM": "Esta noche, 19:00",
+  "Tomorrow, 9 AM": "Mañana, 9:00",
+  "Tomorrow, 12 PM": "Mañana, 12:00",
+  "Pick a time": "Elegir hora",
+  "Set": "Listo",
+  "Pick a time in the next 7 days.": "Elige una hora en los próximos 7 días.",
+  "Could not save. Use the link in your email instead.": "No se pudo guardar. Usa el enlace de tu correo.",
+  "Done. We'll email the link {day} at {time}.": "Listo. Te enviaremos el enlace el {day} a las {time}."
  }
 }
