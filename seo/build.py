@@ -435,7 +435,7 @@ HUB = [
         "topics": [
             ("Checklists", ["camera-gear-checklist", "film-production-wrap-checklist", "check-gear-before-leaving-set"]),
             ("Tracking your gear", ["keep-track-of-camera-equipment", "check-camera-gear-with-iphone", "track-camera-gear-without-barcodes", "camera-gear-spreadsheet-vs-app"]),
-            ("Comparisons", ["loadout-vs-sortly"]),
+            ("Comparisons", ["loadout-vs-sortly", "offline-camera-gear-checklist-apps"]),
         ],
     },
     {
@@ -444,7 +444,7 @@ HUB = [
         "line": "Copying camera cards, checking every file, and knowing when a card is safe to format. Handoff turns green when it is.",
         "topics": [
             ("Offload and verify", ["offload-camera-cards", "dit-checklist", "footage-custody-report", "mhl-file-explained"]),
-            ("Comparisons", ["shotput-pro-alternative"]),
+            ("Comparisons", ["shotput-pro-alternative", "offshoot-alternative"]),
         ],
     },
     {
@@ -455,7 +455,7 @@ HUB = [
             ("Selling on each site", ["stock-footage-rejection-reasons", "adobe-stock-video-workflow", "shutterstock-video-contributor", "pond5-video-upload", "storyblocks-video-contributor"]),
             ("Cameras and formats", ["blackmagic-raw-stock-footage", "red-r3d-stock-footage", "sony-slog3-stock-footage", "drone-footage-for-stock", "log-raw-footage-for-stock"]),
             ("Editing", ["premiere-pro-batch-export-stock", "variable-frame-rate-phone-footage", "media-offline-relink"]),
-            ("Comparisons", ["xpiks-alternative"]),
+            ("Comparisons", ["xpiks-alternative", "stocksubmitter-alternative"]),
             ("Making money", ["sell-stock-footage", "what-stock-footage-sells", "sell-old-footage-archive", "best-sites-to-sell-stock-footage"]),
         ],
     },
