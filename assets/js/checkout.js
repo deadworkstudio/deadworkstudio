@@ -619,6 +619,7 @@
   // Board #15 follow-up (Daniel 2026-11-25): phones can send the open-on-your-computer link to the
   // address their computer uses. The Worker hands this browser a short-lived token for it.
   var trialForwardToken = null;
+  var trialGoCode = null;
   function addSendElsewhere(afterEl) {
     if (!trialForwardToken || !afterEl || document.querySelector('[data-send-elsewhere]')) return;
     var box = document.createElement('div');
@@ -753,6 +754,59 @@
     afterEl.parentNode.insertBefore(box, afterEl.nextSibling);
   }
 
+  // Phone-to-computer (Daniel 2026-12-03, "the phone is the bridge"): the code they type at
+  // deadworkstudio.com/go on the computer. No inbox needed there; the page signs the app in.
+  function addGoCode(afterEl) {
+    if (!trialGoCode || !afterEl || document.querySelector('[data-go-code]')) return;
+    var box = document.createElement('div');
+    box.className = 'go-code';
+    box.setAttribute('data-go-code', '');
+    var q = document.createElement('p');
+    q.className = 'desk-time-q';
+    q.textContent = T('On your computer, go to');
+    var url = document.createElement('p');
+    url.className = 'go-code-url';
+    url.textContent = 'deadworkstudio.com/go';
+    var sub = document.createElement('p');
+    sub.className = 'desk-time-sub';
+    sub.textContent = T('and type this code:');
+    var code = document.createElement('p');
+    code.className = 'go-code-code';
+    code.textContent = trialGoCode;
+    code.setAttribute('aria-label', trialGoCode.split('').join(' '));
+    var note = document.createElement('p');
+    note.className = 'desk-time-sub';
+    note.textContent = T('It starts the right download and opens Stock Shredder signed in. Take a photo of this screen so you have it.');
+    box.appendChild(q); box.appendChild(url); box.appendChild(sub); box.appendChild(code); box.appendChild(note);
+    afterEl.parentNode.insertBefore(box, afterEl.nextSibling);
+    step('trial-go-code-shown');
+  }
+
+  // Phone sign-ups (Daniel 12-3): offer a 15-minute setup call right under the computer-time box,
+  // the one next step that works from the phone. Opens Daniel's Google Calendar booking page.
+  var BOOK_CALL_URL = 'https://calendar.google.com/calendar/appointments/schedules/AcZssZ1c-uW9LOaQB_pb-Etq52JLdijbgUD0-nw_tlTDKr2XE_geFnQC8TddcC6mWzI88wFhwP3oG96B';
+  function addBookCall(afterEl) {
+    if (!afterEl || document.querySelector('[data-book-call]')) return;
+    var box = document.createElement('div');
+    box.className = 'book-call';
+    box.setAttribute('data-book-call', '');
+    var q = document.createElement('p');
+    q.className = 'desk-time-q';
+    q.textContent = T('Rather do it together?');
+    var sub = document.createElement('p');
+    sub.className = 'desk-time-sub';
+    sub.textContent = T("Book 15 minutes and we'll set it up with you on a Google Meet call.");
+    var a = document.createElement('a');
+    a.className = 'desk-time-pick book-call-link';
+    a.href = BOOK_CALL_URL;
+    a.target = '_blank';
+    a.rel = 'noopener';
+    a.textContent = T('Book 15 minutes');
+    a.addEventListener('click', function () { step('trial-book-call'); });
+    box.appendChild(q); box.appendChild(sub); box.appendChild(a);
+    afterEl.parentNode.insertBefore(box, afterEl.nextSibling);
+  }
+
   function showSuccess(activationKey, trial, firstName, sentTo) {
     var finishedSessionId = sessionId;
     teardownCheckout();
@@ -824,7 +878,9 @@
         try { var pr = vid.play(); if (pr && pr.catch) pr.catch(function () {}); } catch (e) {}
       }
       // Constraint fix #3: right under the steps, above the demo, so it's the first thing they see.
-      if (onPhone && keyByEmail) addDeskTime(successSteps);
+      if (onPhone) addGoCode(successSteps);
+      if (onPhone && keyByEmail) addDeskTime(document.querySelector('[data-go-code]') || successSteps);
+      if (onPhone) addBookCall(document.querySelector('[data-desk-time]') || successSteps);
     }
 
     // Show the visitor's own platform as the big button, the other platform as a small secondary
@@ -1610,6 +1666,7 @@
           sessionId = result.data.sessionId || null;
           currentCheckoutIsTrial = true;
           trialForwardToken = result.data.forwardToken || null;
+          trialGoCode = /^[A-Z0-9]{4}$/.test(result.data.goCode || '') ? result.data.goCode : null;
           showSuccess(result.data.activationKey || null, result.data.trial, result.data.firstName, trialEmailInput ? (trialEmailInput.value || '').trim() : '');
           var reduceMotionNc = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
           if (success && success.scrollIntoView) success.scrollIntoView({ block: 'start', behavior: reduceMotionNc ? 'auto' : 'smooth' });

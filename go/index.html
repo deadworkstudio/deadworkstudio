@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<meta name="theme-color" content="#F4F1EA" />
+<meta name="robots" content="noindex" />
+<title>DEADWORK — Connect your computer</title>
+<link rel="icon" href="/assets/img/brand/favicon.png" />
+<style>
+@font-face { font-family: 'Anton'; src: url('/assets/fonts/anton.woff2') format('woff2'); font-weight: 400; font-display: swap; }
+@font-face { font-family: 'Archivo'; src: url('/assets/fonts/archivo-variable.woff2') format('woff2'); font-weight: 100 900; font-display: swap; }
+@font-face { font-family: 'JetBrains Mono'; src: url('/assets/fonts/jetbrains-mono-500.woff2?v=20261027a') format('woff2'); font-weight: 500; font-display: swap; }
+:root { --bg: #F4F1EA; --ink: #141412; --ink-2: #57544C; --line: #C9C4B8; }
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--bg); color: var(--ink); font: 400 17px/1.55 'Archivo', 'Helvetica Neue', Arial, sans-serif; -webkit-font-smoothing: antialiased; }
+main { max-width: 520px; margin: 0 auto; padding: 48px 16px 64px; text-align: center; }
+.wm { display: block; width: 150px; height: auto; margin: 0 auto 36px; }
+.logo { display: block; width: 240px; max-width: 70%; height: auto; margin: 0 auto 20px; }
+.eyebrow { font: 500 11px/1.4 'JetBrains Mono', ui-monospace, Menlo, monospace; letter-spacing: .2em; text-transform: uppercase; color: var(--ink-2); margin: 0 0 10px; }
+h1 { font: 400 clamp(40px, 9vw, 60px)/1 'Anton', Impact, sans-serif; text-transform: uppercase; margin: 0 0 14px; }
+.sub { color: var(--ink-2); margin: 0 auto 28px; max-width: 420px; }
+form { display: flex; flex-direction: column; gap: 12px; align-items: center; }
+input { width: 100%; max-width: 280px; padding: 14px 12px; border: 1px solid var(--ink); background: #fff; color: var(--ink); text-align: center; font: 500 34px/1 'JetBrains Mono', ui-monospace, Menlo, monospace; letter-spacing: .35em; text-transform: uppercase; }
+input:focus-visible, button:focus-visible { outline: 2px solid var(--ink); outline-offset: 3px; }
+button { width: 100%; max-width: 280px; min-height: 52px; border: 0; background: var(--ink); color: var(--bg); font: 500 12px/1 'JetBrains Mono', ui-monospace, Menlo, monospace; letter-spacing: .16em; text-transform: uppercase; cursor: pointer; }
+.msg { min-height: 1.5em; margin: 4px 0 0; font-size: 15px; color: #C8201A; }
+.help { margin-top: 36px; font-size: 14px; color: var(--ink-2); }
+.help a { color: var(--ink); }
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) { --bg: #0A0A09; --ink: #EDE8DC; --ink-2: #A39E92; --line: #3A3833; }
+  :root:not([data-theme="light"]) input { background: #141412; }
+  :root:not([data-theme="light"]) .wm-black { display: none; }
+}
+:root:not([data-theme="light"]) .wm-bone { display: none; }
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) .wm-bone { display: block; } }
+</style>
+<!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "d02ee5ff4dd84531b48aa1da2c7b63a9"}'></script><!-- End Cloudflare Web Analytics -->
+</head>
+<body>
+<main>
+  <a href="/" aria-label="DEADWORK home"><img class="wm wm-black" src="/assets/img/brand/deadwork-wordmark-black.webp" alt="DEADWORK" width="300" height="60" /><img class="wm wm-bone" src="/assets/img/brand/deadwork-wordmark-bone.webp" alt="" width="300" height="60" /></a>
+  <img class="logo" src="/assets/img/brand/product-logos/clean/stock-shredder.png" alt="Stock Shredder" width="900" height="241" />
+  <p class="eyebrow">Free trial · 100 clips</p>
+  <h1>Connect your computer</h1>
+  <p class="sub">Type the code from your phone. We'll start the right download for this computer, and Stock Shredder opens signed in.</p>
+  <form id="go" novalidate>
+    <label for="code" class="eyebrow" style="margin:0">Your code</label>
+    <input id="code" name="c" autocomplete="off" autocapitalize="characters" spellcheck="false" maxlength="9" inputmode="text" placeholder="K7QP" aria-describedby="msg" />
+    <button type="submit">Connect</button>
+    <p class="msg" id="msg" role="status"></p>
+  </form>
+  <p class="help">No code? Open the welcome email on this computer and click <strong>Open on my computer</strong>. Stuck? <a href="mailto:daniel@deadworkstudio.com">Email us</a>.</p>
+</main>
+<script>
+(function () {
+  var API = 'https://api.deadworkstudio.com';
+  var OK = 'ACDEFGHJKMNPQRTUVWXY34679';
+  var input = document.getElementById('code'), msg = document.getElementById('msg');
+  var fromLink = new URLSearchParams(location.search).get('c');
+  if (fromLink) input.value = fromLink;
+  input.focus();
+  document.getElementById('go').addEventListener('submit', function (e) {
+    e.preventDefault();
+    var c = (input.value || '').toUpperCase().replace(/[\s-]/g, '');
+    var valid = c.length === 4 && c.split('').every(function (ch) { return OK.indexOf(ch) !== -1; });
+    if (!valid) { msg.textContent = 'Codes are 4 letters and numbers, like K7QP. Check it on your phone.'; input.focus(); return; }
+    msg.textContent = '';
+    location.href = API + '/go?c=' + encodeURIComponent(c);
+  });
+})();
+</script>
+<script src="/assets/js/ss-funnel.js?v=20261119a" defer></script>
+</body>
+</html>

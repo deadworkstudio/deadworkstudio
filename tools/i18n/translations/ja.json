@@ -1752,5 +1752,11 @@
   "Pick a time in the next 7 days.": "7日以内の時間を選んでください。",
   "Could not save. Use the link in your email instead.": "保存できませんでした。メールのリンクを使ってください。",
   "Done. We'll email the link {day} at {time}.": "完了。{day} {time}にリンクをメールします。"
- }
+ },
+  "Rather do it together?": "一緒に設定しませんか？",
+  "Book 15 minutes and we'll set it up with you on a Google Meet call.": "15分の通話を予約すれば、Google Meetで一緒にセットアップします。",
+  "Book 15 minutes": "15分を予約する",
+  "On your computer, go to": "パソコンで次のページを開き",
+  "and type this code:": "このコードを入力してください：",
+  "It starts the right download and opens Stock Shredder signed in. Take a photo of this screen so you have it.": "パソコンに合ったダウンロードが始まり、Stock Shredderがサインイン済みで開きます。この画面を写真に撮っておくと便利です。"
 }
