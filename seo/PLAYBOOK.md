@@ -201,7 +201,7 @@ Daily: the next ready draft is offered to Daniel; one new row is drafted so abou
 | 39 | how many clips from one shoot day | clips-per-shoot-day | To draft |
 | 40 | shoot more sellable stock on every job | shoot-sellable-stock | To draft |
 | 41 | wedding videographer extra footage to stock | wedding-footage-to-stock | To draft |
-| 42 | travel footage to stock | travel-footage-to-stock | To draft |
+| 42 | travel footage to stock | travel-footage-to-stock | Draft ready 12-04 |
 | 43 | process footage overnight | process-footage-overnight | To draft |
 | 44 | hard drive setup and backup for a stock archive | stock-footage-drive-setup | To draft |
 | 45 | stocksubmitter alternative | stocksubmitter-alternative | To draft |
