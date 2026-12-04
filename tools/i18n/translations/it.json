@@ -1758,5 +1758,11 @@
   "Pick a time in the next 7 days.": "Scegli un orario nei prossimi 7 giorni.",
   "Could not save. Use the link in your email instead.": "Impossibile salvare. Usa il link nella tua email.",
   "Done. We'll email the link {day} at {time}.": "Fatto. Ti invieremo il link {day} alle {time}."
- }
+ },
+  "Rather do it together?": "Preferisci farlo insieme?",
+  "Book 15 minutes and we'll set it up with you on a Google Meet call.": "Prenota 15 minuti e lo configuriamo con te in una chiamata Google Meet.",
+  "Book 15 minutes": "Prenota 15 minuti",
+  "On your computer, go to": "Sul tuo computer, vai su",
+  "and type this code:": "e scrivi questo codice:",
+  "It starts the right download and opens Stock Shredder signed in. Take a photo of this screen so you have it.": "Parte il download giusto e Stock Shredder si apre con l'accesso già fatto. Fai una foto a questa schermata per averlo a portata di mano."
 }
