@@ -25,8 +25,11 @@ input { width: 100%; max-width: 280px; padding: 14px 12px; border: 1px solid var
 input:focus-visible, button:focus-visible { outline: 2px solid var(--ink); outline-offset: 3px; }
 button { width: 100%; max-width: 280px; min-height: 52px; border: 0; background: var(--ink); color: var(--bg); font: 500 12px/1 'JetBrains Mono', ui-monospace, Menlo, monospace; letter-spacing: .16em; text-transform: uppercase; cursor: pointer; }
 .msg { min-height: 1.5em; margin: 4px 0 0; font-size: 15px; color: #C8201A; }
-.help { margin-top: 36px; font-size: 14px; color: var(--ink-2); }
-.help a { color: var(--ink); }
+.help { max-width: 320px; margin: 32px auto 0; padding-top: 18px; border-top: 1px solid var(--line); font-size: 14px; line-height: 1.5; color: var(--ink-2); }
+.help p { margin: 0 0 12px; text-wrap: balance; }
+.help p:last-child { margin: 0; }
+.help-k { display: block; margin-bottom: 4px; font: 500 11px/1.4 'JetBrains Mono', ui-monospace, Menlo, monospace; letter-spacing: .2em; text-transform: uppercase; color: var(--ink); }
+.help a { color: var(--ink); text-underline-offset: 3px; }
 @media (prefers-color-scheme: dark) {
   :root:not([data-theme="light"]) { --bg: #0A0A09; --ink: #EDE8DC; --ink-2: #A39E92; --line: #3A3833; }
   :root:not([data-theme="light"]) input { background: #141412; }
@@ -50,7 +53,10 @@ button { width: 100%; max-width: 280px; min-height: 52px; border: 0; background:
     <button type="submit">Connect</button>
     <p class="msg" id="msg" role="status"></p>
   </form>
-  <p class="help">No code? Open the welcome email on this computer and click <strong>Open on my computer</strong>. Stuck? <a href="mailto:daniel@deadworkstudio.com">Email us</a>.</p>
+  <div class="help">
+    <p><span class="help-k">No code?</span>Open your welcome email on this computer and click Open on my computer.</p>
+    <p><span class="help-k">Stuck?</span><a href="mailto:daniel@deadworkstudio.com">Email us</a></p>
+  </div>
 </main>
 <script>
 (function () {
