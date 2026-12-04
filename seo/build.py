@@ -435,7 +435,7 @@ HUB = [
         "start": ["camera-gear-checklist", "camera-gear-inventory-apps", "camera-gear-checklist-maker"],
         "tools_first": True,
         "topics": [
-            ("Checklists", ["camera-gear-checklist", "film-production-wrap-checklist", "check-gear-before-leaving-set"]),
+            ("Checklists", ["camera-gear-checklist", "film-production-wrap-checklist", "check-gear-before-leaving-set", "manual-vs-camera-gear-check"]),
             ("Tracking your gear", ["keep-track-of-camera-equipment", "check-camera-gear-with-iphone", "track-camera-gear-without-barcodes", "camera-gear-spreadsheet-vs-app"]),
             ("Comparisons", ["loadout-vs-sortly", "offline-camera-gear-checklist-apps"]),
             ("Rentals", ["track-rented-camera-gear"]),
