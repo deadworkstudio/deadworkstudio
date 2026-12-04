@@ -436,11 +436,11 @@ main > section.tools { --bg: #EBE5D8; background: var(--bg); padding: clamp(56px
 .pricing-inc li { position: relative; padding-left: 16px; font-size: 14px; font-weight: 600; color: var(--ink); }
 .pricing-inc li::before { content: '+'; position: absolute; left: 0; top: -1px; font: 500 14px/1.4 var(--mono); color: var(--green); }
 /* what Pro and Studio add: two real screens, quiet, under the plan cards */
-/* what Pro and Studio add: each real screen sits under the plan card it belongs to */
+/* Keywords (every plan) and the phone (Pro and Studio): centred under the four plan cards (Daniel 2026-12-04) */
 .upgrade-row { display: grid; grid-template-columns: repeat(4, 1fr); margin: 36px calc(-1 * var(--gutter)) 0; text-align: center; }
 .upgrade { display: flex; flex-direction: column; align-items: center; gap: 18px; padding: 26px 20px 30px; border-top: 1px solid var(--line); }
-.upgrade--kw { grid-column: 3; }
-.upgrade--phone { grid-column: 4; border-left: 1px solid var(--line); }
+.upgrade--kw { grid-column: 2; }
+.upgrade--phone { grid-column: 3; border-left: 1px solid var(--line); }
 /* The Pro/Studio row lines up under the plan cards, so it goes away with them during checkout and after purchase. */
 .pricing-grid[hidden] ~ .upgrade-row { display: none; }
 .upgrade .mono { color: var(--ink-3); }
