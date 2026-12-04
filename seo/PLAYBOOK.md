@@ -175,7 +175,7 @@ Daily: the next ready draft is offered to Daniel; one new row is drafted so abou
 | 13 | why stock footage gets rejected | stock-footage-rejection-reasons | To draft |
 | 14 | sell old footage archive | sell-old-footage-archive | To draft |
 | 15 | best software for stock footage contributors | best-stock-footage-software | To draft |
-| 16 | davinci resolve batch export clips for stock | resolve-batch-export-stock | Draft ready 12-03 |
+| 16 | davinci resolve batch export clips for stock | resolve-batch-export-stock | LIVE 12-04 (main 054802a) |
 | 17 | how long should stock footage clips be | stock-clip-length | LIVE 12-03 (main 47bcd5d); was Draft ready 11-29 (site limits checked 11-29 on Adobe dos and don'ts, Pond5, Shutterstock) |
 | 18 | pond5 vs adobe stock vs shutterstock for video | pond5-vs-adobe-stock-vs-shutterstock | To draft |
 | 19 | upload log or graded footage to stock | log-vs-graded-stock-footage | To draft |
@@ -232,7 +232,7 @@ Handoff is not out yet (site status PROCESSING). Guides use the "Notify me at la
 | H5 | how many backups of footage on set / 3-2-1 footage backup | footage-backup-rule | LIVE 12-03 (main 47bcd5d) |
 | H6 | ShotPut Pro alternative | shotput-pro-alternative | LIVE 12-01 (= C3) |
 | H7 | OffShoot alternative | offshoot-alternative | To draft (same) |
-| H8 | drag and drop footage safe? / copy vs verify | drag-and-drop-footage | Draft ready 12-04 |
+| H8 | drag and drop footage safe? / copy vs verify | drag-and-drop-footage | LIVE 12-04 (main 054802a) |
 | H9 | camera card got corrupted / recover footage before formatting | corrupted-camera-card | To draft (no recovery promises) |
 | H10 | chain of custody footage / footage delivery report for insurers | footage-custody-report | LIVE 11-29 (main 17b2ebf, indexing requested 11-30) |
 | H11 | camera card naming and reel numbers | camera-card-naming | To draft |
@@ -260,7 +260,7 @@ General filmmaker and editor problems, where a DEADWORK tool fits naturally. Rea
 
 | # | Target search | Slug | Product | Status |
 |---|---|---|---|---|
-| F1 | how to sort hours of raw footage fast / organize client footage for editing (Reddit post Daniel shared: an editor with 26 hours of unsorted client footage from main cam, side cams and drone, and one week to cut a vlog) | sort-raw-footage-fast | Stock Shredder (finding usable moments) + Handoff (offload and organize) | Draft ready 12-03 |
+| F1 | how to sort hours of raw footage fast / organize client footage for editing (Reddit post Daniel shared: an editor with 26 hours of unsorted client footage from main cam, side cams and drone, and one week to cut a vlog) | sort-raw-footage-fast | Stock Shredder (finding usable moments) + Handoff (offload and organize) | LIVE 12-04 (main 054802a) |
 
 **Daniel's list (12-01, ideas from ChatGPT):** "keep ideas but remove scene lock production connection for now". Rows below keep his order. Titles say "team" (wording rule); the target search keeps the words people type. RULE (Daniel 12-01): never use his name anywhere (no byline, author page, bio, or links/citations to his No Film School or Raindance articles, since those carry his name). Bylines stay "the DEADWORK team". Write general, checkable advice; never invent stories. Before drafting a Set Control row, check Set Control has a guide CTA in seo/build.py (waitlist, like Handoff's launch list). Rows marked "—" need a product that truly fits, chosen at draft time, or Daniel's OK to run without one.
 
