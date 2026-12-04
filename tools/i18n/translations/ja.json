@@ -1634,7 +1634,13 @@
   "Saves about 8 hours a month": "月に約8時間を節約",
   "Saves about 20 hours a month": "月に約20時間を節約",
   "Saves about 40 hours a month": "月に約40時間を節約",
-  "Saves about 67 hours a month": "月に約67時間を節約"
+  "Saves about 67 hours a month": "月に約67時間を節約",
+  "Your Mac or PC keeps working while you're away. Included with Pro and Studio.": "離れている間もMacやPCが作業を続けます。ProとStudioに含まれます。",
+  "Process footage anywhere without being at your computer. With Pro or Studio, you can approve or deny clips from your phone while Stock Shredder runs on your Mac or PC. <a href=\"https://apps.apple.com/app/stock-shredder/id6824343460\">Get it on the App Store</a>.": "コンピュータの前にいなくても、どこからでも映像を処理できます。Pro または Studio プランなら、Stock Shredder が Mac や PC で動いている間に、スマートフォンからクリップを承認・却下できます。<a href=\"https://apps.apple.com/app/stock-shredder/id6824343460\">App Store で入手</a>。",
+  "Upload sheets for every major site. Sends straight to Shutterstock and Pond5. Every plan.": "主要サイト向けのアップロードシート。ShutterstockとPond5へ直接送信。全プラン。",
+  "Title, description and keywords saved inside every clip. Every plan.": "タイトル、説明、キーワードを各クリップ内に保存。全プラン。",
+  "What's included": "含まれるもの",
+  "Every plan": "全プラン"
  },
  "script": {
   "/mo": "/月",

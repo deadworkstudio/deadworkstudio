@@ -1634,7 +1634,13 @@
   "Saves about 8 hours a month": "每月节省约 8 小时",
   "Saves about 20 hours a month": "每月节省约 20 小时",
   "Saves about 40 hours a month": "每月节省约 40 小时",
-  "Saves about 67 hours a month": "每月节省约 67 小时"
+  "Saves about 67 hours a month": "每月节省约 67 小时",
+  "Your Mac or PC keeps working while you're away. Included with Pro and Studio.": "你不在时，Mac 或 PC 会继续工作。Pro 和 Studio 已包含。",
+  "What's included": "包含内容",
+  "Process footage anywhere without being at your computer. With Pro or Studio, you can approve or deny clips from your phone while Stock Shredder runs on your Mac or PC. <a href=\"https://apps.apple.com/app/stock-shredder/id6824343460\">Get it on the App Store</a>.": "随时随地处理素材，无需守在电脑前。使用 Pro 或 Studio 套餐，你可以在 Stock Shredder 于 Mac 或 PC 上运行时，用手机批准或拒绝片段。<a href=\"https://apps.apple.com/app/stock-shredder/id6824343460\">在 App Store 获取</a>。",
+  "Upload sheets for every major site. Sends straight to Shutterstock and Pond5. Every plan.": "适用于各大网站的上传表格。直接发送到 Shutterstock 和 Pond5。所有套餐。",
+  "Title, description and keywords saved inside every clip. Every plan.": "标题、描述和关键词保存在每个片段里。所有套餐。",
+  "Every plan": "所有套餐"
  },
  "script": {
   "/mo": "/月",
