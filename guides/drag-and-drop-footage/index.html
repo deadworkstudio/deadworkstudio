@@ -1,0 +1,245 @@
+<!doctype html>
+<html lang="en" data-product="handoff">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<meta name="theme-color" content="#F4F1EA" />
+<meta name="robots" content="noindex" />
+<title>Is Drag and Drop Safe for Camera Footage? Copy vs Verify | DEADWORK</title>
+<meta name="description" content="What a drag-and-drop copy does and doesn&#x27;t prove, how to check it by hand, and when to use an offload app that reads every file back." />
+<link rel="canonical" href="https://deadworkstudio.com/guides/drag-and-drop-footage/" />
+<meta property="og:type" content="article" />
+<meta property="og:url" content="https://deadworkstudio.com/guides/drag-and-drop-footage/" />
+<meta property="og:title" content="Is Drag and Drop Safe for Camera Footage? Copy vs Verify" />
+<meta property="og:description" content="What a drag-and-drop copy does and doesn&#x27;t prove, how to check it by hand, and when to use an offload app that reads every file back." />
+<meta property="og:image" content="https://deadworkstudio.com/assets/img/brand/share-handoff.jpg" />
+<meta property="og:image:width" content="1200" />
+<meta property="og:image:height" content="630" />
+<meta property="og:site_name" content="DEADWORK" />
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:title" content="Is Drag and Drop Safe for Camera Footage? Copy vs Verify" />
+<meta name="twitter:description" content="What a drag-and-drop copy does and doesn&#x27;t prove, how to check it by hand, and when to use an offload app that reads every file back." />
+<meta name="twitter:image" content="https://deadworkstudio.com/assets/img/brand/share-handoff.jpg" />
+<link rel="icon" href="../../assets/img/brand/favicon.png" type="image/png" />
+<link rel="apple-touch-icon" href="../../assets/img/brand/apple-touch-icon.png" />
+<link rel="preload" href="../../assets/fonts/archivo-variable.woff2" as="font" type="font/woff2" crossorigin />
+<link rel="stylesheet" href="../../assets/css/buttons.css?v=20261027a" />
+<link rel="stylesheet" href="../../assets/css/ss-page.css?v=20261126pb" />
+<link rel="stylesheet" href="../../assets/css/nav-v2.css?v=20261126a" />
+<link rel="stylesheet" href="../../assets/css/guide.css?v=20261129a" />
+<!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "d02ee5ff4dd84531b48aa1da2c7b63a9"}'></script><!-- End Cloudflare Web Analytics -->
+<script type="application/ld+json">[{"@context": "https://schema.org", "@type": "Article", "headline": "Is Drag and Drop Safe for Camera Footage?", "description": "What a drag-and-drop copy does and doesn't prove, how to check it by hand, and when to use an offload app that reads every file back.", "datePublished": "2026-12-04", "dateModified": "2026-12-04", "author": {"@type": "Organization", "name": "DEADWORK STUDIO", "url": "https://deadworkstudio.com"}, "publisher": {"@type": "Organization", "name": "DEADWORK STUDIO", "url": "https://deadworkstudio.com"}, "mainEntityOfPage": "https://deadworkstudio.com/guides/drag-and-drop-footage/", "image": "https://deadworkstudio.com/assets/img/brand/share-handoff.jpg"}, {"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Is it safe to drag and drop footage from a camera card?", "acceptedAnswer": {"@type": "Answer", "text": "The copy itself usually works. What it doesn't give you is proof that every file arrived intact. Check the copy before you format the card."}}, {"@type": "Question", "name": "Should I copy the whole card or just the clip files?", "acceptedAnswer": {"@type": "Answer", "text": "The whole card, folder structure included. Cameras keep metadata and sidecar files next to the clips, and some editing apps need that structure to read the footage properly."}}, {"@type": "Question", "name": "How do I check a drag-and-drop copy by hand?", "acceptedAnswer": {"@type": "Answer", "text": "Compare the file count and total size of the card and the copy, then open a few clips from the start, middle and end. That catches missing files. It won't catch a file that copied with damage inside it."}}, {"@type": "Question", "name": "What does verify mean for footage?", "acceptedAnswer": {"@type": "Answer", "text": "Reading each copied file back and comparing it to the original, usually with a checksum. If even one byte differs, the checksum won't match."}}, {"@type": "Question", "name": "Do I need special software to offload footage?", "acceptedAnswer": {"@type": "Answer", "text": "Not to copy it. You need something that checks every file if you want to format the card with confidence."}}]}]</script>
+</head>
+<body class="ss guide">
+<div class="g-progress" aria-hidden="true"><span></span></div>
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="poster-head" data-sh>
+    <span class="poster-meta-left">06 Tools</span>
+    <nav class="nav-tabs nav-tabs--pre" aria-label="Pre-production and production tools">
+      <div class="nav-tab" data-nav-tab>
+        <button class="nav-tab-trigger" type="button" aria-expanded="false" aria-controls="mega-menu" data-nav-trigger data-mega-group="pre">Pre-Production</button>
+      </div>
+      <div class="nav-tab" data-nav-tab>
+        <button class="nav-tab-trigger" type="button" aria-expanded="false" aria-controls="mega-menu" data-nav-trigger data-mega-group="production">Production</button>
+      </div>
+    </nav>
+
+    <p class="poster-brand"><a href="../../home/"><img src="../../assets/img/brand/deadwork-wordmark-black-nr.webp" alt="DEADWORK" width="1854" height="394"></a></p>
+
+    <nav class="nav-tabs nav-tabs--post" aria-label="Post-production and studio">
+      <div class="nav-tab" data-nav-tab>
+        <button class="nav-tab-trigger" type="button" aria-expanded="false" aria-controls="mega-menu" data-nav-trigger data-mega-group="post">Post-Production</button>
+      </div>
+      <div class="nav-tab" data-nav-tab>
+        <a class="nav-tab-trigger" href="../../studio/">Studio</a>
+      </div>
+    </nav>
+    <span class="poster-meta-right">Est. Los Angeles</span>
+
+    <div class="mega-menu" id="mega-menu" data-mega-menu>
+        <div class="mega-menu-group" data-mega-group="pre">
+          <p class="mega-menu-eyebrow">I · Pre-Production</p>
+          <div class="mega-menu-cards">
+            <a class="mega-menu-card mm-plate" href="../../products/scene-lock/"><span class="mega-menu-card-img mm-plate-box mm-split"><span class="mms-img" aria-hidden="true"><img src="../../assets/img/nav/split-scene-lock.webp" alt="" decoding="async" fetchpriority="low" loading="lazy" /></span><span class="mms-tag" aria-hidden="true">Scene Lock</span><span class="mms-txt" aria-hidden="true"><span class="mms-sm">Plan. Shoot.</span><span class="mms-big" style="--w:2.872">Locked.</span></span></span><span class="mega-menu-card-caption"><span class="mega-menu-card-name">Scene Lock</span><span class="mega-menu-card-desc">Plan smarter. Execute better.</span><span class="mega-menu-card-about">Storyboards, shot lists and the schedule in one place.</span><span class="mm-meta"><span class="badge badge-dev"><span class="badge-icon"></span>IN DEVELOPMENT</span><span class="mm-dot">·</span><span class="mm-platform">Mac, iPhone &amp; Android</span></span></span></a>
+            <a class="mega-menu-card mm-plate" href="../../products/set-control/"><span class="mega-menu-card-img mm-plate-box mm-split"><span class="mms-img" aria-hidden="true"><img src="../../assets/img/nav/split-set-control.webp" alt="" decoding="async" fetchpriority="low" loading="lazy" /></span><span class="mms-tag" aria-hidden="true">Set Control</span><span class="mms-txt" aria-hidden="true"><span class="mms-sm">Sent. Seen.</span><span class="mms-big" style="--w:4.237">Confirmed.</span></span></span><span class="mega-menu-card-caption"><span class="mega-menu-card-name">Set Control</span><span class="mega-menu-card-desc">Every team member. Every detail. In sync.</span><span class="mega-menu-card-about">Call sheets and every change, sent to the whole team.</span><span class="mm-meta"><span class="badge badge-dev"><span class="badge-icon"></span>IN DEVELOPMENT</span><span class="mm-dot">·</span><span class="mm-platform">Mac, iPhone &amp; Android</span></span></span></a>
+          </div>
+        </div>
+        <div class="mega-menu-group" data-mega-group="production">
+          <p class="mega-menu-eyebrow">II · Production</p>
+          <div class="mega-menu-cards">
+            <a class="mega-menu-card mm-plate" href="../../products/loadout/"><span class="mega-menu-card-img mm-plate-box mm-split"><span class="mms-img" aria-hidden="true"><img src="../../assets/img/nav/split-loadout.webp" alt="" decoding="async" fetchpriority="low" loading="lazy" /></span><span class="mms-tag" aria-hidden="true">Loadout</span><span class="mms-txt" aria-hidden="true"><span class="mms-sm">Pack. Scan.</span><span class="mms-big" style="--w:4.374">Accounted.</span></span></span><span class="mega-menu-card-caption"><span class="mega-menu-card-name">Loadout</span><span class="mega-menu-card-desc">Never leave gear behind.</span><span class="mega-menu-card-about">Pan your phone across a packed case and see what's missing.</span><span class="mm-meta"><span class="badge badge-live"><span class="badge-icon badge-icon--filled"></span>LIVE</span><span class="mm-dot">·</span><span class="mm-platform">iPhone &middot; Android coming soon</span></span></span></a>
+            <a class="mega-menu-card mm-plate" href="../../products/handoff/"><span class="mega-menu-card-img mm-plate-box mm-split"><span class="mms-img" aria-hidden="true"><img src="../../assets/img/nav/split-handoff.webp" alt="" decoding="async" fetchpriority="low" loading="lazy" /></span><span class="mms-tag" aria-hidden="true">Handoff</span><span class="mms-txt" aria-hidden="true"><span class="mms-sm">Copy. Check.</span><span class="mms-big" style="--w:1.885">Safe.</span></span></span><span class="mega-menu-card-caption"><span class="mega-menu-card-name">Handoff</span><span class="mega-menu-card-desc">Every file. Verified.</span><span class="mega-menu-card-about">Copies your cards and turns green when they're safe to format.</span><span class="mm-meta"><span class="badge badge-dev"><span class="badge-icon"></span>PROCESSING</span><span class="mm-dot">·</span><span class="mm-platform">Mac, iPhone &amp; Android</span></span></span></a>
+          </div>
+        </div>
+        <div class="mega-menu-group" data-mega-group="post">
+          <p class="mega-menu-eyebrow">III · Post</p>
+          <div class="mega-menu-cards">
+            <a class="mega-menu-card mm-plate" href="../../products/sound-driver/"><span class="mega-menu-card-img mm-plate-box mm-split"><span class="mms-img" aria-hidden="true"><img src="../../assets/img/nav/split-sound-driver.webp" alt="" decoding="async" fetchpriority="low" loading="lazy" /></span><span class="mms-tag" aria-hidden="true">Sound Driver</span><span class="mms-txt" aria-hidden="true"><span class="mms-sm">Drop. Place.</span><span class="mms-big" style="--w:1.8">Play.</span></span></span><span class="mega-menu-card-caption"><span class="mega-menu-card-name">Sound Driver</span><span class="mega-menu-card-desc">Real artists. Real sounds.</span><span class="mega-menu-card-about">Places sound on your edit from our own recorded library.</span><span class="mm-meta"><span class="badge badge-dev"><span class="badge-icon"></span>IN DEVELOPMENT</span><span class="mm-dot">·</span><span class="mm-platform">Mac &amp; Windows</span></span></span></a>
+            <a class="mega-menu-card mm-plate" href="../../products/stock-shredder/" aria-current="true"><span class="mega-menu-card-img mm-plate-box mm-split"><span class="mms-img" aria-hidden="true"><img src="../../assets/img/nav/split-stock-shredder.webp" alt="" decoding="async" fetchpriority="low" loading="lazy" /></span><span class="mms-tag" aria-hidden="true">Stock Shredder</span><span class="mms-txt" aria-hidden="true"><span class="mms-sm">Import. Find.</span><span class="mms-big" style="--w:2.872">Export.</span></span></span><span class="mega-menu-card-caption"><span class="mega-menu-card-name">Stock Shredder</span><span class="mega-menu-card-desc">Raw footage into stock-ready clips.</span><span class="mega-menu-card-about">Finds the usable shots in footage and exports stock-ready clips.</span><span class="mm-meta"><span class="badge badge-live"><span class="badge-icon badge-icon--filled"></span>LIVE</span><span class="mm-dot">·</span><span class="mm-platform">Mac &amp; Windows</span></span></span></a>
+          </div>
+        </div>
+    </div>
+</header>
+
+<main id="main" class="g-main">
+  <article class="g-article">
+    <header class="g-head">
+      <p class="mono g-eyebrow">Handoff · Offload and verify</p>
+      <h1 class="g-title">Is Drag and Drop Safe for Camera Footage?</h1>
+      <p class="g-dek">Dragging a card to a drive usually works. The problem is the time it doesn&#x27;t, and you won&#x27;t know until someone opens the clip in post.</p>
+      <p class="mono g-byline">BY THE DEADWORK TEAM <span aria-hidden="true">&middot;</span> UPDATED DEC 4, 2026 <span aria-hidden="true">&middot;</span> 5 MIN READ</p>
+      <p class="g-head-cta"><a class="pill pill-solid" href="../../products/handoff/?ref=guide&amp;utm_campaign=drag-and-drop-footage#top-cta" data-cta="top">Notify me at launch</a></p>
+    </header>
+
+    <figure class="g-cover">
+      <img src="../../assets/img/guides/hf-copying.webp" alt="Handoff on a Mac copying card A004 to 2 hard drives, with clips verified so far" width="1440" height="720" fetchpriority="high" decoding="async" />
+    </figure>
+    <nav class="g-toc" aria-labelledby="toc">
+      <p class="mono" id="toc">In this guide</p>
+      <ol>
+        <li><a href="#problem">A finished progress bar isn't proof</a></li>
+        <li><a href="#copy-vs-verify">Copy vs verify</a></li>
+        <li><a href="#by-hand">If you drag and drop, check it by hand</a></li>
+        <li><a href="#handoff">The Handoff way</a></li>
+        <li><a href="#limits">What to know before you start</a></li>
+        <li><a href="#when-other">When by hand still makes sense</a></li>
+      </ol>
+    </nav>
+
+    <div class="g-body">
+<div class="g-answer">
+  <p class="mono">The short version</p>
+  <ol>
+    <li>Drag and drop copies the files. It doesn't prove they all arrived intact.</li>
+    <li>Copy the whole card, folders included, not just the clips.</li>
+    <li>By hand, compare file counts and sizes and spot-check clips.</li>
+    <li>Only a read-back with checksums catches a damaged file.</li>
+    <li>Format the card only after the copies are checked.</li>
+  </ol>
+</div>
+
+<h2 id="problem">A finished progress bar isn't proof.</h2>
+<p>Dragging a card onto a drive is how most people start, and most of the time it works. The trouble is the time it doesn't: a cable that shifts, a drive that fills, a laptop that sleeps halfway, a file that lands with damage inside it. The copy window closes either way.</p>
+<p>If the card gets formatted after that, the footage is gone. The fix is simple: check the copy before the card goes back in the camera.</p>
+
+<h2 id="copy-vs-verify">Copy vs verify.</h2>
+<div class="g-table-wrap">
+<table class="g-table">
+  <thead><tr><th></th><th>Copy (drag and drop)</th><th>Verify</th></tr></thead>
+  <tbody>
+    <tr><td>Moves the files</td><td>Yes</td><td>Yes</td></tr>
+    <tr><td>Catches a missing file</td><td>Only if you count</td><td>Yes</td></tr>
+    <tr><td>Catches a damaged file</td><td>No</td><td>Yes, with checksums</td></tr>
+    <tr><td>Leaves a record</td><td>No</td><td>Usually a report or MHL</td></tr>
+  </tbody>
+</table>
+</div>
+<p>A checksum is a fingerprint of a file's contents. Change one byte and the fingerprint changes. Our guide to <a href="../mhl-file-explained/">MHL files</a> explains how those fingerprints are saved with the footage.</p>
+
+<h2 id="by-hand">If you drag and drop, check it by hand.</h2>
+<ol class="g-steps">
+  <li><strong>Copy the whole card.</strong> Drag the card's top folder, not just the clips inside it.</li>
+  <li><strong>Make the second copy.</strong> On a separate physical drive, not a second folder on the same one.</li>
+  <li><strong>Compare counts and sizes.</strong> The number of files and the total size should match the card on both drives.</li>
+  <li><strong>Spot-check clips.</strong> Open a few from the start, middle and end of the card on each drive and play them through.</li>
+  <li><strong>Write it down.</strong> Card name, drives, checked yes or no, time.</li>
+</ol>
+<p>This catches missing files. It won't catch a file that copied with damage inside it. For the full routine, see <a href="../offload-camera-cards/">how to offload camera cards safely</a>, and for how many copies to make, <a href="../footage-backup-rule/">how many footage backups you need</a>.</p>
+
+<h2 id="handoff">The Handoff way.</h2>
+<p><a href="../../products/handoff/?ref=guide&amp;utm_campaign=drag-and-drop-footage" data-cta="body">Handoff</a> copies like a drag and drop, then does the checking for you. Put in a card, pick the drives, start.</p>
+<figure class="g-figure">
+  <img src="../../assets/img/products/handoff/before/missing-clip.jpg" alt="Handoff warning that a clip number is missing between two others, before the copy starts" width="2000" height="672" loading="lazy" decoding="async" />
+  <figcaption>A gap in the clip numbers is flagged before the copy starts.</figcaption>
+</figure>
+<ul class="g-list">
+  <li><strong>Every copy read back.</strong> Each file is checked on every drive before a card turns green.</li>
+  <li><strong>One answer per card.</strong> Green is safe to format. Amber is a copy short. Red names the drive and clips that failed.</li>
+  <li><strong>Real copies only.</strong> Two folders on the same physical disk count once.</li>
+  <li><strong>Checks before it copies.</strong> A missing clip number, a card already copied, or a drive without room is flagged up front.</li>
+  <li><strong>The record.</strong> A PDF custody report, MHL files and a CSV on every drive.</li>
+</ul>
+<figure class="g-figure g-figure--narrow">
+  <img src="../../assets/img/products/handoff/tour/ph-live.jpg" alt="The free Handoff iPhone app showing a card's copy in progress" width="600" height="1304" loading="lazy" decoding="async" />
+  <figcaption>The team follows each card on their phones. Sample card.</figcaption>
+</figure>
+
+<h2 id="limits">What to know before you start.</h2>
+<p>Handoff handles the copying and checking. A few things stay with you.</p>
+<ul class="g-list">
+  <li><strong>You need a Mac.</strong> Handoff doesn't run on Windows.</li>
+  <li><strong>Handoff isn't out yet.</strong> It launches with a free trial.</li>
+  <li><strong>You bring the drives.</strong> Separate physical drives, with room for the card.</li>
+  <li><strong>You format the card.</strong> Handoff says when it's safe. It never formats for you.</li>
+</ul>
+
+<h2 id="when-other">When by hand still makes sense.</h2>
+<p>One card at the end of a small shoot, with time to count files and play clips through on each drive, is fine by hand. Once cards stack up, or the person copying is also doing three other jobs, a check that runs on every file is worth having.</p>
+    </div>
+
+    <aside class="g-note">
+      <p class="mono">From the team</p>
+      <p>We're DEADWORK STUDIO, the team behind Handoff. We shoot too, and these steps are how we copy and check cards on our own shoots. See something out of date? Email <a href="mailto:deadworkstudio@gmail.com">deadworkstudio@gmail.com</a> and we'll fix it.</p>
+    </aside>
+
+    <aside class="g-cta" aria-label="Notify me at launch">
+      <p class="mono">Handoff · Mac</p>
+      <h2>Know the card is safe before you format.</h2>
+      <p>Handoff copies your cards to every drive, reads each file back, and turns green only when the card is safe to wipe.</p>
+      <p><a class="pill pill-solid" href="../../products/handoff/?ref=guide&amp;utm_campaign=drag-and-drop-footage#top-cta" data-cta="end">Notify me at launch</a></p>
+      <p class="g-cta-note">Not out yet. Leave your email and we'll tell you the day it launches, with 14 days free and no card.</p>
+    </aside>
+
+    <nav class="g-more" aria-labelledby="keep-reading">
+      <h2 id="keep-reading">Keep reading</h2>
+      <ul>
+        <li><a href="../offload-camera-cards/" data-related="offload-camera-cards"><img src="../../assets/img/guides/hf-safe-card.webp" alt="" width="640" height="401" loading="lazy" decoding="async" /><span class="mono">Offload and verify <i aria-hidden="true">&middot;</i> <em>8 min</em></span><strong>How to Offload Camera Cards Safely, and Know When to Format</strong><span class="g-more-dek">Copying a card takes a minute. Being sure the copy is good enough to wipe the card is the part that keeps people up at night.</span><span class="g-more-go mono">Read <i aria-hidden="true">&rarr;</i></span></a></li>
+        <li><a href="../footage-backup-rule/" data-related="footage-backup-rule"><img src="../../assets/img/guides/hf-safe-card.webp" alt="" width="640" height="401" loading="lazy" decoding="async" /><span class="mono">Offload and verify <i aria-hidden="true">&middot;</i> <em>6 min</em></span><strong>How Many Backups of Footage Do You Need on Set?</strong><span class="g-more-dek">Two checked copies on two separate drives before any card gets formatted. Then a third copy that leaves the building. Here&#x27;s why, and how to keep it simple on a long day.</span><span class="g-more-go mono">Read <i aria-hidden="true">&rarr;</i></span></a></li>
+        <li><a href="../mhl-file-explained/" data-related="mhl-file-explained"><img src="../../assets/img/guides/hf-copying-card.webp" alt="" width="640" height="401" loading="lazy" decoding="async" /><span class="mono">Offload and verify <i aria-hidden="true">&middot;</i> <em>6 min</em></span><strong>What Is an MHL File? ASC MHL Explained for Filmmakers</strong><span class="g-more-dek">It&#x27;s a small file next to your footage. It&#x27;s also the only thing that can prove, a month later, that nothing changed on the way.</span><span class="g-more-go mono">Read <i aria-hidden="true">&rarr;</i></span></a></li>
+      </ul>
+    </nav>
+
+    <section class="g-faq" aria-labelledby="faq">
+      <h2 id="faq">FAQ</h2>
+      <details class="g-faq-item"><summary>Is it safe to drag and drop footage from a camera card?</summary><p>The copy itself usually works. What it doesn&#x27;t give you is proof that every file arrived intact. Check the copy before you format the card.</p></details>
+      <details class="g-faq-item"><summary>Should I copy the whole card or just the clip files?</summary><p>The whole card, folder structure included. Cameras keep metadata and sidecar files next to the clips, and some editing apps need that structure to read the footage properly.</p></details>
+      <details class="g-faq-item"><summary>How do I check a drag-and-drop copy by hand?</summary><p>Compare the file count and total size of the card and the copy, then open a few clips from the start, middle and end. That catches missing files. It won&#x27;t catch a file that copied with damage inside it.</p></details>
+      <details class="g-faq-item"><summary>What does verify mean for footage?</summary><p>Reading each copied file back and comparing it to the original, usually with a checksum. If even one byte differs, the checksum won&#x27;t match.</p></details>
+      <details class="g-faq-item"><summary>Do I need special software to offload footage?</summary><p>Not to copy it. You need something that checks every file if you want to format the card with confidence.</p></details>
+    </section>
+  </article>
+</main>
+
+<footer class="poster-foot">
+    <p class="foot-email" data-live-clock></p>
+    <div class="foot-social">
+      <a href="https://www.instagram.com/deadworkstudio/" target="_blank" rel="noopener" aria-label="Instagram (opens in a new tab)">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r=".75" fill="currentColor" stroke="none"/></svg>
+      </a>
+      <a href="https://www.tiktok.com/@deadworkstudio" target="_blank" rel="noopener" aria-label="TikTok (opens in a new tab)">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M16.5 2h-3v13.5a3 3 0 1 1-3-3c.2 0 .4 0 .6.05v-3.1a6 6 0 1 0 5.4 6V9.3a7.9 7.9 0 0 0 4.5 1.4V7.6a4.8 4.8 0 0 1-4.5-4.7V2z"/></svg>
+      </a>
+      <a href="https://www.youtube.com/@deadworkstudio" target="_blank" rel="noopener" aria-label="YouTube (opens in a new tab)">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M23.5 6.2a3 3 0 0 0-2.1-2.1C19.5 3.5 12 3.5 12 3.5s-7.5 0-9.4.6A3 3 0 0 0 .5 6.2 31 31 0 0 0 0 12a31 31 0 0 0 .5 5.8 3 3 0 0 0 2.1 2.1c1.9.6 9.4.6 9.4.6s7.5 0 9.4-.6a3 3 0 0 0 2.1-2.1A31 31 0 0 0 24 12a31 31 0 0 0-.5-5.8zM9.6 15.6V8.4L15.8 12z"/></svg>
+      </a>
+    </div>
+    <p class="foot-note">By artists. For artists.</p>
+    <p class="foot-copy">2026 DEADWORK STUDIO</p>
+    <p class="foot-legal"><a href="/guides/">Guides</a> <span class="sep" aria-hidden="true">&middot;</span> <a href="mailto:deadworkstudio@gmail.com?subject=Stock%20Shredder%20support">Support</a> <span class="sep" aria-hidden="true">&middot;</span> <a href="../../legal/terms/#refunds">Refunds</a> <span class="sep" aria-hidden="true">&middot;</span> <a href="../../legal/terms/">Terms</a> <span class="sep" aria-hidden="true">&middot;</span> <a href="../../legal/privacy/">Privacy</a></p>
+  
+    
+  </footer>
+
+<script src="../../assets/js/nav-dropdown.js?v=20261025b"></script>
+<script src="../../assets/js/hide-header.js?v=20261126a"></script>
+<script>
+(function(){var b=document.querySelector('.g-progress span');if(!b)return;var t=0;
+function u(){t=0;var d=document.documentElement,h=d.scrollHeight-innerHeight;b.style.transform='scaleX('+(h>0?Math.min(1,scrollY/h):0)+')';}
+addEventListener('scroll',function(){if(!t){t=1;requestAnimationFrame(u);}},{passive:true});u();
+var r=document.querySelectorAll('.g-race');if('IntersectionObserver' in window){var o=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('is-in');o.unobserve(e.target);}});},{threshold:.35});r.forEach(function(el){o.observe(el);});}})();
+</script>
+<script src="/assets/js/ss-funnel.js?v=20261119a" defer></script>
+<script src="/assets/js/meta-pixel.js?v=20261122a" defer></script>
+</body>
+</html>

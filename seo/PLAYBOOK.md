@@ -232,7 +232,7 @@ Handoff is not out yet (site status PROCESSING). Guides use the "Notify me at la
 | H5 | how many backups of footage on set / 3-2-1 footage backup | footage-backup-rule | LIVE 12-03 (main 47bcd5d) |
 | H6 | ShotPut Pro alternative | shotput-pro-alternative | LIVE 12-01 (= C3) |
 | H7 | OffShoot alternative | offshoot-alternative | To draft (same) |
-| H8 | drag and drop footage safe? / copy vs verify | drag-and-drop-footage | To draft |
+| H8 | drag and drop footage safe? / copy vs verify | drag-and-drop-footage | Draft ready 12-04 |
 | H9 | camera card got corrupted / recover footage before formatting | corrupted-camera-card | To draft (no recovery promises) |
 | H10 | chain of custody footage / footage delivery report for insurers | footage-custody-report | LIVE 11-29 (main 17b2ebf, indexing requested 11-30) |
 | H11 | camera card naming and reel numbers | camera-card-naming | To draft |
