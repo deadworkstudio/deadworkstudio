@@ -1634,7 +1634,13 @@
   "Saves about 8 hours a month": "每月节省约 8 小时",
   "Saves about 20 hours a month": "每月节省约 20 小时",
   "Saves about 40 hours a month": "每月节省约 40 小时",
-  "Saves about 67 hours a month": "每月节省约 67 小时"
+  "Saves about 67 hours a month": "每月节省约 67 小时",
+  "Your Mac or PC keeps working while you're away. Included with Pro and Studio.": "你不在时，Mac 或 PC 会继续工作。Pro 和 Studio 已包含。",
+  "What's included": "包含内容",
+  "Process footage anywhere without being at your computer. With Pro or Studio, you can approve or deny clips from your phone while Stock Shredder runs on your Mac or PC. <a href=\"https://apps.apple.com/app/stock-shredder/id6824343460\">Get it on the App Store</a>.": "随时随地处理素材，无需守在电脑前。使用 Pro 或 Studio 套餐，你可以在 Stock Shredder 于 Mac 或 PC 上运行时，用手机批准或拒绝片段。<a href=\"https://apps.apple.com/app/stock-shredder/id6824343460\">在 App Store 获取</a>。",
+  "Upload sheets for every major site. Sends straight to Shutterstock and Pond5. Every plan.": "适用于各大网站的上传表格。直接发送到 Shutterstock 和 Pond5。所有套餐。",
+  "Title, description and keywords saved inside every clip. Every plan.": "标题、描述和关键词保存在每个片段里。所有套餐。",
+  "Every plan": "所有套餐"
  },
  "script": {
   "/mo": "/月",
@@ -1752,5 +1758,11 @@
   "Pick a time in the next 7 days.": "请选择未来 7 天内的时间。",
   "Could not save. Use the link in your email instead.": "无法保存。请改用邮件里的链接。",
   "Done. We'll email the link {day} at {time}.": "好了。我们会在{day} {time}把链接发给你。"
- }
+ },
+  "Rather do it together?": "想一起设置吗？",
+  "Book 15 minutes and we'll set it up with you on a Google Meet call.": "预约15分钟，我们通过 Google Meet 通话和你一起完成设置。",
+  "Book 15 minutes": "预约15分钟",
+  "On your computer, go to": "在电脑上打开",
+  "and type this code:": "并输入这个代码：",
+  "It starts the right download and opens Stock Shredder signed in. Take a photo of this screen so you have it.": "会自动开始适合你电脑的下载，并以已登录状态打开 Stock Shredder。可以先给这个屏幕拍张照片。"
 }

@@ -1634,7 +1634,13 @@
   "Saves about 8 hours a month": "Environ 8 heures gagnées par mois",
   "Saves about 20 hours a month": "Environ 20 heures gagnées par mois",
   "Saves about 40 hours a month": "Environ 40 heures gagnées par mois",
-  "Saves about 67 hours a month": "Environ 67 heures gagnées par mois"
+  "Saves about 67 hours a month": "Environ 67 heures gagnées par mois",
+  "Upload sheets for every major site. Sends straight to Shutterstock and Pond5. Every plan.": "Feuilles d'envoi pour tous les grands sites. Envoi direct vers Shutterstock et Pond5. Tous les forfaits.",
+  "Title, description and keywords saved inside every clip. Every plan.": "Titre, description et mots-clés enregistrés dans chaque clip. Tous les forfaits.",
+  "Your Mac or PC keeps working while you're away. Included with Pro and Studio.": "Votre Mac ou PC continue de travailler pendant votre absence. Inclus avec Pro et Studio.",
+  "What's included": "Ce qui est inclus",
+  "Every plan": "Tous les forfaits",
+  "Process footage anywhere without being at your computer. With Pro or Studio, you can approve or deny clips from your phone while Stock Shredder runs on your Mac or PC. <a href=\"https://apps.apple.com/app/stock-shredder/id6824343460\">Get it on the App Store</a>.": "Traitez vos rushes de n'importe où, sans être devant votre ordinateur. Avec Pro ou Studio, vous pouvez approuver ou refuser des clips depuis votre téléphone pendant que Stock Shredder tourne sur votre Mac ou PC. <a href=\"https://apps.apple.com/app/stock-shredder/id6824343460\">Disponible sur l'App Store</a>."
  },
  "script": {
   "/mo": "/mois",
@@ -1752,5 +1758,11 @@
   "Pick a time in the next 7 days.": "Choisis une heure dans les 7 prochains jours.",
   "Could not save. Use the link in your email instead.": "Impossible d'enregistrer. Utilise plutôt le lien de ton e-mail.",
   "Done. We'll email the link {day} at {time}.": "C'est noté. On t'enverra le lien {day} à {time}."
- }
+ },
+  "Rather do it together?": "Tu préfères le faire ensemble ?",
+  "Book 15 minutes and we'll set it up with you on a Google Meet call.": "Réserve 15 minutes et on l'installe avec toi lors d'un appel Google Meet.",
+  "Book 15 minutes": "Réserver 15 minutes",
+  "On your computer, go to": "Sur ton ordinateur, va sur",
+  "and type this code:": "et tape ce code :",
+  "It starts the right download and opens Stock Shredder signed in. Take a photo of this screen so you have it.": "Le bon téléchargement démarre et Stock Shredder s'ouvre déjà connecté. Prends cet écran en photo pour l'avoir sous la main."
 }
