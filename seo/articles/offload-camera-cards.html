@@ -63,6 +63,8 @@
 </ol>
 <p>Comparing file counts and sizes catches a missing file. It won't catch a damaged one. Only reading each file back and comparing checksums does that.</p>
 
+<p>Wondering whether a plain drag and drop is enough? Read <a href="../drag-and-drop-footage/">is drag and drop safe for camera footage</a>.</p>
+
 <h2 id="checksums">What checksums and MHL files do.</h2>
 <p>A checksum is a fingerprint of a file's contents. Change one byte and the fingerprint changes. Offload tools calculate it on the card, then again on each copy, and compare. xxHash is a common choice on set because it's built for speed.</p>
 <p>An MHL (Media Hash List) is a file saved with the footage that lists every file and its checksum. Post can run it to check that what arrived is exactly what left set. ASC MHL is the current open standard, developed by the American Society of Cinematographers' Motion Imaging Technology Council.</p>
