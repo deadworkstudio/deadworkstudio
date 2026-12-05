@@ -30,8 +30,11 @@
   font-size: min(52cqh, calc(88cqw / var(--w, 4.4)));
   line-height: .9; letter-spacing: -.04em; text-transform: uppercase; padding-top: .04em;
 }
+/* Stock Shredder: log/graded split frame. Its point is the color change, so it stays in color. */
+.mm-split .mms-img img[src$="split-stock-shredder.webp"] { filter: brightness(.82); object-position: 70% 50%; }
 @media (hover: hover) {
   .mm-plate:hover .mm-split .mms-img img { transform: scale(1.04); filter: grayscale(1) contrast(1.45) brightness(.62); }
+  .mm-plate:hover .mm-split .mms-img img[src$="split-stock-shredder.webp"] { filter: brightness(.95); }
 }
 .mega-menu:not(.was-open) .mega-menu-group.is-active .mms-big { animation: mms-up 520ms cubic-bezier(.2,.7,.2,1) 80ms both; }
 .mega-menu:not(.was-open) .mega-menu-group.is-active .mms-sm { animation: mms-in 400ms ease both; }
