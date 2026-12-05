@@ -55,6 +55,10 @@
       return undefined;
     }
   }
+  function heroVariant() {
+    if (navigator.globalPrivacyControl === true || navigator.doNotTrack === '1') return undefined;
+    return window.dwHero === 'a' || window.dwHero === 'b' ? 'hero-' + window.dwHero : undefined;
+  }
   var STRIPE_PUBLISHABLE_KEY = 'pk_live_51UIwxREHfnNaW3GQg8edd5eoY1Y3hQJDOKAZvbJiH2xLLjvoyIUdBTXiO55w31LCjPLcwozvcZIn10AlQkBCEh3h00gjfoagZc';
   // Local testing only: a dev server on this machine talks to a local Worker in Stripe test mode.
   if (/^(localhost|127\.0\.0\.1)$/.test(location.hostname)) {
@@ -1649,6 +1653,10 @@
   function trialBody(email) {
     var body = { offer: currentOfferCode, email: email, touch: lastTouch(), partner: partnerCode() };
     if (appClaim) body.claim = appClaim;
+    // Headline test (2026-12-05): which hero headline this browser saw (English page, inline script
+    // by the h1). Same privacy rule as the touch: nothing for GPC/DNT browsers.
+    var hero = heroVariant();
+    if (hero) body.hero = hero;
     if (trialNameInput) {
       body.name = (trialNameInput.value || '').trim();
       body.noCard = true;
@@ -1881,8 +1889,10 @@
     if (note) {
       note.textContent = T("On your phone? Pick when you'll be at your computer. Your 7 days start there, and we'll email you a one-tap sign-in right on time.");
       note.hidden = false;
-      // Right under the button, where it's read before tapping.
-      trialForm.parentNode.insertBefore(note, trialForm.nextSibling);
+      // Right under the button, where it's read before tapping. The own-footage line (Daniel
+      // 2026-12-05) keeps the spot directly under the button, so this goes just after it.
+      var safeLine = trialForm.nextElementSibling && trialForm.nextElementSibling.classList.contains('trial-offer-safe') ? trialForm.nextElementSibling : trialForm;
+      safeLine.parentNode.insertBefore(note, safeLine.nextSibling);
     }
     // Daniel 2026-11-26 ("fastest easiest way to capture these trial leads"): on phones the box is
     // just name, email and the button. The ad link already carries the code, so the code field

@@ -52,7 +52,7 @@
 <link rel="preconnect" href="https://api.github.com" />
 <link rel="preconnect" href="https://stock-shredder-payments.stockshredder.workers.dev" />
 <link rel="stylesheet" href="../../assets/css/buttons.css?v=20261027a" />
-<link rel="stylesheet" href="../../assets/css/ss-page.css?v=20261205bc" /><link rel="stylesheet" href="../../assets/css/ss-hero.css?v=20261105a" />
+<link rel="stylesheet" href="../../assets/css/ss-page.css?v=20261205abbc" /><link rel="stylesheet" href="../../assets/css/ss-hero.css?v=20261105a" />
 <link rel="stylesheet" href="../../assets/css/nav-v2.css?v=20261126n" />
 <link rel="stylesheet" href="../../assets/css/motion.css?v=20261103b" />
 <!-- defer: checkout.js only calls Stripe(...) lazily, inside a click handler on "Get started" -->
@@ -120,6 +120,7 @@
   <section class="hero">
     <div class="hero-brand"><img class="hero-logo" src="../../assets/img/products/stock-shredder/logo-black.png" alt="Stock Shredder" width="1200" height="322" /></div>
     <h1>Del metraje en bruto a clips listos para stock.</h1>
+    <p class="hero-sub">Toda tu biblioteca, recortada, titulada y con palabras clave. Lista para subir.</p>
     <p class="hero-proof">Horas de material dentro. Miles de clips terminados fuera.</p>
     <div class="downloads">
       <a id="start-trial" class="pill pill-solid" href="/es/products/stock-shredder/#pricing" data-trial-jump><span>Empieza con 100 clips gratis</span></a> <a id="download-mac" class="pill pill-outline" href="https://github.com/deadworkstudio/stock-shredder-releases/releases/latest/download/Stock-Shredder-universal.dmg"><svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M16.365 1.43c0 1.14-.493 2.27-1.177 3.08-.744.9-1.99 1.57-2.987 1.57-.12 0-.23-.02-.3-.03-.015-.06-.045-.226-.045-.395 0-1.14.572-2.27 1.206-2.98.804-.914 2.19-1.59 3.14-1.62.015.1.163.24.163.39zm4.565 15.71c-.03.065-.467 1.588-1.544 3.15-.945 1.36-1.93 2.72-3.48 2.74-1.52.03-2.01-.9-3.75-.9-1.74 0-2.28.87-3.72.93-1.5.06-2.64-1.47-3.6-2.82-1.95-2.76-3.45-7.79-1.44-11.19.99-1.68 2.76-2.75 4.68-2.78 1.47-.03 2.85.99 3.75.99.9 0 2.58-1.22 4.35-1.04.74.03 2.82.3 4.16 2.25-.108.07-2.49 1.45-2.46 4.33.03 3.44 3.02 4.59 3.06 4.61z"/></svg><span>Descargar para Mac</span></a> <a id="download-win" class="pill pill-outline" href="https://apps.microsoft.com/detail/9PHP98R0NRHG"><svg width="13" height="13" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><rect x="2" y="2" width="9" height="9"/><rect x="13" y="2" width="9" height="9"/><rect x="2" y="13" width="9" height="9"/><rect x="13" y="13" width="9" height="9"/></svg><span>Descargar para Windows</span></a> <a id="download-iphone" class="pill pill-outline" hidden href="https://apps.apple.com/app/stock-shredder/id6824343460"><svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M16.365 1.43c0 1.14-.493 2.27-1.177 3.08-.744.9-1.99 1.57-2.987 1.57-.12 0-.23-.02-.3-.03-.015-.06-.045-.226-.045-.395 0-1.14.572-2.27 1.206-2.98.804-.914 2.19-1.59 3.14-1.62.015.1.163.24.163.39zm4.565 15.71c-.03.065-.467 1.588-1.544 3.15-.945 1.36-1.93 2.72-3.48 2.74-1.52.03-2.01-.9-3.75-.9-1.74 0-2.28.87-3.72.93-1.5.06-2.64-1.47-3.6-2.82-1.95-2.76-3.45-7.79-1.44-11.19.99-1.68 2.76-2.75 4.68-2.78 1.47-.03 2.85.99 3.75.99.9 0 2.58-1.22 4.35-1.04.74.03 2.82.3 4.16 2.25-.108.07-2.49 1.45-2.46 4.33.03 3.44 3.02 4.59 3.06 4.61z"/></svg><span>Remote for iPhone</span></a>
@@ -390,6 +391,7 @@
       <p class="trial-rec" aria-hidden="true"><span class="trial-rec-dot"></span><span>REC</span><span class="trial-rec-tc" data-trial-tc>00:00:07:00</span></p>
       <p class="mono trial-offer-eyebrow">Oferta de lanzamiento SHRED</p>
       <h3 class="trial-offer-title"><span class="tl1">100 free clips.</span><br>7 days.</h3>
+      <p class="trial-offer-what">100 clips gratis = 100 archivos terminados con títulos y palabras clave, listos para que los subas.</p>
       <p class="trial-offer-sub"><strong>$0 hoy. Sin tarjeta.</strong> Solo tu nombre y tu correo.</p>
       <!-- Daniel 2026-11-22: the Meta ad says "with Code SHRED", so people need a place to type it.
            SHRED already applies to everyone; this box just confirms it (checkout.js checks /offer). -->
@@ -408,6 +410,7 @@
         <input type="email" id="trial-email" placeholder="Tu correo" autocomplete="email" required data-trial-email />
         <button type="submit" class="pill pill-solid" data-trial-submit>Empezar prueba gratis</button>
       </form>
+      <p class="trial-offer-safe">Solo tu propio material. Nada generado. Seguro para cualquier sitio de stock.</p>
       <!-- Daniel 2026-11-21: ask where they heard about us BEFORE the trial starts. One optional tap,
            never required; checkout.js sends it once the trial finishes (else "You're in" asks). -->
       <div class="trial-heard" data-trial-heard>
@@ -812,7 +815,7 @@
 </div>
 
 <script src="../../assets/js/nav-dropdown.js?v=20261025b"></script>
-<script src="../../assets/js/checkout.js?v=20261205bt"></script>
+<script src="../../assets/js/checkout.js?v=20261205ab"></script>
 <script src="/assets/js/ss-funnel.js?v=20261119a" defer></script>
 <script src="/assets/js/meta-pixel.js?v=20261122a" defer></script>
 <script src="../../assets/js/ss-page.js?v=20261205bc"></script>
