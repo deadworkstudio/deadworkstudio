@@ -52,7 +52,7 @@
 <link rel="preconnect" href="https://api.github.com" />
 <link rel="preconnect" href="https://stock-shredder-payments.stockshredder.workers.dev" />
 <link rel="stylesheet" href="../../assets/css/buttons.css?v=20261027a" />
-<link rel="stylesheet" href="../../assets/css/ss-page.css?v=20261205call" /><link rel="stylesheet" href="../../assets/css/ss-hero.css?v=20261105a" />
+<link rel="stylesheet" href="../../assets/css/ss-page.css?v=20261205bc" /><link rel="stylesheet" href="../../assets/css/ss-hero.css?v=20261105a" />
 <link rel="stylesheet" href="../../assets/css/nav-v2.css?v=20261126n" />
 <link rel="stylesheet" href="../../assets/css/motion.css?v=20261103b" />
 <!-- defer: checkout.js only calls Stripe(...) lazily, inside a click handler on "Get started" -->
@@ -526,7 +526,7 @@
       </div>
     </div>
     <p class="pricing-existing">すでにご利用中ですか？ 二重請求を防ぐため、プラン変更はアプリ内で行ってください。</p>
-    <p class="pricing-call">ご質問は？ <a href="https://calendar.google.com/calendar/appointments/schedules/AcZssZ1c-uW9LOaQB_pb-Etq52JLdijbgUD0-nw_tlTDKr2XE_geFnQC8TddcC6mWzI88wFhwP3oG96B" target="_blank" rel="noopener" aria-label="通話を予約 (新しいタブで開きます)">通話を予約</a></p>
+    <p class="pricing-call" data-book-call-line><span class="pricing-call-q">ご質問は？</span> <a href="https://calendar.google.com/calendar/appointments/schedules/AcZssZ1c-uW9LOaQB_pb-Etq52JLdijbgUD0-nw_tlTDKr2XE_geFnQC8TddcC6mWzI88wFhwP3oG96B" target="_blank" rel="noopener" aria-label="通話を予約 (新しいタブで開きます)"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><rect x="3.5" y="5" width="17" height="15.5"/><path d="M3.5 10h17M8 2.5v5M16 2.5v5"/></svg><span>通話を予約</span></a></p>
     <div class="upgrade-row" aria-label="含まれるもの">
       <figure class="upgrade upgrade--kw">
         <figcaption><p class="mono">全プラン</p><h3>コピー＆ペーストできるキーワード</h3><p>Every exported clip gets a title, a description and stock-ready keywords, saved inside the file too. Copy them in one click or save an upload sheet.</p></figcaption>
@@ -729,7 +729,7 @@
         <div class="faq-a" id="faq-a12" role="region" aria-labelledby="faq-q12" hidden><div class="faq-a-inner"><p>ありません。動画はコンピュータの中に残ります。クリップに名前とキーワードを付けるため、各ショットから数枚の小さな静止画だけが外部の命名サービスに送られます。キーワードの作成時には、クリップのフォルダ名も一緒に送られます。詳しくは<a href="../../legal/privacy/">プライバシーページ</a>をご覧ください。</p></div></div>
       </div>
     </div>
-    <p class="faq-chat">Still have a question? Email <a href="mailto:deadworkstudio@gmail.com?subject=Stock%20Shredder%20question" class="faq-chat-link">deadworkstudio@gmail.com</a> or <a href="mailto:deadworkstudio@gmail.com?subject=Stock%20Shredder%20question" class="faq-chat-link" data-faq-chat-open>chat with us</a>. In the app, it's in the Help menu: Chat with Us.</p>
+    <p class="faq-chat">Still have a question? Email <a href="mailto:deadworkstudio@gmail.com?subject=Stock%20Shredder%20question" class="faq-chat-link">deadworkstudio@gmail.com</a> or <a href="https://calendar.google.com/calendar/appointments/schedules/AcZssZ1c-uW9LOaQB_pb-Etq52JLdijbgUD0-nw_tlTDKr2XE_geFnQC8TddcC6mWzI88wFhwP3oG96B" target="_blank" rel="noopener" class="faq-chat-link" aria-label="Book a call (opens in a new tab)">book a call</a>.</p>
   </section>
 
   <section class="earn tone-dark" id="earn" aria-labelledby="earn-title">
@@ -802,7 +802,6 @@
     <p class="foot-note">By artists. For artists.</p>
     <p class="foot-copy">2026 DEADWORK STUDIO</p>
     <p class="foot-legal"><a href="/guides/">Guides</a> <span class="sep" aria-hidden="true">&middot;</span> <a href="mailto:deadworkstudio@gmail.com?subject=Stock%20Shredder%20support">Support</a> <span class="sep" aria-hidden="true">&middot;</span> <a href="../../legal/terms/#refunds">Refunds</a> <span class="sep" aria-hidden="true">&middot;</span> <a href="https://api.deadworkstudio.com/partner">Partner login</a> <span class="sep" aria-hidden="true">&middot;</span> <a href="../../legal/terms/">Terms</a> <span class="sep" aria-hidden="true">&middot;</span> <a href="../../legal/privacy/">Privacy</a></p>
-    <p class="foot-legal foot-call">ご質問は？ <a href="https://calendar.google.com/calendar/appointments/schedules/AcZssZ1c-uW9LOaQB_pb-Etq52JLdijbgUD0-nw_tlTDKr2XE_geFnQC8TddcC6mWzI88wFhwP3oG96B" target="_blank" rel="noopener" aria-label="通話を予約 (新しいタブで開きます)">通話を予約</a></p>
   
     <!-- i18n:picker --><div class="lang-tab lang-foot" data-lang-picker><button class="lang-trigger" type="button" aria-haspopup="true" aria-expanded="false" aria-label="Language: 日本語"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><circle cx="12" cy="12" r="9.5"/><path d="M2.5 12h19M12 2.5c2.6 2.7 3.9 5.9 3.9 9.5s-1.3 6.8-3.9 9.5c-2.6-2.7-3.9-5.9-3.9-9.5s1.3-6.8 3.9-9.5z"/></svg><span>日本語</span></button><ul class="lang-menu" hidden><li><a href="/products/stock-shredder/" hreflang="en" lang="en" data-lang="en"><span>English</span><span class="lang-code">EN</span></a></li><li><a href="/es/products/stock-shredder/" hreflang="es" lang="es" data-lang="es"><span>Español</span><span class="lang-code">ES</span></a></li><li><a href="/fr/products/stock-shredder/" hreflang="fr" lang="fr" data-lang="fr"><span>Français</span><span class="lang-code">FR</span></a></li><li><a href="/de/products/stock-shredder/" hreflang="de" lang="de" data-lang="de"><span>Deutsch</span><span class="lang-code">DE</span></a></li><li><a href="/it/products/stock-shredder/" hreflang="it" lang="it" data-lang="it"><span>Italiano</span><span class="lang-code">IT</span></a></li><li><a href="/zh/products/stock-shredder/" hreflang="zh-Hans" lang="zh-Hans" data-lang="zh"><span>简体中文</span><span class="lang-code">中文</span></a></li><li><a href="/ja/products/stock-shredder/" hreflang="ja" lang="ja" data-lang="ja" aria-current="true"><span>日本語</span><span class="lang-code">日本語</span></a></li></ul></div><!-- /i18n:picker -->
   </footer>
@@ -816,7 +815,7 @@
 <script src="../../assets/js/checkout.js?v=20261205bt"></script>
 <script src="/assets/js/ss-funnel.js?v=20261119a" defer></script>
 <script src="/assets/js/meta-pixel.js?v=20261122a" defer></script>
-<script src="../../assets/js/ss-page.js?v=20261126sh"></script>
+<script src="../../assets/js/ss-page.js?v=20261205bc"></script>
 <script src="../../assets/js/ss-hero.js?v=20261115c" defer></script>
 <script>
 // The hrefs above point at GitHub's stable "latest" link (releases/latest/download/
