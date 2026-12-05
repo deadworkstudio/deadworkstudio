@@ -71,11 +71,13 @@
   // nothing typed into the HTML can drift. Must match the payment Worker (worker/src/billing.ts
   // BASE_MONTHLY_CENTS + DISCOUNT_PERCENT, worker/src/index.ts FINAL_PLAN_CLIPS); the Worker's
   // test-site-numbers.mjs fails if they ever differ. The Worker charges its own copy, never these.
+  // Jan 1, 2027 (Daniel 12-05): new prices for new sign-ups. Founding customers stay on their old
+  // Stripe Prices; the Worker charges its own copy (billing.ts _v4), this table only shows them.
   var PLANS = {
-    starter: { name: 'Starter', baseCents: 2900, clips: 250 },
-    creator: { name: 'Creator', baseCents: 6900, clips: 600 },
-    pro: { name: 'Pro', baseCents: 12900, clips: 1200 },
-    studio: { name: 'Studio', baseCents: 19900, clips: 2000 }
+    starter: { name: 'Starter', baseCents: 4900, clips: 250 },
+    creator: { name: 'Creator', baseCents: 9900, clips: 600 },
+    pro: { name: 'Pro', baseCents: 19900, clips: 1200 },
+    studio: { name: 'Studio', baseCents: 29900, clips: 2000 }
   };
 
   var grid = document.querySelector('[data-pricing-grid]');
