@@ -29,7 +29,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
 SITE = "https://deadworkstudio.com"
-CSS_V = "20261204a"
+CSS_V = "20261205d"
 
 # One CTA per product. Waitlist products must never link to a checkout.
 CTAS = {
@@ -154,6 +154,7 @@ COVER_ALT = {
     "tool-upload-sheet": "The free stock upload sheet converter turning one metadata sheet into Adobe Stock, Shutterstock and Pond5 CSV files",
     "tool-gamma-shift": "The free video gamma shift checker reading a clip's color tags and showing why it looks washed out on a Mac",
     "tool-offload-log": "The free card offload log, with a box per drive for every camera card and a Safe to format result",
+    "tool-delivery-checklist": "The free stock footage delivery checklist, with the strictest rule from each stock site",
     "tool-archive-cost": "The free footage archive cost calculator comparing hard drives, LTO tape and cloud storage over the years",
     "hf-safe": "Handoff on a Mac: card A004 is safe, every clip verified on 2 hard drives",
     "hf-copying": "Handoff on a Mac copying card A004 to 2 hard drives, with clips verified so far",
@@ -176,6 +177,7 @@ COVERS = {
     "stock-upload-sheet-converter": "tool-upload-sheet",
     "video-gamma-shift-checker": "tool-gamma-shift",
     "footage-archive-cost-calculator": "tool-archive-cost",
+    "stock-footage-delivery-checklist": "tool-delivery-checklist",
     "card-offload-log-template": "tool-offload-log",
     "adobe-stock-video-workflow": "ss-share",
     "automatic-stock-footage-clipping": "ss-review-dark",

@@ -1,0 +1,72 @@
+<!--meta
+{
+  "slug": "stock-footage-delivery-checklist",
+  "status": "draft",
+  "product": "stock-shredder",
+  "tool": true,
+  "tool_line": "Pick the stock sites you sell on. Get one delivery checklist with the strictest rule for each check, to tick off, print or download.",
+  "css": ["tools.css"],
+  "keyword": "stock footage delivery checklist",
+  "secondary": ["stock footage upload checklist", "stock video submission checklist", "before uploading stock footage", "stock footage export checklist", "adobe stock pond5 shutterstock checklist"],
+  "title": "Free Stock Footage Delivery Checklist",
+  "seo_title": "Free Stock Footage Delivery Checklist for Adobe Stock, Pond5, Shutterstock and Storyblocks",
+  "description": "Pick the stock sites you sell on and get one checklist for every clip: length, frame rate, codec, file size, audio, names, keywords and releases, using the strictest rule from each site's own pages. Free, runs in your browser.",
+  "eyebrow": "Free tool · Delivery checklist",
+  "dek": "Pick the sites you sell on. The list keeps the strictest rule for each check, so one export passes everywhere.",
+  "published": "2026-12-05",
+  "updated": "2026-12-05",
+  "read_minutes": 3,
+  "faq": [
+    ["What should I check before uploading stock footage?", "Clip length, frame rate, size, codec, file size, audio, file names, titles and keywords, and releases. Pick your sites above and the list shows the exact rule for each one."],
+    ["Can one export work on every stock site?", "Yes. Export to the strictest rule for each check, usually Adobe Stock's file size and Pond5's file names, and the same ProRes file passes on Adobe Stock, Pond5, Shutterstock and Storyblocks."],
+    ["Where do these rules come from?", "Each site's own contributor help pages, checked in November 2026. Sites change their rules, so check before a big upload."],
+    ["Does this save my checklist?", "Only in your own browser, so your ticks are there next time on the same device. Nothing you tick is sent anywhere."],
+    ["Can software do these checks for me?", "Stock Shredder trims every clip inside the length you set, flags logos, HDR, wrong frame rates and footage under 2K, grades, and exports each clip as its own ProRes file with a clean name and keywords."]
+  ]
+}
+-->
+
+<div class="tc dc" id="delivery-checklist">
+  <form class="tc-form" onsubmit="return false" aria-label="Checklist settings">
+    <fieldset class="tc-sites">
+      <legend>I sell on</legend>
+      <label><input type="checkbox" data-site="a" checked /> Adobe Stock</label>
+      <label><input type="checkbox" data-site="p" checked /> Pond5</label>
+      <label><input type="checkbox" data-site="s" checked /> Shutterstock</label>
+      <label><input type="checkbox" data-site="b" /> Storyblocks</label>
+    </fieldset>
+    <p class="tc-actions">
+      <button type="button" class="tc-btn" id="dc-print">Print checklist</button>
+      <button type="button" class="tc-btn tc-btn--ghost" id="dc-csv">Download CSV</button>
+      <button type="button" class="tc-btn tc-btn--ghost" id="dc-reset">Untick all</button>
+      <span class="tc-private">Runs in your browser. Nothing you tick is sent anywhere.</span>
+    </p>
+  </form>
+
+  <div class="tc-out dc-out">
+    <div class="tc-summary"><strong id="dc-total">0 checked</strong><span>Tick each check once the whole batch passes it. Change the sites and the rules update.</span></div>
+    <div class="dc-list" id="dc-list" aria-live="polite"></div>
+    <aside class="tc-pitch">
+      <p><strong>The same checks, on every clip, every upload.</strong></p>
+      <p><a href="../../products/stock-shredder/?ref=tool&amp;utm_campaign=stock-footage-delivery-checklist" data-cta="tool">Stock Shredder</a> does most of this list for you on your Mac or Windows computer. It trims each clip inside the length you set, flags logos, HDR, wrong frame rates and footage under 2K, grades with a saved Look, and exports each clip as its own ProRes file with a clean name and keywords. Try 100 clips free.</p>
+    </aside>
+  </div>
+</div>
+
+<h2 id="how">How to use it.</h2>
+<ol class="g-steps">
+  <li><strong>Pick your sites.</strong> The list keeps the strictest rule for each check, so one export passes on all of them.</li>
+  <li><strong>Check the batch.</strong> Tick each line once every clip in the upload passes it.</li>
+  <li><strong>Print or download.</strong> Keep a printed copy by the edit, or the CSV with the batch.</li>
+</ol>
+<p class="g-source">Rules from each site's own pages: <a href="https://helpx.adobe.com/stock/contributor/submit-your-content/submit-videos/technical-requirements-for-video-submissions.html" rel="noopener">Adobe Stock technical requirements</a>, <a href="https://contributor.pond5.com/getting-started/preparing-your-files-2/footage/" rel="noopener">Pond5 footage guidelines</a>, <a href="https://submit.shutterstock.com/help/en/articles/10594637-what-are-the-technical-requirements-for-video" rel="noopener">Shutterstock video requirements</a>, <a href="https://contribute-faq.storyblocks.com/en/articles/4543771-what-are-the-submission-requirements-for-video-and-animations" rel="noopener">Storyblocks submission requirements</a>. Checked November 2026. Sites change these, so check before a big upload.</p>
+
+<h2 id="more">Go deeper on any line.</h2>
+<ul class="g-list">
+  <li><strong>The full rules, side by side:</strong> <a href="../stock-footage-requirements-adobe-pond5-shutterstock/">Adobe Stock, Pond5 and Shutterstock requirements</a>.</li>
+  <li><strong>Check a file's specs:</strong> drop it into the free <a href="../stock-clip-spec-checker/">clip spec checker</a>.</li>
+  <li><strong>Check a title and keywords:</strong> use the <a href="../stock-footage-title-keyword-checker/">title and keyword checker</a>.</li>
+  <li><strong>Already rejected?</strong> See <a href="../stock-footage-rejection-reasons/">why stock footage gets rejected</a>.</li>
+</ul>
+
+<script src="../../assets/js/delivery-checklist.js?v=20261205a" defer></script>
