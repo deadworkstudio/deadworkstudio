@@ -1,0 +1,113 @@
+<!--meta
+{
+  "slug": "card-offload-log-template",
+  "status": "live",
+  "product": "handoff",
+  "tool": true,
+  "tool_line": "Set your cameras, cards and copy rule. Get a card offload log and DIT checklist you can fill in, print or download.",
+  "css": ["tools.css"],
+  "keyword": "card offload log template",
+  "secondary": ["dit log template", "data wrangler log sheet", "camera card log", "media offload checklist printable", "dit checklist template", "footage backup log"],
+  "title": "Free Card Offload Log and DIT Checklist Template",
+  "seo_title": "Free Card Offload Log and DIT Checklist Template: Printable Data Wrangler Log",
+  "description": "Set your cameras, cards per camera and copy rule, and get a card offload log with a before-the-shoot and end-of-day checklist. Fill it in, print it or download it as a spreadsheet. Free, runs in your browser.",
+  "eyebrow": "Free tool · Card offload log",
+  "dek": "One line per card: when it came in, which clips, which drives it's checked on, and who formatted it. The log turns green only when every copy is checked.",
+  "published": "2026-12-04",
+  "updated": "2026-12-04",
+  "read_minutes": 3,
+  "faq": [
+    ["What should a card offload log include?", "For every card: its name, the time it came in, the first and last clip numbers, which drives it was copied to and checked on, the result, and who formatted it. That's enough for anyone to see which cards are safe."],
+    ["Is this log free to print?", "Yes. Fill in what you know, press Print, and you get a clean sheet with a box per drive for every card. The download is a CSV file that opens in Excel, Numbers or Google Sheets."],
+    ["When does a card show Safe to format?", "Only when it's ticked as checked on every drive your copy rule asks for. One drive short shows how many of the copies are checked, so nobody formats on a guess."],
+    ["Does this save my log?", "Only in your own browser, so it's there next time you open this page on the same device. Nothing you type is sent anywhere."],
+    ["Can software fill in this log for me?", "Handoff, our Mac app, keeps the same record as it copies: every card in History with its drives and result, plus a PDF report, MHL files and a CSV on every drive. It isn't out yet; you can get the launch email."]
+  ]
+}
+-->
+
+<div class="tc ol" id="offload-log">
+  <form class="tc-form ol-setup" onsubmit="return false" aria-label="Log settings">
+    <div class="ol-row">
+      <div class="tc-field ol-wide">
+        <div class="tc-label"><label for="ol-prod">Production</label></div>
+        <input type="text" id="ol-prod" maxlength="60" placeholder="Project name" autocomplete="off" />
+      </div>
+      <div class="tc-field">
+        <div class="tc-label"><label for="ol-day">Shoot day</label></div>
+        <input type="text" id="ol-day" maxlength="6" placeholder="1" inputmode="numeric" autocomplete="off" />
+      </div>
+      <div class="tc-field">
+        <div class="tc-label"><label for="ol-cams">Cameras</label></div>
+        <input type="number" id="ol-cams" min="1" max="6" value="1" inputmode="numeric" />
+      </div>
+      <div class="tc-field">
+        <div class="tc-label"><label for="ol-cards">Cards per camera</label></div>
+        <input type="number" id="ol-cards" min="1" max="20" value="4" inputmode="numeric" />
+      </div>
+      <div class="tc-field">
+        <div class="tc-label"><label for="ol-copies">Copies before format</label></div>
+        <input type="number" id="ol-copies" min="1" max="5" value="2" inputmode="numeric" />
+      </div>
+      <div class="tc-field ol-wide">
+        <div class="tc-label"><label for="ol-drives">Drive names <i>comma between</i></label></div>
+        <input type="text" id="ol-drives" maxlength="120" value="Master, Backup" autocomplete="off" />
+      </div>
+    </div>
+    <p class="tc-actions">
+      <button type="button" class="tc-btn" id="ol-print">Print log</button>
+      <button type="button" class="tc-btn tc-btn--ghost" id="ol-csv">Download CSV</button>
+      <button type="button" class="tc-btn tc-btn--ghost" id="ol-reset">Clear log</button>
+      <span class="tc-private">Runs in your browser. Nothing you type is sent anywhere.</span>
+    </p>
+  </form>
+
+  <div class="tc-out ol-out">
+    <div class="tc-summary"><strong id="ol-total">0 cards</strong><span>Tick a drive once every file on it has been read back and matched to the card. A card turns safe only when every copy is ticked.</span></div>
+    <div id="ol-sheet">
+      <section class="ol-list">
+        <h3>Before the shoot</h3>
+        <ul id="ol-before"></ul>
+      </section>
+      <div class="ol-scroll" role="region" aria-label="Card log" tabindex="0">
+        <table class="ol-table">
+          <thead id="ol-head"></thead>
+          <tbody id="ol-rows"></tbody>
+        </table>
+      </div>
+      <section class="ol-list">
+        <h3>End of day</h3>
+        <ul id="ol-end"></ul>
+      </section>
+    </div>
+    <aside class="tc-pitch">
+      <p><strong>A log is only as good as the person filling it in at 9 PM.</strong></p>
+      <p><a href="../../products/handoff/?ref=tool&amp;utm_campaign=card-offload-log-template#notify" data-cta="tool">Handoff</a> keeps this log for you on a Mac. It reads every file back from every drive, turns a card green only when your copy rule is met, and writes a PDF report and MHL files to each drive. It isn't out yet: get the launch email.</p>
+    </aside>
+  </div>
+</div>
+
+<h2 id="how">How to use it.</h2>
+<ol class="g-steps">
+  <li><strong>Set the day.</strong> Cameras and cards per camera fill the log with card names: A001, A002, B001 and so on. Change the drive names to match the labels on your drives.</li>
+  <li><strong>Fill it as cards come in.</strong> Time in, first and last clip, then tick each drive once that copy has been checked, not just copied.</li>
+  <li><strong>Print or download.</strong> Print a blank sheet for the cart, or keep it on the laptop and download the CSV at wrap for the producer and post.</li>
+</ol>
+
+<h2 id="columns">What each column is for.</h2>
+<ul class="g-list">
+  <li><strong>Clips.</strong> First and last clip number. A gap in the numbering can mean a clip was lost in camera, so flag it before you copy.</li>
+  <li><strong>A box per drive.</strong> Tick only after every file on that drive has been read back and matched to the card. A finished copy isn't a checked copy.</li>
+  <li><strong>Result.</strong> Fills itself in. Safe to format needs every copy your rule asks for.</li>
+  <li><strong>Formatted by.</strong> Initials of whoever formatted the card, so there's never a question about who said it was safe.</li>
+</ul>
+<p>The full routine, before, during and after the shoot, is in <a href="../dit-checklist/">the DIT checklist</a>. For the copy and check method itself, with checksums and MHL files, read <a href="../offload-camera-cards/">how to offload camera cards safely</a>.</p>
+
+<h2 id="tips">Three habits that keep the log honest.</h2>
+<ul class="g-list">
+  <li><strong>Write it as you go.</strong> A log filled in at wrap from memory is a guess.</li>
+  <li><strong>One person signs off.</strong> Only the person named to say "safe" writes their initials.</li>
+  <li><strong>Send it with the footage.</strong> Post and the producer should get the log with the drives. <a href="../footage-custody-report/">Footage chain of custody</a> covers what else that record should hold.</li>
+</ul>
+
+<script src="../../assets/js/offload-log.js?v=20261204a" defer></script>
