@@ -1757,12 +1757,15 @@
   "Set": "确定",
   "Pick a time in the next 7 days.": "请选择未来 7 天内的时间。",
   "Could not save. Use the link in your email instead.": "无法保存。请改用邮件里的链接。",
-  "Done. We'll email the link {day} at {time}.": "好了。我们会在{day} {time}把链接发给你。"
- },
+  "Done. We'll email the link {day} at {time}.": "好了。我们会在{day} {time}把链接发给你。",
+  "On your phone? Pick when you'll be at your computer. Your 7 days start there, and we'll email you a one-tap sign-in right on time.": "在用手机？选一个你会在电脑前的时间。你的 7 天从电脑上开始，我们会准时发邮件给你一键登录链接。",
+  "Your computer time is booked.": "你的电脑时间已预约。",
+  "We'll email your one-tap sign-in {day} at {time}.": "我们会在{day} {time}发送一键登录邮件给你。",
   "Rather do it together?": "想一起设置吗？",
   "Book 15 minutes and we'll set it up with you on a Google Meet call.": "预约15分钟，我们通过 Google Meet 通话和你一起完成设置。",
   "Book 15 minutes": "预约15分钟",
   "On your computer, go to": "在电脑上打开",
   "and type this code:": "并输入这个代码：",
   "It starts the right download and opens Stock Shredder signed in. Take a photo of this screen so you have it.": "会自动开始适合你电脑的下载，并以已登录状态打开 Stock Shredder。可以先给这个屏幕拍张照片。"
+ }
 }

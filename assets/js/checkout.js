@@ -616,57 +616,13 @@
     }
   }
 
-  // Board #15 follow-up (Daniel 2026-11-25): phones can send the open-on-your-computer link to the
-  // address their computer uses. The Worker hands this browser a short-lived token for it.
+  // The Worker hands a phone browser a short-lived token for the computer-time picker below.
   var trialForwardToken = null;
   var trialGoCode = null;
-  function addSendElsewhere(afterEl) {
-    if (!trialForwardToken || !afterEl || document.querySelector('[data-send-elsewhere]')) return;
-    var box = document.createElement('div');
-    box.className = 'send-elsewhere';
-    box.setAttribute('data-send-elsewhere', '');
-    var open = document.createElement('button');
-    open.type = 'button';
-    open.className = 'send-elsewhere-open';
-    open.textContent = T('Computer uses another email? Send the link there.');
-    var form = document.createElement('form');
-    form.className = 'send-elsewhere-form';
-    form.hidden = true;
-    form.noValidate = true;
-    var input = document.createElement('input');
-    input.type = 'email'; input.autocomplete = 'email'; input.required = true;
-    input.placeholder = T('Email you use on your computer');
-    input.setAttribute('aria-label', T('Email you use on your computer'));
-    var send = document.createElement('button');
-    send.type = 'submit';
-    send.textContent = T('Send');
-    var msg = document.createElement('p');
-    msg.className = 'send-elsewhere-msg';
-    msg.setAttribute('role', 'status');
-    form.appendChild(input); form.appendChild(send);
-    box.appendChild(open); box.appendChild(form); box.appendChild(msg);
-    afterEl.parentNode.insertBefore(box, afterEl.nextSibling);
-    open.addEventListener('click', function () { open.hidden = true; form.hidden = false; input.focus(); });
-    var busy = false;
-    form.addEventListener('submit', function (evt) {
-      evt.preventDefault();
-      if (busy) return;
-      var email = (input.value || '').trim();
-      if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) { msg.textContent = T('Check the email address.'); input.focus(); return; }
-      busy = true; send.disabled = true; msg.textContent = '';
-      fetch(WORKER_URL + '/trial/send-elsewhere', {
-        method: 'POST',
-        headers: { 'Content-Type': 'application/json' },
-        body: JSON.stringify({ token: trialForwardToken, email: email })
-      }).then(function (res) {
-        if (res.ok) { form.hidden = true; msg.textContent = T('Sent. Open that inbox on your computer.'); step('trial-send-elsewhere'); return; }
-        msg.textContent = res.status === 400 ? T('Check the email address.') : T('Could not send. Use the link in your email instead.');
-      }).catch(function () {
-        msg.textContent = T('Could not send. Use the link in your email instead.');
-      }).then(function () { busy = false; send.disabled = false; });
-    });
-  }
-
+  // Booked-time trial (Constraint brief 2026-12-05): the computer time a phone sign-up picked on the
+  // form, sent with the trial start (deskAt); the Worker books it and the welcome says so.
+  var trialDeskAt = null;
+  var trialBooked = null;
   // Constraint fix #3 (2026-12-01): phones ask "When will you be at your computer?" and the Worker
   // emails the one-tap computer link at that time (POST /trial/desk-time, same browser token as
   // send-elsewhere). Times are the visitor's own clock.
@@ -752,6 +708,73 @@
     });
     box.appendChild(q); box.appendChild(sub); box.appendChild(row); box.appendChild(form); box.appendChild(msg);
     afterEl.parentNode.insertBefore(box, afterEl.nextSibling);
+  }
+
+  // Booked-time trial: the "You're in" screen confirms the time they picked on the form.
+  function addBookedNote(afterEl) {
+    if (!trialBooked || !afterEl || document.querySelector('[data-booked-note]')) return;
+    var box = document.createElement('div');
+    box.className = 'desk-time';
+    box.setAttribute('data-booked-note', '');
+    var q = document.createElement('p');
+    q.className = 'desk-time-q';
+    q.textContent = T('Your computer time is booked.');
+    var msg = document.createElement('p');
+    msg.className = 'desk-time-msg';
+    msg.textContent = T("We'll email your one-tap sign-in {day} at {time}.", deskWhen(trialBooked));
+    box.appendChild(q); box.appendChild(msg);
+    afterEl.parentNode.insertBefore(box, afterEl.nextSibling);
+    step('trial-booked-shown');
+  }
+
+  // Booked-time trial: on a phone, the form asks "When will you be at your computer?" before the
+  // trial starts. Optional: no pick keeps the old flow (picker on the "You're in" screen).
+  function addFormDeskPicker(beforeEl) {
+    if (!beforeEl || document.querySelector('[data-form-desk-time]')) return;
+    var now = new Date();
+    var at = function (dayOffset, hour) { return new Date(now.getFullYear(), now.getMonth(), now.getDate() + dayOffset, hour, 0, 0, 0).getTime(); };
+    var picks = [];
+    if (at(0, 19) - now.getTime() > 15 * 60000) picks.push({ label: T('Tonight, 7 PM'), at: at(0, 19) });
+    picks.push({ label: T('Tomorrow, 9 AM'), at: at(1, 9) });
+    picks.push({ label: T('Tomorrow, 12 PM'), at: at(1, 12) });
+    var box = document.createElement('div');
+    box.className = 'desk-time form-desk-time';
+    box.setAttribute('data-form-desk-time', '');
+    var q = document.createElement('p');
+    q.className = 'desk-time-q';
+    q.textContent = T('When will you be at your computer?');
+    var row = document.createElement('div');
+    row.className = 'desk-time-row';
+    var input = document.createElement('input');
+    input.type = 'datetime-local';
+    input.hidden = true;
+    input.setAttribute('aria-label', T('Pick a time'));
+    var buttons = [];
+    var choose = function (b, when) {
+      buttons.forEach(function (x) { x.setAttribute('aria-pressed', x === b ? 'true' : 'false'); });
+      trialDeskAt = isFinite(when) ? when : null;
+    };
+    picks.forEach(function (p) {
+      var b = document.createElement('button');
+      b.type = 'button';
+      b.className = 'desk-time-pick';
+      b.textContent = p.label;
+      b.setAttribute('aria-pressed', 'false');
+      b.addEventListener('click', function () { input.hidden = true; choose(b, p.at); step('trial-form-desk-time'); });
+      buttons.push(b);
+      row.appendChild(b);
+    });
+    var other = document.createElement('button');
+    other.type = 'button';
+    other.className = 'desk-time-pick desk-time-other';
+    other.textContent = T('Pick a time');
+    other.setAttribute('aria-pressed', 'false');
+    other.addEventListener('click', function () { input.hidden = false; choose(other, input.value ? new Date(input.value).getTime() : NaN); input.focus(); });
+    input.addEventListener('change', function () { choose(other, input.value ? new Date(input.value).getTime() : NaN); step('trial-form-desk-time'); });
+    buttons.push(other);
+    row.appendChild(other);
+    box.appendChild(q); box.appendChild(row); box.appendChild(input);
+    beforeEl.parentNode.insertBefore(box, beforeEl);
   }
 
   // Phone-to-computer (Daniel 2026-12-03, "the phone is the bridge"): the code they type at
@@ -859,7 +882,7 @@
         : onPhone
         ? '<li>' + T('Open the email we just sent you on your computer.') + '</li><li>' + T('Download Stock Shredder from it.') + '</li>' + pasteStep
         : '<li>' + T('Install Stock Shredder.') + '</li>' + pasteStep + '<li>' + T('Drop in a folder of raw footage and start shredding.') + '</li>';
-      if (onPhone && keyByEmail) addSendElsewhere(successSteps);
+      // Booked-time trial (2026-12-05): the send-to-another-email step is gone from the phone page.
       // Board #15: a phone can't run the app yet, so show it working right here (20 seconds, muted).
       if (onPhone && isTrial && !document.querySelector('[data-phone-demo]')) {
         var demo = document.createElement('div');
@@ -879,8 +902,9 @@
       }
       // Constraint fix #3: right under the steps, above the demo, so it's the first thing they see.
       if (onPhone) addGoCode(successSteps);
-      if (onPhone && keyByEmail) addDeskTime(document.querySelector('[data-go-code]') || successSteps);
-      if (onPhone) addBookCall(document.querySelector('[data-desk-time]') || successSteps);
+      if (onPhone && keyByEmail && trialBooked) addBookedNote(successSteps);
+      else if (onPhone && keyByEmail) addDeskTime(document.querySelector('[data-go-code]') || successSteps);
+      if (onPhone) addBookCall(document.querySelector('[data-desk-time]') || document.querySelector('[data-booked-note]') || successSteps);
     }
 
     // Show the visitor's own platform as the big button, the other platform as a small secondary
@@ -1629,6 +1653,7 @@
       body.name = (trialNameInput.value || '').trim();
       body.noCard = true;
       if (phoneNoCard()) body.phone = true;
+      if (phoneNoCard() && trialDeskAt) body.deskAt = trialDeskAt;
     }
     return body;
   }
@@ -1667,6 +1692,7 @@
           currentCheckoutIsTrial = true;
           trialForwardToken = result.data.forwardToken || null;
           trialGoCode = /^[A-Z0-9]{4}$/.test(result.data.goCode || '') ? result.data.goCode : null;
+          trialBooked = result.data.booked && isFinite(result.data.booked.at) ? result.data.booked.at : null;
           showSuccess(result.data.activationKey || null, result.data.trial, result.data.firstName, trialEmailInput ? (trialEmailInput.value || '').trim() : '');
           var reduceMotionNc = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
           if (success && success.scrollIntoView) success.scrollIntoView({ block: 'start', behavior: reduceMotionNc ? 'auto' : 'smooth' });
@@ -1853,7 +1879,7 @@
     if (!trialForm || !phoneNoCard()) return;
     var note = document.querySelector('[data-trial-phone-note]');
     if (note) {
-      note.textContent = T("On your phone? Start here with your first name and email. We'll send you one link to open on your computer.");
+      note.textContent = T("On your phone? Pick when you'll be at your computer. Your 7 days start there, and we'll email you a one-tap sign-in right on time.");
       note.hidden = false;
       // Right under the button, where it's read before tapping.
       trialForm.parentNode.insertBefore(note, trialForm.nextSibling);
@@ -1863,6 +1889,7 @@
     // only shows its "applied" line, and "How did you hear" waits for the "You're in" screen
     // (showHeardQuestion asks there when it wasn't answered here).
     if (preHeardBox) preHeardBox.hidden = true;
+    if (trialSubmitBtn) addFormDeskPicker(trialSubmitBtn);
     var codeFromLink = /[?&]code=[^&]+/i.test(location.search);
     var codeForm = trialOffer ? trialOffer.querySelector('[data-trial-code-form]') : null;
     if (codeForm && codeFromLink) {

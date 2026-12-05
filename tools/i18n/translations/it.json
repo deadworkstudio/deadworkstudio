@@ -1757,12 +1757,15 @@
   "Set": "OK",
   "Pick a time in the next 7 days.": "Scegli un orario nei prossimi 7 giorni.",
   "Could not save. Use the link in your email instead.": "Impossibile salvare. Usa il link nella tua email.",
-  "Done. We'll email the link {day} at {time}.": "Fatto. Ti invieremo il link {day} alle {time}."
- },
+  "Done. We'll email the link {day} at {time}.": "Fatto. Ti invieremo il link {day} alle {time}.",
+  "On your phone? Pick when you'll be at your computer. Your 7 days start there, and we'll email you a one-tap sign-in right on time.": "Sei sul telefono? Scegli quando sarai al computer. I tuoi 7 giorni iniziano lì e ti invieremo via email un accesso con un tocco, puntuale.",
+  "Your computer time is booked.": "Il tuo orario al computer è prenotato.",
+  "We'll email your one-tap sign-in {day} at {time}.": "Ti invieremo l'accesso con un tocco {day} alle {time}.",
   "Rather do it together?": "Preferisci farlo insieme?",
   "Book 15 minutes and we'll set it up with you on a Google Meet call.": "Prenota 15 minuti e lo configuriamo con te in una chiamata Google Meet.",
   "Book 15 minutes": "Prenota 15 minuti",
   "On your computer, go to": "Sul tuo computer, vai su",
   "and type this code:": "e scrivi questo codice:",
   "It starts the right download and opens Stock Shredder signed in. Take a photo of this screen so you have it.": "Parte il download giusto e Stock Shredder si apre con l'accesso già fatto. Fai una foto a questa schermata per averlo a portata di mano."
+ }
 }
