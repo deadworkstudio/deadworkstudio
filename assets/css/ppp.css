@@ -1,0 +1,11 @@
+/* Pain / Promise / Paradise band on every product page (12-5). Extends ss-page.css .split to three columns. */
+.split.ppp { grid-template-columns: repeat(3, 1fr); }
+.split.ppp p { max-width: 34ch; }
+@media (max-width: 1023px) {
+  .split.ppp > div { padding-left: clamp(16px, 2.4vw, 32px); padding-right: clamp(16px, 2.4vw, 32px); }
+}
+@media (max-width: 719px) {
+  .split.ppp { grid-template-columns: 1fr; }
+  .split.ppp > div + div { border-left: 0; border-top: 1px solid var(--line); }
+  .split.ppp p { max-width: 40ch; }
+}
