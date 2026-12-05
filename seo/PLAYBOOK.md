@@ -81,8 +81,8 @@ Re-rank once Search Console has 2 to 4 weeks of data.
 | 7 | SS | how long should stock footage clips be | Stock Clip Length: What Sites Want | Short, high-volume question; links to #1 | Dec |
 | 8 | Loadout (waitlist) | Cheqroom alternative for filmmakers | Cheqroom Alternatives for Film Crews | Differentiator: checks what made it back into the case, not just inventory | After Loadout gates |
 | 9 | Loadout (waitlist) | camera equipment checklist / camera gear checklist app | Camera Gear Checklist (free list + app waitlist) | Free list earns links and signups | After Loadout gates |
-| 10 | Set Control (waitlist) | digital call sheet with crew confirmations | Digital Call Sheets That Show Who Confirmed | Differentiator: who got the change and confirmed | Dec |
-| 11 | Set Control (waitlist) | StudioBinder alternative / call sheet app | StudioBinder Alternatives for Small Crews | High-intent comparison | Dec |
+| 10 | Set Control (HELD 12-05) | digital call sheet with crew confirmations | Digital Call Sheets That Show Who Confirmed | Differentiator: who got the change and confirmed | Dec |
+| 11 | Set Control (HELD 12-05) | StudioBinder alternative / call sheet app | StudioBinder Alternatives for Small Crews | High-intent comparison | Dec |
 
 ## Growth plan (Daniel, Nov 16)
 
@@ -262,7 +262,7 @@ General filmmaker and editor problems, where a DEADWORK tool fits naturally. Rea
 |---|---|---|---|---|
 | F1 | how to sort hours of raw footage fast / organize client footage for editing (Reddit post Daniel shared: an editor with 26 hours of unsorted client footage from main cam, side cams and drone, and one week to cut a vlog) | sort-raw-footage-fast | Stock Shredder (finding usable moments) + Handoff (offload and organize) | LIVE 12-04 (main 054802a) |
 
-**Daniel's list (12-01, ideas from ChatGPT):** "keep ideas but remove scene lock production connection for now". Rows below keep his order. Titles say "team" (wording rule); the target search keeps the words people type. RULE (Daniel 12-01): never use his name anywhere (no byline, author page, bio, or links/citations to his No Film School or Raindance articles, since those carry his name). Bylines stay "the DEADWORK team". Write general, checkable advice; never invent stories. Before drafting a Set Control row, check Set Control has a guide CTA in seo/build.py (waitlist, like Handoff's launch list). Rows marked "—" need a product that truly fits, chosen at draft time, or Daniel's OK to run without one.
+**Daniel's list (12-01, ideas from ChatGPT):** "keep ideas but remove scene lock production connection for now". Rows below keep his order. Titles say "team" (wording rule); the target search keeps the words people type. RULE (Daniel 12-01): never use his name anywhere (no byline, author page, bio, or links/citations to his No Film School or Raindance articles, since those carry his name). Bylines stay "the DEADWORK team". Write general, checkable advice; never invent stories. Before drafting a Set Control row, check Set Control has a guide CTA in seo/build.py (waitlist, like Handoff's launch list). Rows marked "—" need a product that truly fits, chosen at draft time, or Daniel's OK to run without one. HOLD (Daniel 12-05): "dont publish anything sales related to set control". Skip every Set Control row and never put a Set Control CTA or link in any guide until he lifts it.
 
 | # | Title | Target search | Slug | Product | Status |
 |---|---|---|---|---|---|
@@ -270,14 +270,14 @@ General filmmaker and editor problems, where a DEADWORK tool fits naturally. Rea
 | F3 | How to Create a Film Pitch Deck | film pitch deck | film-pitch-deck | — (was Scene Lock) | To draft |
 | F4 | Free Film Pitch Deck Template | film pitch deck template | film-pitch-deck-template | — (was Scene Lock) | To draft |
 | F5 | How to Find Film Locations on a Budget | film location scouting | find-film-locations-budget | — (was Scene Lock) | To draft |
-| F6 | How to Get Permission to Film at a Location | filming location permission | film-location-permission | Set Control | To draft |
+| F6 | How to Get Permission to Film at a Location | filming location permission | film-location-permission | Set Control | HELD (Daniel 12-05: no Set Control sales content) |
 | F7 | How to Find Actors for an Independent Film | short film casting | find-actors-indie-film | — (was Scene Lock) | To draft |
-| F8 | How to Build a Film Team | how to find film crew | build-a-film-team | Set Control | To draft |
-| F9 | How to Create a Film Production Schedule | film production schedule | film-production-schedule | Set Control | To draft |
-| F10 | How to Manage a Film Team | film crew management | manage-a-film-team | Set Control | To draft |
-| F11 | How to Communicate With Your Film Team | film production communication | film-team-communication | Set Control | To draft |
+| F8 | How to Build a Film Team | how to find film crew | build-a-film-team | Set Control | HELD (Daniel 12-05: no Set Control sales content) |
+| F9 | How to Create a Film Production Schedule | film production schedule | film-production-schedule | Set Control | HELD (Daniel 12-05: no Set Control sales content) |
+| F10 | How to Manage a Film Team | film crew management | manage-a-film-team | Set Control | HELD (Daniel 12-05: no Set Control sales content) |
+| F11 | How to Communicate With Your Film Team | film production communication | film-team-communication | Set Control | HELD (Daniel 12-05: no Set Control sales content) |
 | F12 | How to Find Affordable Movie Props | low-budget film props | affordable-movie-props | — | To draft |
-| F13 | How to Keep Morale High on a Film Set | film set management | film-set-morale | Set Control | To draft |
+| F13 | How to Keep Morale High on a Film Set | film set management | film-set-morale | Set Control | HELD (Daniel 12-05: no Set Control sales content) |
 | F14 | How to Prepare for Your First Day of Filming | pre-production checklist | first-day-of-filming | Loadout | To draft |
 | F15 | How to Manage a Remote Post-Production Team | post-production management | remote-post-production-team | — | To draft |
 | F16 | How to Make an Expensive-Looking Film on a Small Budget | low-budget filmmaking | expensive-looking-film-small-budget | — | To draft |
