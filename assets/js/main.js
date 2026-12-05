@@ -114,23 +114,16 @@
     }
   }
 
-  // ---- support chat: DEADWORK's own chat box (assets/js/dw-chat.js, replaced Tawk.to) ----
-  // Loads right away (async, does not block the page), so the button is there right away without slowing the page. Every page that loads this
-  // file and has a [data-chat-widget] marker opts in. Launcher sits 50px up, same spot Tawk used.
+  // ---- "Book a call" button (Daniel 2026-12-05): replaced the site chat box (dw-chat.js) ----
+  // Every page that loads this file and has a [data-chat-widget] marker gets it, in the spot the chat
+  // button used (50px up). assets/js/dw-book-call.js is ~2 KB and only adds a link.
   if (document.querySelector('[data-chat-widget]') && location.protocol !== 'file:') {
-    var chatLoaded = false;
-    var loadChat = function () {
-      if (chatLoaded) return; chatLoaded = true;
-      ['scroll', 'pointerdown', 'keydown'].forEach(function (ev) { window.removeEventListener(ev, loadChat); });
-      window.DWChatConfig = window.DWChatConfig || { bottom: 50 };
-      var me = document.querySelector('script[src*="assets/js/main.js"]');
-      var s = document.createElement('script');
-      s.async = true;
-      s.src = (me ? me.src.replace(/main\.js(\?.*)?$/, '') : '/assets/js/') + 'dw-chat.js?v=20261203kw';
-      document.body.appendChild(s);
-    };
-    ['scroll', 'pointerdown', 'keydown'].forEach(function (ev) { window.addEventListener(ev, loadChat, { passive: true, once: true }); });
-    loadChat(); // right away (async, ~10 KB gzipped), so the button never blinks out between pages
+    window.DWBookCallConfig = window.DWBookCallConfig || { bottom: 50 };
+    var bcMe = document.querySelector('script[src*="assets/js/main.js"]');
+    var bc = document.createElement('script');
+    bc.async = true;
+    bc.src = (bcMe ? bcMe.src.replace(/main\.js(\?.*)?$/, '') : '/assets/js/') + 'dw-book-call.js?v=20261205bc';
+    document.body.appendChild(bc);
   }
 
   // ---- footer live clock (time only, no date — same as the homepage's own clock): replaces the mailto address in the bottom-left corner on every page

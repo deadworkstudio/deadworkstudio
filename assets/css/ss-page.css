@@ -917,6 +917,15 @@ main > section.clock { min-height: 0 !important; padding: 0 !important; backgrou
 /* Sales audit 2026-11-12 ---------------------------------------------------- */
 .pricing-every { max-width: 760px; margin: 28px auto 0; text-align: center; font-size: 15px; line-height: 1.5; color: var(--ink-2); }
 .pricing-existing { max-width: 640px; margin: 28px auto 0; text-align: center; font-size: 14px; line-height: 1.5; color: var(--ink-2); }
+/* "Questions? Book a call" (Daniel 2026-12-05): stands in for the old chat box, so it reads as a
+   small button (same mono label and hairline as the floating Book a call button), not a footnote. */
+.pricing-call { max-width: 640px; margin: 22px auto 0; display: flex; flex-wrap: wrap; align-items: center; justify-content: center; gap: 10px 14px; font-size: 14px; line-height: 1.5; color: var(--ink-2); }
+.pricing-call a { display: inline-flex; align-items: center; gap: 9px; min-height: 44px; padding: 0 18px 0 16px; border: 1px solid var(--line-2); color: var(--ink); text-decoration: none; font: 600 11px/1 var(--mono); letter-spacing: .18em; text-transform: uppercase; transition: border-color 160ms var(--ease), background-color 160ms var(--ease); }
+.pricing-call a svg { flex: none; }
+@media (any-hover: hover) and (any-pointer: fine) { .pricing-call a:hover { border-color: var(--ink); } }
+.pricing-call a:focus-visible { outline: 2px solid var(--ink); outline-offset: 2px; }
+.pricing-call.is-flash a { border-color: var(--ink); background-color: var(--line); }
+@media (prefers-reduced-motion: reduce) { .pricing-call a { transition: none; } }
 .trial-offer-fine { font-size: 13px; color: var(--ink-3); }
 .trial-offer-dl { margin: 0 0 10px; font-size: 15px; font-weight: 600; color: var(--ink); text-align: center; }
 .trial-offer-phone { margin: 10px 0 0; font-size: 14px; line-height: 1.5; color: var(--ink-2); text-align: center; }

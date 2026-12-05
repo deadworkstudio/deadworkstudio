@@ -1,5 +1,4 @@
-// Stock Shredder page: smart header, phone tools sheet, FAQ accordion, and the chat
-// widget loaded after the visitor's first interaction instead of on page load.
+// Stock Shredder page: smart header, phone tools sheet, FAQ accordion, and the Book a call button
 (function () {
   var reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
 
@@ -128,43 +127,17 @@
     });
   });
 
-  // ---- support chat: DEADWORK's own chat box (assets/js/dw-chat.js, replaced Tawk.to) ----
-  // Loads right away (async, does not block the page). On phones (<=719px) the
-  // floating button stays hidden (it would sit on plan buttons and FAQ text); the "Chat with us"
-  // link at the end of the FAQ opens the same box there and on desktop.
-  var CHAT_PHONE_MAX = 719;
-  var chatLoaded = false, chatOpenPending = false;
-  function loadChat() {
-    if (chatLoaded) return; chatLoaded = true;
-    ['scroll', 'pointerdown', 'keydown'].forEach(function (ev) { window.removeEventListener(ev, loadChat); });
-    window.DWChatConfig = window.DWChatConfig || { bottom: 24, hideLauncherBelow: CHAT_PHONE_MAX };
-    document.addEventListener('dwchat:ready', function () {
-      if (chatOpenPending) { chatOpenPending = false; window.DWChat.open(); }
-    });
-    var me = document.querySelector('script[src*="assets/js/ss-page.js"]');
-    var s = document.createElement('script');
-    s.async = true;
-    s.src = (me ? me.src.replace(/ss-page\.js(\?.*)?$/, '') : '/assets/js/') + 'dw-chat.js?v=20261203kw';
-    document.body.appendChild(s);
-  }
+  // ---- "Book a call" button (Daniel 2026-12-05): replaced the site chat box (dw-chat.js) ----
+  // On phones (<=719px) the floating button stays hidden, as the chat button did (it would sit on
+  // plan buttons and FAQ text); the Stock Shredder page has its own "Book a call" line under the
+  // plans and at the end of the FAQ there and on desktop.
   if (location.protocol !== 'file:') {
-    ['scroll', 'pointerdown', 'keydown'].forEach(function (ev) { window.addEventListener(ev, loadChat, { passive: true, once: true }); });
-    loadChat(); // right away (async, ~10 KB gzipped), so the button never blinks out between pages
-  }
-
-  // Real href (a mailto: to the studio inbox), so the click is never a dead end if the chat box
-  // can't load (blocker, outage): give it a couple of seconds, then fall back to email.
-  var faqChatLink = document.querySelector('[data-faq-chat-open]');
-  if (faqChatLink) {
-    faqChatLink.addEventListener('click', function (e) {
-      e.preventDefault();
-      if (window.DWChat) { window.DWChat.open(); return; }
-      chatOpenPending = true;
-      loadChat();
-      setTimeout(function () {
-        if (chatOpenPending) { chatOpenPending = false; window.location.href = faqChatLink.href; }
-      }, 2500);
-    });
+    window.DWBookCallConfig = window.DWBookCallConfig || { bottom: 24, hideBelow: 719 };
+    var bcMe = document.querySelector('script[src*="assets/js/ss-page.js"]');
+    var bc = document.createElement('script');
+    bc.async = true;
+    bc.src = (bcMe ? bcMe.src.replace(/ss-page\.js(\?.*)?$/, '') : '/assets/js/') + 'dw-book-call.js?v=20261205bc';
+    document.body.appendChild(bc);
   }
 
   // ---- full-block film: plays only while on screen ----
