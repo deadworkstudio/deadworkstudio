@@ -1267,6 +1267,10 @@ html:lang(ja) #trial .trial-offer-title, html:lang(zh-Hans) #trial .trial-offer-
 .book-call-link { display: flex; align-items: center; justify-content: center; text-decoration: none; }
 .go-code > p:last-child, .book-call > p:last-child { margin-bottom: 0; }
 .book-call-link:focus-visible { outline: 2px solid var(--ink); outline-offset: 2px; }
+.desk-time-pick[aria-pressed="true"] { background: #8FD687; border-color: #8FD687; color: #0E0E0D; }
+.form-desk-time { margin: 12px 0; }
+.form-desk-time input[type="datetime-local"] { display: block; width: 100%; margin-top: 8px; min-height: 44px; padding: 10px; border: 1px solid var(--line-2); background: var(--field); font: 16px/1.4 var(--sans); color: var(--ink); }
+.form-desk-time input[hidden] { display: none; }
 .desk-time-msg { margin: 10px 0 0; font-size: 14px; text-wrap: balance; }
 .desk-time-msg:empty { display: none; }
 .checkout-phone-demo-cap { margin: 0 0 8px; font-size: 14px; }
