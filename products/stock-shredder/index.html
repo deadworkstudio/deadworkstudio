@@ -49,7 +49,7 @@
 <link rel="preconnect" href="https://api.github.com" />
 <link rel="preconnect" href="https://stock-shredder-payments.stockshredder.workers.dev" />
 <link rel="stylesheet" href="../../assets/css/buttons.css?v=20261027a" />
-<link rel="stylesheet" href="../../assets/css/ss-page.css?v=20261205bt" /><link rel="stylesheet" href="../../assets/css/ss-hero.css?v=20261105a" />
+<link rel="stylesheet" href="../../assets/css/ss-page.css?v=20261205ab" /><link rel="stylesheet" href="../../assets/css/ss-hero.css?v=20261105a" />
 <link rel="stylesheet" href="../../assets/css/nav-v2.css?v=20261126n" />
 <link rel="stylesheet" href="../../assets/css/motion.css?v=20261103b" />
 <!-- defer: checkout.js only calls Stripe(...) lazily, inside a click handler on "Get started" -->
@@ -116,7 +116,17 @@
 <main id="main">
   <section class="hero">
     <div class="hero-brand"><img class="hero-logo" src="../../assets/img/products/stock-shredder/logo-black.png" alt="Stock Shredder" width="1200" height="322" /></div>
-    <h1>Raw footage into stock-ready clips.</h1>
+    <h1 data-hero-headline>Raw footage into stock-ready clips.</h1>
+    <script>/* Headline test (2026-12-05, English page only): half of visitors see headline B. The pick is kept in
+       this browser (localStorage dw-hero) so it never flips on reload; ?hero=a or ?hero=b sets it by hand. It is
+       sent only as a page step (ss-funnel.js) and with a trial start (checkout.js); nothing else. */
+    (function () { try { var k = 'dw-hero', q = /[?&]hero=([ab])\b/.exec(location.search), v = q ? q[1] : localStorage.getItem(k);
+      if (v !== 'a' && v !== 'b') v = Math.random() < 0.5 ? 'a' : 'b';
+      localStorage.setItem(k, v); window.dwHero = v;
+      if (v === 'b') { var h = document.querySelector('[data-hero-headline]'); if (h) h.textContent = 'Your old footage, uploaded at last.'; }
+      (window.dwQueue = window.dwQueue || []).push('hero-' + v);
+    } catch (e) {} })();</script>
+    <p class="hero-sub">Your whole library, trimmed, titled and keyworded. Ready to upload.</p>
     <p class="hero-proof">Hours of footage in. Thousands of finished clips out.</p>
     <div class="downloads">
       <a id="start-trial" class="pill pill-solid" href="#pricing" data-trial-jump><span>Start with 100 free clips</span></a>
@@ -392,6 +402,7 @@
       <p class="trial-rec" aria-hidden="true"><span class="trial-rec-dot"></span><span>REC</span><span class="trial-rec-tc" data-trial-tc>00:00:07:00</span></p>
       <p class="mono trial-offer-eyebrow">SHRED launch offer</p>
       <h3 class="trial-offer-title"><span class="tl1">100 free clips.</span><br>7 days.</h3>
+      <p class="trial-offer-what">100 free clips = 100 finished files with titles and keywords, yours to upload.</p>
       <p class="trial-offer-sub"><strong>$0 today. No card needed.</strong> Just your first name and email.</p>
       <!-- Daniel 2026-11-22: the Meta ad says "with Code SHRED", so people need a place to type it.
            SHRED already applies to everyone; this box just confirms it (checkout.js checks /offer). -->
@@ -410,6 +421,7 @@
         <input type="email" id="trial-email" placeholder="Your email" autocomplete="email" required data-trial-email />
         <button type="submit" class="pill pill-solid" data-trial-submit>Start free trial</button>
       </form>
+      <p class="trial-offer-safe">Your own footage only. Nothing generated. Safe for every stock site.</p>
       <!-- Daniel 2026-11-21: ask where they heard about us BEFORE the trial starts. One optional tap,
            never required; checkout.js sends it once the trial finishes (else "You're in" asks). -->
       <div class="trial-heard" data-trial-heard>
@@ -824,7 +836,7 @@
 </div>
 
 <script src="../../assets/js/nav-dropdown.js?v=20261025b"></script>
-<script src="../../assets/js/checkout.js?v=20261205bt"></script>
+<script src="../../assets/js/checkout.js?v=20261205ab"></script>
 <script src="/assets/js/ss-funnel.js?v=20261119a" defer></script>
 <script src="/assets/js/meta-pixel.js?v=20261122a" defer></script>
 <script src="../../assets/js/ss-page.js?v=20261126sh"></script>

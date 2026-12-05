@@ -1289,3 +1289,11 @@ html:lang(ja) #trial .trial-offer-title, html:lang(zh-Hans) #trial .trial-offer-
 .wq-stars { font-size: 14px; letter-spacing: .14em; color: #F1ECE2; }
 .world-map-dot.is-quote { background: #8FD687 !important; box-shadow: 0 0 0 5px rgba(143,214,135,.25); z-index: 1; }
 @media (max-width: 640px) { .world-quote { max-width: 340px; } .world-quote blockquote p { font-size: 15.5px; } }
+
+/* Offer lines (Daniel 2026-12-05): what you get, under the headline; what the 100 free clips are;
+   and the own-footage line right under the trial button. */
+.hero-sub { max-width: 34em; margin: 14px auto 0; font-size: 19px; line-height: 1.45; font-weight: 500; color: var(--ink); text-align: center; text-wrap: balance; }
+.hero-sub + .hero-proof { margin-top: 8px; }
+@media (max-width: 720px) { .hero-sub { font-size: 16px; margin-top: 12px; padding: 0 8px; } }
+#trial .trial-offer-what { margin-top: 12px; font-size: 15px; line-height: 1.45; font-weight: 600; color: var(--ink); text-align: left; }
+#trial .trial-offer-safe { margin-top: 10px; font-size: 13.5px; line-height: 1.45; color: var(--ink-2); text-align: left; }
