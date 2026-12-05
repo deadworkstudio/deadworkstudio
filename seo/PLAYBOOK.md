@@ -200,8 +200,8 @@ Daily: the next ready draft is offered to Daniel; one new row is drafted so abou
 | 38 | timelapse and hyperlapse for stock | timelapse-stock-footage | To draft |
 | 39 | how many clips from one shoot day | clips-per-shoot-day | To draft |
 | 40 | shoot more sellable stock on every job | shoot-sellable-stock | To draft |
-| 41 | wedding videographer extra footage to stock | wedding-footage-to-stock | Draft ready 12-05 (links to travel-footage-to-stock: publish after it) |
-| 42 | travel footage to stock | travel-footage-to-stock | Draft ready 12-04 |
+| 41 | wedding videographer extra footage to stock | wedding-footage-to-stock | Draft ready 12-05 (travel is live, OK to offer) |
+| 42 | travel footage to stock | travel-footage-to-stock | LIVE 12-05 |
 | 43 | process footage overnight | process-footage-overnight | To draft |
 | 44 | hard drive setup and backup for a stock archive | stock-footage-drive-setup | To draft |
 | 45 | stocksubmitter alternative | stocksubmitter-alternative | To draft |
@@ -233,7 +233,7 @@ Handoff is not out yet (site status PROCESSING). Guides use the "Notify me at la
 | H6 | ShotPut Pro alternative | shotput-pro-alternative | LIVE 12-01 (= C3) |
 | H7 | OffShoot alternative | offshoot-alternative | To draft (same) |
 | H8 | drag and drop footage safe? / copy vs verify | drag-and-drop-footage | LIVE 12-04 (main 054802a) |
-| H9 | camera card got corrupted / recover footage before formatting | corrupted-camera-card | Draft ready 12-05 (no recovery promises) |
+| H9 | camera card got corrupted / recover footage before formatting | corrupted-camera-card | LIVE 12-05 |
 | H10 | chain of custody footage / footage delivery report for insurers | footage-custody-report | LIVE 11-29 (main 17b2ebf, indexing requested 11-30) |
 | H11 | camera card naming and reel numbers | camera-card-naming | To draft |
 | H12 | Silverstack alternative | silverstack-alternative | To draft (same) |

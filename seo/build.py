@@ -437,7 +437,7 @@ HUB = [
         "start": ["camera-gear-checklist", "camera-gear-inventory-apps", "camera-gear-checklist-maker"],
         "tools_first": True,
         "topics": [
-            ("Checklists", ["camera-gear-checklist", "film-production-wrap-checklist", "check-gear-before-leaving-set", "manual-vs-camera-gear-check"]),
+            ("Checklists", ["camera-gear-checklist", "film-production-wrap-checklist", "check-gear-before-leaving-set", "manual-vs-camera-gear-check", "missing-camera-batteries-cards"]),
             ("Tracking your gear", ["keep-track-of-camera-equipment", "check-camera-gear-with-iphone", "track-camera-gear-without-barcodes", "camera-gear-spreadsheet-vs-app"]),
             ("Comparisons", ["loadout-vs-sortly", "offline-camera-gear-checklist-apps"]),
             ("Rentals", ["track-rented-camera-gear"]),
@@ -448,7 +448,7 @@ HUB = [
         "product": "handoff", "name": "Handoff", "href": "../products/handoff/",
         "line": "Copying camera cards, checking every file, and knowing when a card is safe to format. Handoff turns green when it is.",
         "topics": [
-            ("Offload and verify", ["offload-camera-cards", "dit-checklist", "footage-custody-report", "mhl-file-explained", "footage-backup-rule", "drag-and-drop-footage"]),
+            ("Offload and verify", ["offload-camera-cards", "dit-checklist", "footage-custody-report", "mhl-file-explained", "footage-backup-rule", "drag-and-drop-footage", "corrupted-camera-card"]),
             ("Comparisons", ["shotput-pro-alternative", "offshoot-alternative"]),
         ],
     },
@@ -461,7 +461,7 @@ HUB = [
             ("Cameras and formats", ["blackmagic-raw-stock-footage", "red-r3d-stock-footage", "sony-slog3-stock-footage", "drone-footage-for-stock", "log-raw-footage-for-stock"]),
             ("Editing", ["premiere-pro-batch-export-stock", "variable-frame-rate-phone-footage", "media-offline-relink", "hevc-footage-lagging", "missing-fonts-luts", "resolve-batch-export-stock", "sort-raw-footage-fast"]),
             ("Comparisons", ["xpiks-alternative", "stocksubmitter-alternative"]),
-            ("Making money", ["sell-stock-footage", "what-stock-footage-sells", "sell-old-footage-archive", "best-sites-to-sell-stock-footage"]),
+            ("Making money", ["sell-stock-footage", "what-stock-footage-sells", "sell-old-footage-archive", "best-sites-to-sell-stock-footage", "travel-footage-to-stock"]),
         ],
     },
 ]
