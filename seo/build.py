@@ -443,6 +443,7 @@ HUB = [
             ("Tracking your gear", ["keep-track-of-camera-equipment", "check-camera-gear-with-iphone", "track-camera-gear-without-barcodes", "camera-gear-spreadsheet-vs-app"]),
             ("Comparisons", ["loadout-vs-sortly", "offline-camera-gear-checklist-apps"]),
             ("Rentals", ["track-rented-camera-gear"]),
+            ("Kits by job", ["track-gear-across-shoots"]),
         ],
     },
     {
@@ -463,7 +464,7 @@ HUB = [
             ("Cameras and formats", ["blackmagic-raw-stock-footage", "red-r3d-stock-footage", "sony-slog3-stock-footage", "drone-footage-for-stock", "log-raw-footage-for-stock"]),
             ("Editing", ["premiere-pro-batch-export-stock", "variable-frame-rate-phone-footage", "media-offline-relink", "hevc-footage-lagging", "missing-fonts-luts", "resolve-batch-export-stock", "sort-raw-footage-fast"]),
             ("Comparisons", ["xpiks-alternative", "stocksubmitter-alternative"]),
-            ("Making money", ["sell-stock-footage", "what-stock-footage-sells", "sell-old-footage-archive", "best-sites-to-sell-stock-footage", "travel-footage-to-stock"]),
+            ("Making money", ["sell-stock-footage", "what-stock-footage-sells", "sell-old-footage-archive", "best-sites-to-sell-stock-footage", "travel-footage-to-stock", "wedding-footage-to-stock"]),
         ],
     },
 ]
