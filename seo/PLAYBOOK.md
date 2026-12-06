@@ -171,7 +171,7 @@ Daily: the next ready draft is offered to Daniel; one new row is drafted so abou
 | 9 | xpiks alternative | xpiks-alternative | LIVE 12-01 (= C1) |
 | 10 | automatic stock footage clipping software | automatic-stock-footage-clipping | LIVE Nov 23 |
 | 11 | batch process stock footage / hundreds of clips at once | batch-process-stock-footage | Merged 11-28: prepare-stock-footage-faster and premiere-pro-batch-export-stock answer this search |
-| 12 | how to keyword stock footage (and how many keywords) | keyword-stock-footage | To draft |
+| 12 | how to keyword stock footage (and how many keywords) | keyword-stock-footage | Draft ready 12-06 (Adobe, Shutterstock, Storyblocks checked 12-06) |
 | 13 | why stock footage gets rejected | stock-footage-rejection-reasons | To draft |
 | 14 | sell old footage archive | sell-old-footage-archive | To draft |
 | 15 | best software for stock footage contributors | best-stock-footage-software | To draft |
@@ -235,7 +235,7 @@ Handoff is not out yet (site status PROCESSING). Guides use the "Notify me at la
 | H8 | drag and drop footage safe? / copy vs verify | drag-and-drop-footage | LIVE 12-04 (main 054802a) |
 | H9 | camera card got corrupted / recover footage before formatting | corrupted-camera-card | LIVE 12-05 |
 | H10 | chain of custody footage / footage delivery report for insurers | footage-custody-report | LIVE 11-29 (main 17b2ebf, indexing requested 11-30) |
-| H11 | camera card naming and reel numbers | camera-card-naming | To draft |
+| H11 | camera card naming and reel numbers | camera-card-naming | Draft ready 12-06 |
 | H12 | Silverstack alternative | silverstack-alternative | To draft (same) |
 
 ## Comparison pages (2027 plan, 11-30: 5 honest comparisons first)
