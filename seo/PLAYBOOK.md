@@ -171,7 +171,7 @@ Daily: the next ready draft is offered to Daniel; one new row is drafted so abou
 | 9 | xpiks alternative | xpiks-alternative | LIVE 12-01 (= C1) |
 | 10 | automatic stock footage clipping software | automatic-stock-footage-clipping | LIVE Nov 23 |
 | 11 | batch process stock footage / hundreds of clips at once | batch-process-stock-footage | Merged 11-28: prepare-stock-footage-faster and premiere-pro-batch-export-stock answer this search |
-| 12 | how to keyword stock footage (and how many keywords) | keyword-stock-footage | Draft ready 12-06 (Adobe, Shutterstock, Storyblocks checked 12-06) |
+| 12 | how to keyword stock footage (and how many keywords) | keyword-stock-footage | Merged 12-06: same search as P5, answered by the live title and keyword checker |
 | 13 | why stock footage gets rejected | stock-footage-rejection-reasons | To draft |
 | 14 | sell old footage archive | sell-old-footage-archive | To draft |
 | 15 | best software for stock footage contributors | best-stock-footage-software | To draft |
@@ -202,7 +202,7 @@ Daily: the next ready draft is offered to Daniel; one new row is drafted so abou
 | 40 | shoot more sellable stock on every job | shoot-sellable-stock | To draft |
 | 41 | wedding videographer extra footage to stock | wedding-footage-to-stock | Draft ready 12-05 (travel is live, OK to offer) |
 | 42 | travel footage to stock | travel-footage-to-stock | LIVE 12-05 |
-| 43 | process footage overnight | process-footage-overnight | To draft |
+| 43 | process footage overnight | process-footage-overnight | Draft ready 12-06 (product facts only) |
 | 44 | hard drive setup and backup for a stock archive | stock-footage-drive-setup | To draft |
 | 45 | stocksubmitter alternative | stocksubmitter-alternative | To draft |
 | 46 | blackbox video contributor | blackbox-video-contributor | To draft |
