@@ -312,7 +312,7 @@
   </url>
   <url>
     <loc>https://deadworkstudio.com/guides/</loc>
-    <lastmod>2026-12-05</lastmod>
+    <lastmod>2026-12-06</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -667,6 +667,12 @@
   <url>
     <loc>https://deadworkstudio.com/guides/video-gamma-shift-checker/</loc>
     <lastmod>2026-11-26</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://deadworkstudio.com/guides/wedding-footage-to-stock/</loc>
+    <lastmod>2026-12-06</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>

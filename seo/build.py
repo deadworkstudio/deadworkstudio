@@ -463,7 +463,7 @@ HUB = [
             ("Cameras and formats", ["blackmagic-raw-stock-footage", "red-r3d-stock-footage", "sony-slog3-stock-footage", "drone-footage-for-stock", "log-raw-footage-for-stock"]),
             ("Editing", ["premiere-pro-batch-export-stock", "variable-frame-rate-phone-footage", "media-offline-relink", "hevc-footage-lagging", "missing-fonts-luts", "resolve-batch-export-stock", "sort-raw-footage-fast"]),
             ("Comparisons", ["xpiks-alternative", "stocksubmitter-alternative"]),
-            ("Making money", ["sell-stock-footage", "what-stock-footage-sells", "sell-old-footage-archive", "best-sites-to-sell-stock-footage", "travel-footage-to-stock"]),
+            ("Making money", ["sell-stock-footage", "what-stock-footage-sells", "sell-old-footage-archive", "best-sites-to-sell-stock-footage", "travel-footage-to-stock", "wedding-footage-to-stock"]),
         ],
     },
 ]
